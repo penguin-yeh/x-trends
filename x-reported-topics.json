@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-16",
+ "topics": [
+  {
+   "id": "web-20261216-twin-city-forum",
+   "name": "台北上海雙城論壇 12/16 登場，陸委會：代表層級由市長決定"
+  },
+  {
+   "id": "web-20261216-ukraine-holiday-ceasefire",
+   "name": "澤倫斯基確認與俄羅斯三段節日停火"
+  },
+  {
+   "id": "web-20261216-us-india-trade-deal",
+   "name": "美印在 G20 邁阿密峰會簽貿易協議"
+  },
+  {
+   "id": "web-20261216-hormuz-lng-carrier",
+   "name": "卡達相關 LNG 船在荷莫茲海峽遭不明物體擊中"
+  },
+  {
+   "id": "web-20261216-ferrari-vasseur",
+   "name": "法拉利 F1 車隊領隊 Vasseur 即刻辭職"
+  },
+  {
+   "id": "web-20261216-euro-banknotes",
+   "name": "歐洲央行公布新版歐元紙鈔設計：鳥類與河流"
+  }
+ ],
+ "tech": {
+  "topics": [
+   {
+    "id": "web-20261216-gemini-agent",
+    "name": "Google 改版 Gemini agent：能打電話、購物、管理信箱"
+   },
+   {
+    "id": "web-20261216-perplexity-35b",
+    "name": "Perplexity 估值 350 億美元，新一輪由 Nvidia 參與"
+   },
+   {
+    "id": "web-20261216-cma-whatsapp-agents",
+    "name": "英國 CMA 下令 Meta 讓對手 AI agent 留在 WhatsApp"
+   },
+   {
+    "id": "web-20261216-apple-siri-recap-delay",
+    "name": "Apple 無限期延後 Apple Watch 的 Siri Recap 與 Live Rewind"
+   },
+   {
+    "id": "web-20261216-meta-project-vellum",
+    "name": "Meta 被指大量掃描實體書訓練 AI（Project Vellum）"
+   },
+   {
+    "id": "web-20261216-oracle-fully-funded",
+    "name": "Oracle：AI 擴建資金已到位至 2030，提前完成 OpenAI 資料中心"
+   },
+   {
+    "id": "web-20261216-m365-second-outage",
+    "name": "Microsoft 24 小時內第二次當機，Microsoft 365 歐洲受影響"
+   }
+  ],
+  "posts": [],
+  "since_id": "2132820124369633741",
+  "pending": [
+   {
+    "id": "2132706163531936205",
+    "username": "cHHillee",
+    "created_at": "2026-12-15T05:15:47.000Z",
+    "summary": "Horace He 補充：sliding window API 的細節是他最愛的 bug 之一，因為非常常見又很難抓。",
+    "added": "2026-12-15 15:00",
+    "post": {
+     "id": "2132706163531936205",
+     "author_name": "Horace He",
+     "username": "cHHillee",
+     "company": "Thinking Machines（前 PyTorch／Meta）",
+     "company_key": "exbig",
+     "role": "PyTorch 編譯器／效能",
+     "text": "Oh, and the sliding window API subtlety is one of my favorite bugs, largely for how common it is and how hard it is to catch without KL0 😆 At various points, you can find this bug in unsloth, verl, miles, etc. @tri_dao got many things right, but this was not one of them :^)\n1/3 https://t.co/P2Bay9oFOX https://t.co/CpknCsNalW",
+     "summary": "Horace He 補充：sliding window API 的細節是他最愛的 bug 之一，因為非常常見又很難抓。",
+     "created_at": "2026-12-15 13:15",
+     "public_metrics": {
+      "bookmark_count": 91,
+      "impression_count": 10337,
+      "like_count": 149,
+      "quote_count": 2,
+      "reply_count": 7,
+      "retweet_count": 5
+     },
+     "url": "https://x.com/cHHillee/status/2132706163531936205"
+    }
+   },
+   {
+    "id": "2132692066895585411",
+    "username": "larsencc",
+    "created_at": "2026-12-15T04:19:46.000Z",
+    "summary": "Larsen 分享他很多 PR 不用打開就合併：CI 全綠、審查 bot 簽核、範圍小且低風險。",
+    "added": "2026-12-15 15:00",
+    "post": {
+     "id": "2132692066895585411",
+     "author_name": "Larsen Cundric",
+     "username": "larsencc",
+     "company": "SpaceX / xAI",
+     "company_key": "spacex",
+     "role": "@grok / @bot 工程師",
+     "text": "A lot of my PRs merge without me ever opening them.\n\nSounds weird but:\n> CI is fully green\n> a reviewer bot signed off\n> it's small scoped and low risk\n\nWork comes in from X mentions, bug reports and my own asks. A bot hands each one to its own agent, and each agent ships one PR.",
+     "summary": "Larsen 分享他很多 PR 不用打開就合併：CI 全綠、審查 bot 簽核、範圍小且低風險。",
+     "created_at": "2026-12-15 12:19",
+     "public_metrics": {
+      "bookmark_count": 24,
+      "impression_count": 3424,
+      "like_count": 44,
+      "quote_count": 0,
+      "reply_count": 5,
+      "retweet_count": 3
+     },
+     "url": "https://x.com/larsencc/status/2132692066895585411"
+    }
+   }
+  ]
+ }
+}

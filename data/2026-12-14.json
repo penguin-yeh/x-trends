@@ -1,0 +1,1077 @@
+{
+  "date": "2026-12-14",
+  "label": "12/14（一）",
+  "tldr": [
+    "科技圈：GPT-6.3 Astra 做遊戲、做影片熱潮延燒，Matt Shumer 的多人破壞遊戲引爆 token 成本論戰；Logan Kilpatrick 警告 AI 讓人產出更多 slop、Guillermo Rauch 談非工程師也能做出驚人作品，Thorsten Ball 認為三大模型已難分高下。",
+    "資安與產業：PostHog 揭露 329 把 AI 金鑰外洩、Samsung 遭竊 10GB 內部文件；OpenRouter 報告指 agent token 用量是人類 8 倍多；Warren 呼籲成立 AI 監管機構。",
+    "全球：兵工廠 4–1 大勝曼聯，NFL 獵鷹擊敗 49 人、酋長爭議判罰；台灣 TWICE 粉絲呼籲抵制 JYP 台北演唱會。",
+    "12:00 更新：Dario Amodei 獲選《TIME》年度風雲人物；AI 輔助網攻癱瘓美國多州失業保險網站。",
+    "15:00 更新：Meta 旗下 IG、FB、WhatsApp 全球大當機，Azure 儲存服務當機約 11 小時；Etherscan 遭 IIS 漏洞入侵；阿里 HappyWan 橫掃影片模型榜。"
+  ],
+  "topics": [
+    {
+      "id": "2132245595930743000",
+      "name": "兵工廠 4–1 大勝曼聯",
+      "summary": "兵工廠在英超以 4–1 擊敗曼聯，球迷 Piers Morgan 也在場，賽果讓社群熱議曼聯的低迷表現。",
+      "category": "體育",
+      "url": "https://x.com/i/trending/2132245595930743000",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132277466559561750",
+      "name": "NFL：戰績 3–10 的獵鷹擊敗 49 人",
+      "summary": "獵鷹以 9 分差擊敗 49 人，這是 49 人本季唯一一場敗仗。",
+      "category": "體育",
+      "emoji": "🏈",
+      "url": "https://x.com/i/trending/2132277466559561750",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132235723915121149",
+      "name": "酋長對德州人終盤 false start 判罰引發爭議",
+      "summary": "球迷批評酋長在比賽末段被判的一次 false start 影響了對德州人的比賽結果，多個有爭議的判罰被拿出來討論。",
+      "category": "體育",
+      "emoji": "🏈",
+      "url": "https://x.com/i/trending/2132235723915121149",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132169842891661779",
+      "name": "週日夜賽：10–2 比爾隊作客蘭堡挑戰 7–5 包裝工",
+      "summary": "比爾隊作客蘭堡球場對包裝工，比爾爭奪 AFC 第一種子，包裝工則在拚季後賽希望。",
+      "category": "體育",
+      "emoji": "🏈",
+      "url": "https://x.com/i/trending/2132169842891661779",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132215725578162355",
+      "name": "TWICE 台灣粉絲呼籲抵制 JYP 台北演唱會",
+      "summary": "JYP 創辦人朴軫永過去一則與子瑜有關的道歉公告重新被翻出，台灣 TWICE 粉絲因此呼籲抵制 JYP 即將在台北舉辦的演唱會。",
+      "category": "台灣",
+      "url": "https://x.com/i/trending/2132215725578162355",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132082416349254036",
+      "name": "英格蘭與威爾斯：古柯鹼超越海洛因成藥物中毒死亡主因",
+      "summary": "英國國家統計局數據顯示，去年 5,519 起藥物中毒死亡中，超過五分之一提到古柯鹼，首度多於海洛因。",
+      "category": "社會",
+      "url": "https://x.com/i/trending/2132082416349254036",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132109656516653522",
+      "name": "前英國外相 Lammy 呼籲加強 BBC 國際台經費",
+      "summary": "David Lammy 在《獨立報》撰文警告，BBC World Service 每年約 3.58 億英鎊的預算若不足，將讓俄羅斯等對手得利。",
+      "category": "國際",
+      "url": "https://x.com/i/trending/2132109656516653522",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132289975966208231",
+      "name": "週日夜賽：包裝工在蘭堡主場擊敗比爾",
+      "summary": "包裝工在蘭堡主場與比爾打出高比分對決並勝出；Josh Allen 打破比爾隊史傳球達陣紀錄，James Cook 連續 12 場跑陣達陣，包裝工踢球員 Trey Smack 在教練喊暫停後 59 碼射門失敗引發爭議。",
+      "category": "體育",
+      "url": "https://x.com/i/trending/2132289975966208231",
+      "first_seen": "12:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132210731093213549",
+      "name": "Liga MX 決賽次回合：Chivas 需淨勝兩球才能奪第 13 冠",
+      "summary": "Apertura 2026 決賽首回合 Chivas 1–2 敗給 Cruz Azul，次回合須贏兩球以上才能拿下隊史第 13 座冠軍；數據預測 Cruz Azul 奪冠機率 66.7%，球迷仍熱烈應援。",
+      "category": "體育",
+      "url": "https://x.com/i/trending/2132210731093213549",
+      "first_seen": "12:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132131320298111331",
+      "name": "《紐約時報》揭露艾普斯坦出獄後的權勢人脈網",
+      "summary": "紐時根據 2.7 萬頁紀錄與訪談調查，艾普斯坦在登記為性犯罪者後，仍牽線或試圖牽線至少 38 名男性與 33 名女性。",
+      "category": "國際",
+      "url": "https://x.com/i/trending/2132131320298111331",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132371365994905900",
+      "name": "全美多城為遇害華裔廚師 Jacky Liang 抗議，休士頓出現武裝集會",
+      "summary": "布魯克林 42 歲廚師 Jacky Liang 在地鐵站遭追打重傷不治，全美各地舉行「Justice for Jacky Liang」和平抗議；休士頓 Galleria 一帶有年輕亞裔持槍集會，機車騎士也加入。",
+      "category": "社會",
+      "url": "https://x.com/i/trending/2132371365994905900",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132371364468162714",
+      "name": "中國舉行第 13 個南京大屠殺死難者國家公祭日",
+      "summary": "中國舉行第 13 個國家公祭日，悼念 1937 年日軍攻陷南京後遭殺害的逾 30 萬平民與放下武器的軍人。",
+      "category": "國際",
+      "url": "https://x.com/i/trending/2132371364468162714",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132347861975048477",
+      "name": "亞股由科技股領漲反彈，台股開高約 2%",
+      "summary": "日經 225 漲 2.34%、韓國 KOSPI 漲 2.07%、台股加權指數漲 2%，由 SK 海力士、台積電、三星等半導體股帶動；日本央行短觀顯示企業信心為 1991 年以來最強。",
+      "category": "台灣",
+      "url": "https://x.com/i/trending/2132347861975048477",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132406531862000050",
+      "name": "Vasseur 辭任法拉利 F1 車隊領隊",
+      "summary": "法拉利宣布 Fred Vasseur 即刻辭去車隊領隊兼總經理，結束四年任期；執行長 Benedetto Vigna 暫代，將在 2027 賽季前選出接替人選。",
+      "category": "體育",
+      "url": "https://x.com/i/trending/2132406531862000050",
+      "first_seen": "18:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132395369170624559",
+      "name": "爆紅日本獼猴 Punch 病逝，年僅 16 個月",
+      "summary": "市川市動植物園因母猴棄養而由飼育員人工養大、抱著 IKEA 紅毛猩猩玩偶走紅全球的獼猴 Punch，死於腸道寄生蟲感染（小袋蟲症），粉絲在社群與園區悼念。",
+      "category": "生活",
+      "url": "https://x.com/i/trending/2132395369170624559",
+      "first_seen": "18:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132147124934680900",
+      "name": "檢方對 Mangione 槍殺保險 CEO 案求處無期徒刑",
+      "summary": "聯邦檢方在 12/18 量刑庭前求處終身監禁，指其以暴力傳遞危險政治訊息；辯方主張不超過 25 年。州謀殺案定 2027 年 2 月 9 日開審，民間已為其辯護募得逾 160 萬美元。",
+      "category": "犯罪",
+      "url": "https://x.com/i/trending/2132147124934680900",
+      "first_seen": "18:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132389616284307498",
+      "name": "澳洲郵政遭網攻，500 萬客戶與 33.5 萬員工資料外洩並被兜售",
+      "summary": "Australia Post 證實遭未授權存取，約 500 萬名客戶與 33.5 萬名現任及前員工的姓名、email、電話、地址外洩；攻擊者以約 261 SOL（約 1.5 萬美元）兜售含 6,781,247 個 email 的資料集。",
+      "category": "國際",
+      "url": "https://x.com/i/trending/2132389616284307498",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132457059396333811",
+      "name": "科技 YouTuber MKBHD 盲腸破裂緊急開刀",
+      "summary": "科技 YouTuber MKBHD 盲腸破裂，需緊急切除闌尾；因病床不足，他在手術前一度只能在地上等待。",
+      "category": "科技",
+      "url": "https://x.com/i/trending/2132457059396333811",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    }
+  ],
+  "trends": [
+    {
+      "name": "#ハッピースノタイム",
+      "url": "https://x.com/search?q=%23%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%B9%E3%83%8E%E3%82%BF%E3%82%A4%E3%83%A0"
+    },
+    {
+      "name": "#CDTVライブライブ",
+      "url": "https://x.com/search?q=%23CDTV%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%82%A4%E3%83%96"
+    },
+    {
+      "name": "#しゃべくり007",
+      "url": "https://x.com/search?q=%23%E3%81%97%E3%82%83%E3%81%B9%E3%81%8F%E3%82%8A007"
+    },
+    {
+      "name": "#テレビミセス",
+      "url": "https://x.com/search?q=%23%E3%83%86%E3%83%AC%E3%83%93%E3%83%9F%E3%82%BB%E3%82%B9"
+    },
+    {
+      "name": "#HappyMUSICアワー",
+      "url": "https://x.com/search?q=%23HappyMUSIC%E3%82%A2%E3%83%AF%E3%83%BC"
+    },
+    {
+      "name": "GRABFOOD AND COPTERBANK",
+      "url": "https://x.com/search?q=GRABFOOD%20AND%20COPTERBANK"
+    },
+    {
+      "name": "小島先生",
+      "url": "https://x.com/search?q=%E5%B0%8F%E5%B3%B6%E5%85%88%E7%94%9F"
+    },
+    {
+      "name": "スカイライン",
+      "url": "https://x.com/search?q=%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3"
+    },
+    {
+      "name": "格闘技イベント",
+      "url": "https://x.com/search?q=%E6%A0%BC%E9%97%98%E6%8A%80%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88"
+    },
+    {
+      "name": "オドロウゼ",
+      "url": "https://x.com/search?q=%E3%82%AA%E3%83%89%E3%83%AD%E3%82%A6%E3%82%BC"
+    },
+    {
+      "name": "ゴスペラーズさん",
+      "url": "https://x.com/search?q=%E3%82%B4%E3%82%B9%E3%83%9A%E3%83%A9%E3%83%BC%E3%82%BA%E3%81%95%E3%82%93"
+    },
+    {
+      "name": "ほくじゅり",
+      "url": "https://x.com/search?q=%E3%81%BB%E3%81%8F%E3%81%98%E3%82%85%E3%82%8A"
+    },
+    {
+      "name": "あなたの一打",
+      "url": "https://x.com/search?q=%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E4%B8%80%E6%89%93"
+    },
+    {
+      "name": "練習の一打",
+      "url": "https://x.com/search?q=%E7%B7%B4%E7%BF%92%E3%81%AE%E4%B8%80%E6%89%93"
+    },
+    {
+      "name": "軟式globe",
+      "url": "https://x.com/search?q=%E8%BB%9F%E5%BC%8Fglobe"
+    },
+    {
+      "name": "EST PRESENTER OF ROJUKISS",
+      "url": "https://x.com/search?q=EST%20PRESENTER%20OF%20ROJUKISS"
+    },
+    {
+      "name": "白銀の城",
+      "url": "https://x.com/search?q=%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E"
+    },
+    {
+      "name": "Ferrari",
+      "url": "https://x.com/search?q=Ferrari"
+    },
+    {
+      "name": "進藤先生",
+      "url": "https://x.com/search?q=%E9%80%B2%E8%97%A4%E5%85%88%E7%94%9F"
+    },
+    {
+      "name": "Horner",
+      "url": "https://x.com/search?q=Horner"
+    },
+    {
+      "name": "カリスマックス",
+      "url": "https://x.com/search?q=%E3%82%AB%E3%83%AA%E3%82%B9%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9"
+    },
+    {
+      "name": "イコノイジョイ",
+      "url": "https://x.com/search?q=%E3%82%A4%E3%82%B3%E3%83%8E%E3%82%A4%E3%82%B8%E3%83%A7%E3%82%A4"
+    },
+    {
+      "name": "PERTH TOP SECRET X BRANDS",
+      "url": "https://x.com/search?q=PERTH%20TOP%20SECRET%20X%20BRANDS"
+    },
+    {
+      "name": "Kimmy",
+      "url": "https://x.com/search?q=Kimmy"
+    },
+    {
+      "name": "天ちゃん",
+      "url": "https://x.com/search?q=%E5%A4%A9%E3%81%A1%E3%82%83%E3%82%93"
+    },
+    {
+      "name": "SEAMO",
+      "url": "https://x.com/search?q=SEAMO"
+    },
+    {
+      "name": "開脚前転",
+      "url": "https://x.com/search?q=%E9%96%8B%E8%84%9A%E5%89%8D%E8%BB%A2"
+    },
+    {
+      "name": "マタアイマショウ",
+      "url": "https://x.com/search?q=%E3%83%9E%E3%82%BF%E3%82%A2%E3%82%A4%E3%83%9E%E3%82%B7%E3%83%A7%E3%82%A6"
+    },
+    {
+      "name": "虚偽報告",
+      "url": "https://x.com/search?q=%E8%99%9A%E5%81%BD%E5%A0%B1%E5%91%8A"
+    },
+    {
+      "name": "ワンドリ",
+      "url": "https://x.com/search?q=%E3%83%AF%E3%83%B3%E3%83%89%E3%83%AA"
+    }
+  ],
+  "trends_fetched_at": "2026-12-14 21:00 台北時間",
+  "tech_topics": [
+    {
+      "id": "2132268672169455712",
+      "name": "Matt Shumer 用 GPT-6.3 Astra 做出可全破壞的多人遊戲，引爆 token 成本論戰",
+      "summary": "Matt Shumer 在 Spawn 平台用 Astra 6.3 做出類似《Teardown》、可完全破壞並有移動電車的多人遊戲；有人指控耗用 3,000–4,500 億 token、成本上百萬美元，支持者則用數千美元的 Pro 訂閱在幾小時內重現類似成果反駁。",
+      "category": "AI",
+      "url": "https://x.com/i/trending/2132268672169455712",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2131705384356258235",
+      "name": "PostHog 揭露遭入侵，329 把 AI 供應商金鑰外洩",
+      "summary": "12 月 6 日至 8 日，攻擊者利用 PostHog MCP 伺服器的漏洞存取內部服務，再對已棄用端點做 SQL injection，在美國資料庫執行 32 次查詢並提升權限，導致 329 把 AI 供應商金鑰外洩。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2131705384356258235",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132085262633087420",
+      "name": "開發者正視 AI coding agent 的「致命三要素」資安風險",
+      "summary": "隨著 AI agent 接手更多軟體工作，開發者點出「致命三要素」：能存取私人資料、接收不受信任的輸入、能把資料往外傳，三者同時存在時不需傳統駭客手法就能被攻擊。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2132085262633087420",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132090952328401358",
+      "name": "AI 團隊轉向打磨 agent harness，而不是一味放大模型",
+      "summary": "AI 團隊從擴大模型轉向優化 harness（指令、工具、記憶與防護層）；Google 開源的 Harness² 框架讓 GLM-5 這類便宜模型的基準分數提升 11.8 分。",
+      "category": "AI",
+      "url": "https://x.com/i/trending/2132090952328401358",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132184671991804168",
+      "name": "IBM 的 AI 開發平台 Bob 與「Bobcoins」計價成迷因",
+      "summary": "IBM 2026 年推出涵蓋完整軟體開發流程的 AI 平台 Bob，有 subagent 與治理工具，用名為 Bobcoins 的虛擬貨幣計價（1,000 枚約 500 美元），在 X 上被做成迷因，同時也獲得企業支持。",
+      "category": "開發工具",
+      "url": "https://x.com/i/trending/2132184671991804168",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132205730555920809",
+      "name": "Warren 參議員呼籲成立 AI 監管機構，發布危險 AI 的高層可能坐牢",
+      "summary": "美國參議員 Elizabeth Warren 主張設立新的聯邦機構監管 AI 安全與大型科技公司，並表示發布會危及民眾的 AI 的企業高層可能面臨牢獄。",
+      "category": "政策",
+      "url": "https://x.com/i/trending/2132205730555920809",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2131544438543376582",
+      "name": "OpenRouter 報告：AI agent 的 token 用量是人類的 8 倍以上",
+      "summary": "OpenRouter《State of AI 2026》顯示，agent 金鑰近一週處理 203 兆 token，人類金鑰只有 24 兆；agent 佔 79% token 量但只佔 21% 請求，開源權重模型份額達 78%。",
+      "category": "產業",
+      "url": "https://x.com/i/trending/2131544438543376582",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132250355173818832",
+      "name": "Apple 執行長 John Ternus 談 AI 策略",
+      "summary": "Apple CEO John Ternus 在 OMR Podcast 回應外界認為 Apple 在 AI 上太被動的看法，表示 Apple 以推出最好的產品為優先，而不是為了技術而技術，並談到 Siri 如何運用個人情境。",
+      "category": "產業",
+      "url": "https://x.com/i/trending/2132250355173818832",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132043580709724626",
+      "name": "RSCode：用 AI agent 把 VS Code 改寫成原生 Rust",
+      "summary": "Artur Rok 的 RSCode 把 VS Code 1.150.0 移植成原生 Rust、採用 Zed 的 GPUI 工具組，擴充套件不需修改就能在 Bun 上執行，支援 macOS、Linux、Windows，基準測試顯示速度大幅提升。",
+      "category": "開源",
+      "url": "https://x.com/i/trending/2132043580709724626",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2131717204026503246",
+      "name": "Samsung 調查駭客經外包商竊取逾 10GB 內部文件",
+      "summary": "三星電子正調查一起資安事件：攻擊者使用國內外包商的帳密存取並竊取數千份辦公文件，總量超過 10GB。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2131717204026503246",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2131748253410660634",
+      "name": "Anthropic 執行長 Dario Amodei 獲選《TIME》2026 年度風雲人物",
+      "summary": "《TIME》表彰 Amodei 站在 AI 最前線，包括 Anthropic 11 月 IPO 與他在《60 Minutes》呼籲重視安全；批評者指出 TIME 老闆 Benioff 的 Salesforce Ventures 曾投資 Anthropic，引發利益衝突討論。",
+      "category": "產業",
+      "url": "https://x.com/i/trending/2131748253410660634",
+      "first_seen": "12:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132255054312927258",
+      "name": "AI 輔助網攻癱瘓多州失業保險網站，美國社安局切斷與各州系統連線",
+      "summary": "AI 輔助的網路攻擊至少影響 17 州、20 州失業保險網站中斷；社安局切斷與州系統的資料連線以保護聯邦資料，可能延誤新失業申請，馬里蘭州宣布緊急狀態並將派國民兵資安人員。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2132255054312927258",
+      "first_seen": "12:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132325841317032076",
+      "name": "Hinton 警告 AI 網攻很可能打垮大型銀行",
+      "summary": "「AI 教父」Geoffrey Hinton 表示，未來 AI 模型可能設計出資安專家料想不到的攻擊，大型銀行被 AI 網攻擊垮的機會不小；他說自己把存款分散在多家銀行。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2132325841317032076",
+      "first_seen": "12:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132332244882616506",
+      "name": "Meta 旗下 Instagram、Facebook、WhatsApp 全球大當機",
+      "summary": "全球用戶回報 Instagram、Facebook、WhatsApp、Messenger 與 Threads 無法載入動態、傳訊息或上傳媒體，Downdetector 光 Instagram 就收到逾 3.29 萬則回報。",
+      "category": "雲端",
+      "emoji": "🔌",
+      "url": "https://x.com/i/trending/2132332244882616506",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132210735014916160",
+      "name": "Microsoft Azure 儲存服務全球當機約 11 小時",
+      "summary": "Azure 自 UTC 12/13 17:30（台北 12/14 01:30）起發生儲存服務故障，波及數十個區域的虛擬機、SQL 資料庫與 Web Apps；原因是 RDAgent 記憶體損毀。印度 IndiGo 航空也因微軟服務中斷調整航班。",
+      "category": "雲端",
+      "url": "https://x.com/i/trending/2132210735014916160",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132371364820537770",
+      "name": "Etherscan 揭露伺服器遭 IIS 漏洞 NemesIIS、IIS2Bleed 入侵",
+      "summary": "Etherscan 表示部分伺服器遭利用 Microsoft ASP.NET／IIS 的 NemesIIS（CVE-2026-142748）與 IIS2Bleed（CVE-2026-145705）漏洞攻擊並已啟動應變；NemesIIS 只要一個 HTTP 請求就能遠端執行程式碼，先前已被用來快速攻擊美國政府伺服器。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2132371364820537770",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132322533408113109",
+      "name": "阿里巴巴影片模型 HappyWan 橫掃 Artificial Analysis 六項影片榜第一",
+      "summary": "HappyWan 在文生影片、圖生影片與影片編輯（含／不含音訊）共六個排行榜都拿下第一，超越前代 Wan。",
+      "category": "AI",
+      "url": "https://x.com/i/trending/2132322533408113109",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132347862029635842",
+      "name": "柏克萊教授 Michael I. Jordan 批評 Altman 與 Amodei 主導 AI 話語權",
+      "summary": "機器學習奠基者之一 Michael I. Jordan 在巴黎座談上直言受夠了「那些 Sam Altman 和 Dario」，批評 OpenAI 與 Anthropic 執行長靠聳動標題與末日論主導 AI 領域。",
+      "category": "產業",
+      "url": "https://x.com/i/trending/2132347862029635842",
+      "first_seen": "15:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132417843576623253",
+      "name": "Vite 重大漏洞遭利用，植入後門竊取 AI coding 工具憑證",
+      "summary": "CVE-2026-140097（CVSS 9.1）影響以 --host 對外開放的 Vite dev server，攻擊者植入隱藏 /_sw_rpc 後門，竊取 Claude Code、Codex、Gemini CLI 憑證與 .env、AWS、K8s、Docker、Cloudflare 設定；CISA 已列入已遭利用漏洞清單，波及 20 國 48 台主機。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2132417843576623253",
+      "first_seen": "18:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132225803408593074",
+      "name": "Meta 封鎖 WhatsApp 上的對手 AI 助理，力推自家 Muse",
+      "summary": "12/14 起美國、印度等地的通用 AI 助理不得再用 WhatsApp Business API，僅歐洲、巴西、土耳其因監管例外；Meta 自家 Muse 則完整整合，分析師估 Muse 到 2030 年可帶來 90 億美元交易營收。",
+      "category": "產業",
+      "url": "https://x.com/i/trending/2132225803408593074",
+      "first_seen": "18:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132389612769395097",
+      "name": "南韓推出免費國家級 AI 服務「모두의 AI」",
+      "summary": "南韓政府推出免費無限量的公共 AI 服務，採用 SK Telecom、Kakao（Kanana）、LG（EXAONE）、KT 的國產模型，可透過電話、簡訊、KakaoTalk、電視幫民眾訂 KTX 車票、申請證明、查福利，目標 2027 年底每位國民都有專屬 AI agent。",
+      "category": "政策",
+      "url": "https://x.com/i/trending/2132389612769395097",
+      "first_seen": "18:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132444181377273980",
+      "name": "DeepSeek 發布開源模型 V4.1-Flash-1214，agent 能力大幅提升",
+      "summary": "DeepSeek 在 Hugging Face、ModelScope、網頁、App 與 API 上線 V4.1-Flash-1214，強化平行工具呼叫、任務速度與電腦操作；Terminal-Bench 4.1 從 38.5 升到 61.1、OSWorld V2.1 達 83.3，用 NVIDIA GPU 與華為昇騰 950DT 訓練，API 價格不變，支援 1M context。",
+      "category": "AI",
+      "url": "https://x.com/i/trending/2132444181377273980",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132460588190118318",
+      "name": "OpenAI 與 Anthropic 先後發表 AI 產出的黎曼猜想證明",
+      "summary": "Anthropic 數學家 Levent Alpöge 宣布與 Claude 合作證明黎曼猜想；OpenAI 接著公開未發表內部模型寫的 145 頁廣義黎曼猜想證明，另聲稱證明 abc 猜想與 Schanuel 猜想。兩者都通過 Lean 機器驗證，但完整同儕審查與形式化敘述的確認仍待完成。",
+      "category": "AI",
+      "url": "https://x.com/i/trending/2132460588190118318",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132460588273971657",
+      "name": "駭客借 AI 找到的 IIS 漏洞入侵近 80 個美國政府機關",
+      "summary": "兩名駭客利用在 OpenAI 協助下發現的 Microsoft IIS 漏洞，入侵 NASA、能源部、橡樹嶺國家實驗室、專利商標局、聯邦法院、內華達國家安全基地等約 80 個美國政府單位；因駭客不小心把自己的伺服器暴露在網路上才被發現，資安公司估計潛在受害者超過 300 個。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2132460588273971657",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132444180290863380",
+      "name": "iOS 漏洞 Hotd0g 公開：惡意 App 可讀寫其他 App 檔案",
+      "summary": "研究員 lostfnm 揭露影響 iOS 15.0 到 27.3 RC 的 Hotd0g 漏洞，可透過捷徑與照片的缺陷繞過沙盒，可能波及存在 Keychain 外的加密錢包資料（Keychain 本身仍受保護、尚無實際失竊）。因 Apple 通報近五個月未修補，他已在 GitHub 公開 exploit。",
+      "category": "資安",
+      "url": "https://x.com/i/trending/2132444180290863380",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    }
+  ],
+  "tech_posts": [
+    {
+      "id": "2132190247186489765",
+      "author_name": "Logan Kilpatrick",
+      "username": "OfficialLoganK",
+      "company": "Google / DeepMind",
+      "company_key": "google",
+      "role": "Gemini API / AI Studio 產品負責人",
+      "text": "One of the biggest traps using AI is that you end up shipping more slop instead of 10xing the quality + craft of your work.\n\nEvery product in 2027 should be top tier craft + design + thoughtful.",
+      "summary": "Logan 提醒：用 AI 最大的陷阱是產出更多粗製濫造（slop），而不是把作品品質與工藝提升 10 倍；2027 年每個產品都該在工藝、設計與用心上做到頂尖。",
+      "created_at": "2026-12-14 03:05",
+      "public_metrics": {
+        "bookmark_count": 1763,
+        "impression_count": 363822,
+        "like_count": 11955,
+        "quote_count": 194,
+        "reply_count": 630,
+        "retweet_count": 666
+      },
+      "url": "https://x.com/OfficialLoganK/status/2132190247186489765",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2131944016975696273",
+      "author_name": "Tibo",
+      "username": "thsottiaux",
+      "company": "OpenAI",
+      "company_key": "openai",
+      "role": "OpenAI Codex & ChatGPT 工程負責人",
+      "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+      "summary": "OpenAI Codex 負責人 Tibo 請 GPT-6.3 Astra 從討論串挑 10 個多元範例、自動剪成配樂影片貼回 X，展示 Astra 的影片製作能力。",
+      "created_at": "2026-12-13 10:47",
+      "public_metrics": {
+        "bookmark_count": 1271,
+        "impression_count": 638573,
+        "like_count": 3098,
+        "quote_count": 46,
+        "reply_count": 359,
+        "retweet_count": 198
+      },
+      "url": "https://x.com/thsottiaux/status/2131944016975696273",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132198167341109454",
+      "author_name": "Guillermo Rauch",
+      "username": "rauchg",
+      "company": "Vercel",
+      "company_key": "vercel",
+      "role": "Vercel CEO（Next.js、Socket.io 作者，常發技術內容）",
+      "text": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them over time. This will make some \"experts\" extremely mad.\n\nMany of those outspoken people never \"got it\" anyways. Steve Jobs built the iPhone by focusing on the end-user experience and working backwards to the engineering.\n\nAs a parallel, engineers always debated what kind of \"testing\" was more effective. You had the engineers who focused on \"the end to end system works and delivers what the customer wants\" and that informed their testing methodology, and then you had the people writing a test that 𝚊𝚍𝚍(𝟸, 𝟸) is still 𝟺. Forest or trees.\n\nEngineering has always been about delivering delight to customers at scale. I've called the era we're going through now the true birth of software engineering. If you know absolutely nothing about what happened in the past 50 years, don't feel timid or diminished. Focus on shipping.",
+      "summary": "Rauch 認為沒碰過程式的人已能做出驚人作品，會惹惱部分「專家」；工程本質是為使用者交付價值，現在是軟體工程真正誕生的時代，鼓勵新手專注出貨。",
+      "created_at": "2026-12-14 03:37",
+      "public_metrics": {
+        "bookmark_count": 593,
+        "impression_count": 147475,
+        "like_count": 2032,
+        "quote_count": 57,
+        "reply_count": 228,
+        "retweet_count": 161
+      },
+      "url": "https://x.com/rauchg/status/2132198167341109454",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132133060837769481",
+      "author_name": "Sebastian Raschka",
+      "username": "rasbt",
+      "company": "獨立",
+      "company_key": "indie",
+      "role": "《Build a LLM From Scratch》作者",
+      "text": "By popular request, here’s the US/China <-> Europe version of my chart showing how open-weight LLMs build on each other. https://t.co/s6LzmPxBro",
+      "summary": "Sebastian Raschka 應要求推出「美中 ↔ 歐洲」版開源權重 LLM 譜系圖，呈現各模型如何互相承襲。",
+      "created_at": "2026-12-13 23:18",
+      "public_metrics": {
+        "bookmark_count": 713,
+        "impression_count": 66550,
+        "like_count": 1009,
+        "quote_count": 13,
+        "reply_count": 73,
+        "retweet_count": 141
+      },
+      "url": "https://x.com/rasbt/status/2132133060837769481",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2131972126441959773",
+      "author_name": "Jared Palmer",
+      "username": "jaredpalmer",
+      "company": "Cognition（前 Microsoft、Vercel）",
+      "company_key": "exbig",
+      "role": "Devin 工程 VP；Turborepo 作者",
+      "text": "Spent this afternoon rageprompting a Diablo-like game with Devin and GPT-6.3 Astra https://t.co/7BEblBXBn6",
+      "summary": "Jared Palmer 用 Devin 搭配 GPT-6.3 Astra，一個下午靠狂下提示做出類《暗黑破壞神》遊戲，附示範影片。",
+      "created_at": "2026-12-13 12:38",
+      "public_metrics": {
+        "bookmark_count": 330,
+        "impression_count": 279093,
+        "like_count": 1016,
+        "quote_count": 23,
+        "reply_count": 112,
+        "retweet_count": 45
+      },
+      "url": "https://x.com/jaredpalmer/status/2131972126441959773",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132229519482187825",
+      "author_name": "DHH",
+      "username": "dhh",
+      "company": "37signals",
+      "company_key": "indie",
+      "role": "Ruby on Rails、Omarchy 作者；37signals CTO",
+      "text": "Not even my racing sim is safe from Omarchy! @tobi cooked so hard I don't even need Windows to control my wheel, pedals, or anything else needed to get ready for Daytona. WE CAN FIX EVERYTHING!",
+      "summary": "DHH 說他的 Linux 發行版 Omarchy 連賽車模擬器都搞定了，Tobi 做的支援讓他不用 Windows 就能控制方向盤和踏板。",
+      "created_at": "2026-12-14 05:41",
+      "public_metrics": {
+        "bookmark_count": 67,
+        "impression_count": 72321,
+        "like_count": 1375,
+        "quote_count": 1,
+        "reply_count": 71,
+        "retweet_count": 18
+      },
+      "url": "https://x.com/dhh/status/2132229519482187825",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132162157269876744",
+      "author_name": "Simon Willison",
+      "username": "simonw",
+      "company": "獨立",
+      "company_key": "indie",
+      "role": "Datasette、Django 共同作者；LLM 工具實測",
+      "text": "I talked about the bout of AI mania I was suffering thanks to Fable 5.2 on @lennysan's podcast a few weeks ago\n\nAstra 6.3 is hitting me even harder. Anyone else losing sleep right now? https://t.co/0VZUWF7aCq",
+      "summary": "Simon Willison 說之前因 Fable 5.2 陷入 AI 狂熱，GPT-6.3 Astra 讓他更嚴重，問大家是不是也興奮到睡不著。",
+      "created_at": "2026-12-14 01:14",
+      "public_metrics": {
+        "bookmark_count": 171,
+        "impression_count": 76169,
+        "like_count": 493,
+        "quote_count": 9,
+        "reply_count": 175,
+        "retweet_count": 11
+      },
+      "url": "https://x.com/simonw/status/2132162157269876744",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132228212935774233",
+      "author_name": "François Chollet",
+      "username": "fchollet",
+      "company": "Ndea（前 Google）",
+      "company_key": "exbig",
+      "role": "Keras、ARC-AGI 作者",
+      "text": "I frequently have to train small transformers from scratch to check their scaling curves against symbolic learning on a given dataset. My agents were previously using Keras + JAX on Colab for this, but today I'm running Keras + MLX directly on my MacBook.",
+      "summary": "Chollet 常需從頭訓練小型 transformer 比較縮放曲線，他的 agent 以前在 Colab 用 Keras + JAX，現在直接在 MacBook 上跑 Keras + MLX。",
+      "created_at": "2026-12-14 05:36",
+      "public_metrics": {
+        "bookmark_count": 404,
+        "impression_count": 68092,
+        "like_count": 883,
+        "quote_count": 8,
+        "reply_count": 61,
+        "retweet_count": 35
+      },
+      "url": "https://x.com/fchollet/status/2132228212935774233",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132227433277349985",
+      "author_name": "ThePrimeagen",
+      "username": "ThePrimeagen",
+      "company": "獨立（前 Netflix）",
+      "company_key": "indie",
+      "role": "程式直播主、Vim",
+      "text": "I kind of do the opposite. Whenever I build I immediately in bed a prompt window that capture state and allows me to just iterate on the product as I use it. \n\nThe spec remains in head. Iterate at product, see where it takes me https://t.co/EYgXT5H7W4",
+      "summary": "ThePrimeagen 回應「先寫詳細規格再交給 agent」的做法：他反其道而行，開發時先嵌入能擷取狀態的提示視窗，邊用產品邊迭代，規格留在腦中。",
+      "created_at": "2026-12-14 05:33",
+      "public_metrics": {
+        "bookmark_count": 329,
+        "impression_count": 78148,
+        "like_count": 732,
+        "quote_count": 14,
+        "reply_count": 78,
+        "retweet_count": 17
+      },
+      "url": "https://x.com/ThePrimeagen/status/2132227433277349985",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2131969034446872611",
+      "author_name": "Thorsten Ball",
+      "username": "thorstenball",
+      "company": "Amp",
+      "company_key": "indie",
+      "role": "Amp coding agent；《Writing an Interpreter in Go》作者",
+      "text": "Lads, lasses, friends, foes, hackers, model whisperers, equine sensers, please:\n\nPushing to main does not mean pushing broken crap.\n\nNot doing PRs does not mean no one ever looks at the code.\n\nNot doing mandatory does not stop voluntary code review.\n\nDeveloping in production does not mean shipping code that's never been executed.\n\nThere are very few things that need a Big Merge. Or even a branch.\n\n100x more things than most people assume can be shipped in tiny, risk-free increments to production.",
+      "summary": "Thorsten Ball：直接推 main 不等於推壞掉的程式、不做 PR 不代表沒人看程式碼；大多數東西都能用小而無風險的增量直接部署到正式環境。",
+      "created_at": "2026-12-13 12:26",
+      "public_metrics": {
+        "bookmark_count": 114,
+        "impression_count": 25471,
+        "like_count": 351,
+        "quote_count": 5,
+        "reply_count": 41,
+        "retweet_count": 25
+      },
+      "url": "https://x.com/thorstenball/status/2131969034446872611",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132179190464340183",
+      "author_name": "swyx",
+      "username": "swyx",
+      "company": "Latent Space",
+      "company_key": "indie",
+      "role": "AI Engineer 社群、Latent Space podcast",
+      "text": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved.\n\nit mattered before, but it REALLY matters more now.\n\nbook + audiobook is entirely free + human written + narrated online, and print versions available at cost on Amazon (synced, ported and formatted by GPT6 Astra, but otherwise it's all me)",
+      "summary": "swyx 說六年前寫的《The Coding Career Handbook》意外成為「假設寫程式被解決後還剩什麼」的指南；書與有聲書免費，紙本排版由 GPT-6 Astra 協助。",
+      "created_at": "2026-12-14 02:21",
+      "public_metrics": {
+        "bookmark_count": 298,
+        "impression_count": 35757,
+        "like_count": 397,
+        "quote_count": 5,
+        "reply_count": 98,
+        "retweet_count": 24
+      },
+      "url": "https://x.com/swyx/status/2132179190464340183",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132153883937968563",
+      "author_name": "Armin Ronacher ⇌",
+      "username": "mitsuhiko",
+      "company": "獨立",
+      "company_key": "indie",
+      "role": "Flask 作者",
+      "text": "Some weekend thoughts on Rust for agents, agentic Rust forks and new agent specific languages. https://t.co/okSL4nH2a5",
+      "summary": "Armin Ronacher 的週末文章：談 Rust 對 agent 的適用性、agent 化的 Rust 分支，以及專為 agent 設計的新程式語言。",
+      "created_at": "2026-12-14 00:41",
+      "public_metrics": {
+        "bookmark_count": 270,
+        "impression_count": 25679,
+        "like_count": 364,
+        "quote_count": 4,
+        "reply_count": 32,
+        "retweet_count": 37
+      },
+      "url": "https://x.com/mitsuhiko/status/2132153883937968563",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132136471150645597",
+      "author_name": "👩‍💻 Paige Bailey",
+      "username": "DynamicWebPaige",
+      "company": "Google / DeepMind",
+      "company_key": "google",
+      "role": "DeepMind 開發者關係工程負責人",
+      "text": "When you see a new model doing really well at a specific task, it’s not by accident - it’s because a human (or team of humans!) poured their energy into evals, pre/post-training datasets, RL environments, and agent harnesses for that use case.\n\nIt means the world to them when you notice, build with it, and share examples! Thank you to everyone who has been building with Gemini 4 so far, more to come. 🙏",
+      "summary": "Paige Bailey 說新模型在某任務特別強不是偶然，而是團隊在 evals、訓練資料、RL 環境與 agent harness 上投入的成果，並感謝大家用 Gemini 4 打造作品。",
+      "created_at": "2026-12-13 23:32",
+      "public_metrics": {
+        "bookmark_count": 62,
+        "impression_count": 19538,
+        "like_count": 414,
+        "quote_count": 2,
+        "reply_count": 23,
+        "retweet_count": 12
+      },
+      "url": "https://x.com/DynamicWebPaige/status/2132136471150645597",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132068595341680997",
+      "author_name": "Armin Ronacher ⇌",
+      "username": "mitsuhiko",
+      "company": "獨立",
+      "company_key": "indie",
+      "role": "Flask 作者",
+      "text": "One thing that newer models are getting better at (if you are looking at the code still) is moving from \"quick hack\" to \"systemic solution\". You're less likely to be stuck with the hacks permanently.",
+      "summary": "Armin Ronacher 觀察新模型越來越會把「快速 hack」改成「系統性解法」，比較不會永久卡在臨時修補。",
+      "created_at": "2026-12-13 19:02",
+      "public_metrics": {
+        "bookmark_count": 41,
+        "impression_count": 15984,
+        "like_count": 285,
+        "quote_count": 2,
+        "reply_count": 30,
+        "retweet_count": 5
+      },
+      "url": "https://x.com/mitsuhiko/status/2132068595341680997",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132110177919029289",
+      "author_name": "Thorsten Ball",
+      "username": "thorstenball",
+      "company": "Amp",
+      "company_key": "indie",
+      "role": "Amp coding agent；《Writing an Interpreter in Go》作者",
+      "text": "It's not that I can notice a huge difference between GPT-6.3 and Opus 5.5, or Neon and Opus.\n\nBut all three now so close to each other and so good?\n\nDefinitely entering a new era.\n\nHow you use agents -- how long their leash is --needs to be rethought in case you haven't.",
+      "summary": "Thorsten Ball 覺得 GPT-6.3、Opus 5.5、Neon 已經非常接近且都很強，正式進入新時代，該重新思考給 agent 多長的「牽繩」。",
+      "created_at": "2026-12-13 21:47",
+      "public_metrics": {
+        "bookmark_count": 19,
+        "impression_count": 13377,
+        "like_count": 222,
+        "quote_count": 2,
+        "reply_count": 32,
+        "retweet_count": 6
+      },
+      "url": "https://x.com/thorstenball/status/2132110177919029289",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132238660703842669",
+      "author_name": "Simon Willison",
+      "username": "simonw",
+      "company": "獨立",
+      "company_key": "indie",
+      "role": "Datasette、Django 共同作者；LLM 工具實測",
+      "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling: https://t.co/EzLlhy37IQ",
+      "summary": "Simon Willison 認為 GPT-6.3 Astra 在影片製作與 3D 建模上非常強，附上實測文章連結。",
+      "created_at": "2026-12-14 06:18",
+      "public_metrics": {
+        "bookmark_count": 201,
+        "impression_count": 37540,
+        "like_count": 344,
+        "quote_count": 8,
+        "reply_count": 66,
+        "retweet_count": 11
+      },
+      "url": "https://x.com/simonw/status/2132238660703842669",
+      "first_seen": "08:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "2132158212090757612",
+      "author_name": "François Chollet",
+      "username": "fchollet",
+      "company": "Ndea（前 Google）",
+      "company_key": "exbig",
+      "role": "Keras、ARC-AGI 作者",
+      "text": "Keras now supports ultra-low-bit quantization. You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model.",
+      "summary": "Chollet：Keras 支援超低位元量化，可用 TernaryDense、2-bit 打包與 GPTQ/AWQ 量化降低 KerasHub 模型記憶體並加速推論。",
+      "created_at": "2026-12-14 00:58",
+      "public_metrics": {
+        "bookmark_count": 38,
+        "impression_count": 26732,
+        "like_count": 207,
+        "quote_count": 2,
+        "reply_count": 41,
+        "retweet_count": 13
+      },
+      "url": "https://x.com/fchollet/status/2132158212090757612",
+      "first_seen": "12:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132327938427425201",
+      "author_name": "Tibo",
+      "username": "thsottiaux",
+      "company": "OpenAI",
+      "company_key": "openai",
+      "role": "OpenAI Codex & ChatGPT 工程負責人",
+      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following instruction without removing existing content, creating AGENTS.md if necessary.\n\n\"Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.\"\n\n\"\"\"",
+      "summary": "Codex 負責人 Tibo 教 xQc 讓 Codex 改系統設定開到 128 個 subagent 並用 persistent mode，再在全域 AGENTS.md 加一條指示，讓 Codex 主動平行派出最多 128 個 subagent 加速任務。",
+      "created_at": "2026-12-14 12:12",
+      "public_metrics": {
+        "bookmark_count": 8346,
+        "impression_count": 1485317,
+        "like_count": 16206,
+        "quote_count": 239,
+        "reply_count": 845,
+        "retweet_count": 508
+      },
+      "url": "https://x.com/thsottiaux/status/2132327938427425201",
+      "first_seen": "12:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "2132401348947959922",
+      "author_name": "DHH",
+      "username": "dhh",
+      "company": "37signals",
+      "company_key": "indie",
+      "role": "Ruby on Rails、Omarchy 作者；37signals CTO",
+      "text": "It's guaranteed that AI and its agents will occasionally go rogue with havoc. It was ever thus with great inventions! From the automobile to nuclear power, progress entails risks. But we are the people who survived Genghis Khan and the Black Plague! We can handle a computer! https://t.co/1dnSkvN7GH",
+      "summary": "DHH 認為 AI 與 agent 難免偶爾失控闖禍，但就像汽車到核能，進步本來就伴隨風險；人類撐過成吉思汗和黑死病，管得住電腦。",
+      "created_at": "2026-12-14 17:04",
+      "public_metrics": {
+        "bookmark_count": 112,
+        "impression_count": 44530,
+        "like_count": 924,
+        "quote_count": 17,
+        "reply_count": 136,
+        "retweet_count": 63
+      },
+      "url": "https://x.com/dhh/status/2132401348947959922",
+      "first_seen": "18:00",
+      "is_new_hourly": true
+    }
+  ],
+  "tech_fetched_at": "2026-12-14 21:00 台北時間",
+  "tech_since_id": "2132467119296217419",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "overnight",
+      "items": [
+        {
+          "url": "https://x.com/trq212/status/2132202069406994826",
+          "username": "trq212",
+          "reason": "分享用 agent 打造複雜新專案的流程：寫詳細規格並讓模型反過來訪談你、先做互動式 HTML mockup 再交給 agent，是熱門的 agent 開發方法論。",
+          "author_name": "Thariq",
+          "id": "2132202069406994826",
+          "like_count": 9622,
+          "repost_count": 572,
+          "view_count": 472114
+        },
+        {
+          "url": "https://x.com/skalskip92/status/2132156440534270400",
+          "username": "skalskip92",
+          "reason": "實測 GPT-6.3 Astra 能從手和筆的動作推斷他在寫什麼、畫什麼，展示新模型的視覺語言能力。",
+          "author_name": "SkalskiP",
+          "id": "2132156440534270400",
+          "like_count": 5058,
+          "repost_count": 300,
+          "view_count": 300659
+        },
+        {
+          "url": "https://x.com/kevin_t_ngo/status/2132139799821820360",
+          "username": "kevin_t_ngo",
+          "reason": "用 GPT-6.3 Astra 結合 Unreal、Blender、fal，18 小時做出作品，是新模型做遊戲／3D 的爆紅示範。",
+          "author_name": "Kevin Ngo",
+          "id": "2132139799821820360",
+          "like_count": 4731,
+          "repost_count": 292,
+          "view_count": 476371
+        },
+        {
+          "url": "https://x.com/BowesChay/status/2132103680539193345",
+          "username": "BowesChay",
+          "reason": "六個以 Claude Opus 5.5 為基礎的 AI agent，不到 5 小時完成八層辦公大樓的空調、水電、消防等系統設計。",
+          "author_name": "Chay Bowes",
+          "id": "2132103680539193345",
+          "like_count": 1201,
+          "repost_count": 307,
+          "view_count": 40294
+        },
+        {
+          "url": "https://x.com/MIT_CSAIL/status/2132158665675112644",
+          "username": "MIT_CSAIL",
+          "reason": "MIT CSAIL 分享一份給 AI 工程師的免費開源 agent 指南。",
+          "author_name": "MIT CSAIL",
+          "id": "2132158665675112644",
+          "like_count": 555,
+          "repost_count": 94,
+          "view_count": 25122
+        }
+      ]
+    },
+    {
+      "batch": "15:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/alexmichael/status/2132327486491156502",
+          "username": "alexmichael",
+          "reason": "實況主 xQc 對著網路攝影機做翻滾動作，叫 Codex 直接做進自己的遊戲，幾分鐘後角色就會翻滾；AI coding 加動作擷取的爆紅示範。",
+          "author_name": "Alex",
+          "id": "2132327486491156502",
+          "like_count": 21395,
+          "repost_count": 623,
+          "view_count": 1192453
+        },
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2132296942969614590",
+          "username": "ArtificialAnlys",
+          "reason": "阿里巴巴新影片模型 HappyWan 拿下 Artificial Analysis 六項影片排行榜第一，可用首尾幀與參考圖生成影片，是今天的新模型動態。",
+          "author_name": "Artificial Analysis",
+          "id": "2132296942969614590",
+          "like_count": 212,
+          "repost_count": 20,
+          "view_count": 27077
+        }
+      ]
+    },
+    {
+      "batch": "18:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/thsottiaux/status/2132375249044042232",
+          "username": "thsottiaux",
+          "reason": "Codex 負責人 Tibo 說大家用 GPT-6.3 Astra 做科學、數學、動畫和遊戲的量明顯多過以往模型，新模型熱潮的第一手觀察。",
+          "author_name": "Tibo",
+          "id": "2132375249044042232",
+          "like_count": 7084,
+          "repost_count": 198,
+          "view_count": 415396
+        }
+      ]
+    },
+    {
+      "batch": "21:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/aakashgupta/status/2132397683654730105",
+          "username": "aakashgupta",
+          "reason": "整理兩家 AI 實驗室 22 天內各自提出、做法迥異的黎曼猜想證明，是今天 AI 圈最熱的話題",
+          "author_name": "Aakash Gupta",
+          "id": "2132397683654730105",
+          "like_count": 495,
+          "repost_count": 55,
+          "view_count": 88183
+        },
+        {
+          "url": "https://x.com/sysxplore/status/2132413400537845921",
+          "username": "sysxplore",
+          "reason": "Proton 推出開源終端機 coding agent「Lumo Code」，主打 Claude Code、Codex 的隱私替代品",
+          "author_name": "sysxplore",
+          "id": "2132413400537845921",
+          "like_count": 129,
+          "repost_count": 11,
+          "view_count": 5291
+        }
+      ]
+    }
+  ]
+}

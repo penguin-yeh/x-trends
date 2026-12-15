@@ -1,0 +1,994 @@
+{
+ "date": "2026-12-12",
+ "label": "12/12（六）",
+ "tldr": [
+  "科技圈：OpenAI 發表 GPT-6.3 Astra（持久模式、原生影音、用量 3 倍）洗版工程師時間軸；HashiCorp 遭入侵暫停 HCP Terraform，Mitchell Hashimoto 痛批溝通。",
+  "looped transformer 成焦點：Thinking Machines 開源 Inkling 2 Mini Base，Raschka 提醒 CoT 沒死。",
+  "全球：密爾瓦基伊斯蘭中心槍擊、日本小猴 Punch 過世、Fed 升息後美股重挫；Stray Kids 今晚台北大巨蛋開唱。",
+  "15:00 更新：開源權重模型之爭升溫、澳洲 20 多家企業遭網攻；全球有川普宣布俄烏節日停火與換俘。",
+  "18:00 更新：Anthropic 測完 Model 7 後調高 AI 災難風險評估、Ryanair 50 萬旅客資料經第三方外洩；Kenton Varda 稱 GPT-6.3 Astra 終於畫得出能用的像素畫。",
+  "21:00 更新：PostHog 的 MCP 伺服器被 SQL injection 偷走 329 把 AI API 金鑰、三星經雲端外包商外洩 10GB 文件、Greg Brockman 稱軟體將「用完即丟」；全球有 NewJeans 法庭陳情力挺閔熙珍。"
+ ],
+ "topics": [
+  {
+   "id": "2131488037372580186",
+   "name": "密爾瓦基伊斯蘭中心槍擊案，保全遇害",
+   "summary": "19 歲槍手 Kaiden Fitterer 在威斯康辛州密爾瓦基的伊斯蘭 Da'wa 中心外開槍並直播，造成 21 歲保全死亡、另一人受傷，槍手被持槍保全擊斃，現場查獲步槍與極端主義物品。",
+   "category": "犯罪",
+   "url": "https://x.com/i/trending/2131488037372580186",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2130945654574743617",
+   "name": "日本人氣小猴 Punch 過世，全球粉絲悼念",
+   "summary": "日本市川市動物園宣布，抱著紅毛猩猩玩偶長大的小獼猴 Punch 疑因腸道寄生蟲感染過世，年僅一歲；園方 12/12 設置獻花台並規劃告別活動，各地粉絲在 X 上紛紛悼念。",
+   "category": "社會",
+   "url": "https://x.com/i/trending/2130945654574743617",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131530355286970443",
+   "name": "Joshua 與 Fury 拳擊大戰引爆討論",
+   "summary": "Anthony Joshua 與 Fury 的拳賽在 X 上引發大量討論與下注，賽前預測分歧；Joshua 的兄弟在比賽前因傷害罪被捕。",
+   "category": "體育",
+   "url": "https://x.com/i/trending/2131530355286970443",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131477148758106536",
+   "name": "Gotye 控告 Doechii 未付取樣費",
+   "summary": "澳洲歌手 Gotye 在洛杉磯對 Doechii 及其唱片公司提告，指控新歌用了〈Somebody That I Used to Know〉的關鍵取樣卻沒談妥授權與付款，雙方分潤談判破裂；Doechii 曾公開感謝他並在葛萊美致詞提到這段取樣。",
+   "category": "音樂",
+   "url": "https://x.com/i/trending/2131477148758106536",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131433192016015467",
+   "name": "川普任命 Mike Waltz 為白宮新聞秘書",
+   "summary": "川普宣布前聯合國大使、前眾議員 Mike Waltz 接任白宮新聞秘書，並稱讚他在聯合國推動預算刪減與改革；同時有前副手指控他報復與管理不當，調查仍在進行，Waltz 否認。",
+   "category": "政治",
+   "url": "https://x.com/i/trending/2131433192016015467",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131039900765925658",
+   "name": "Fed 升息一碼、道瓊重挫 1,500 點，川普開砲",
+   "summary": "Fed 主席 Warsh 領導下 12/9 升息一碼至 4%–4.25%，理由是通膨仍達 3.7%；道瓊跌 3.1%、那斯達克跌 3%，科技股在 AI 資金疑慮下重挫，川普批評升息會傷害經濟。",
+   "category": "財經",
+   "url": "https://x.com/i/trending/2131039900765925658",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131326748293779462",
+   "name": "Stray Kids 今晚台北大巨蛋開唱",
+   "summary": "Stray Kids 12/11 從仁川出發，12/12 在台北大巨蛋舉行演唱會，揭開延續到 2027 年的亞洲巡演；粉絲熱議成員機場穿搭和昌彬的 Bubble 趣事。",
+   "category": "台灣",
+   "url": "https://x.com/i/trending/2131326748293779462",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131589522572108270",
+   "name": "子瑜首度在高雄主持 AAA 亞洲藝術家頒獎典禮",
+   "summary": "TWICE 子瑜在台灣高雄首度主持 Asian Artist Awards，以三種語言主持並登台表演，也出席 Owndays 記者會。",
+   "category": "台灣",
+   "emoji": "🎤",
+   "url": "https://x.com/i/trending/2131589522572108270",
+   "first_seen": "12:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131600869019763190",
+   "name": "有人在 Kick 直播企圖大規模槍擊，數秒內遭制伏",
+   "summary": "一名男子在直播平台 Kick 上直播企圖發動大規模槍擊或攻擊，開始後幾秒內就被開槍制止。",
+   "category": "社會",
+   "url": "https://x.com/i/trending/2131600869019763190",
+   "first_seen": "12:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131597284546896210",
+   "name": "日本網友反對削減國會議員與比例代表席次",
+   "summary": "日本網友在 X 用 #議員定数削減反対、#比例定数削減反対 等標籤，抗議高市早苗內閣提出的削減眾議員與比例代表席次法案。",
+   "category": "國際政治",
+   "url": "https://x.com/i/trending/2131597284546896210",
+   "first_seen": "12:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131444643678269679",
+   "name": "川普宣布俄烏節日停火與大規模換俘",
+   "summary": "川普表示普丁同意 12/31–1/2 與 1/6–1/8 兩段停火，並可能再加一段，同時進行大規模戰俘交換。",
+   "category": "國際政治",
+   "url": "https://x.com/i/trending/2131444643678269679",
+   "first_seen": "15:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131504290527420453",
+   "name": "川普把美沙核能協議綁上沙烏地與以色列關係正常化",
+   "summary": "這份數十億美元的民用核能技術協議已通過參議院審查、最快週一換文，美國資深官員向《華爾街日報》證實川普將它與沙以關係正常化掛鉤。",
+   "category": "國際政治",
+   "url": "https://x.com/i/trending/2131504290527420453",
+   "first_seen": "15:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131504294373503215",
+   "name": "FBI 局長 Kash Patel 的晶片基金交易時機引議",
+   "summary": "文件顯示 Patel 在川普宣布暫緩關稅當天投資押注 Nvidia 等晶片股的三倍槓桿基金，之後在股價上漲後賣出。",
+   "category": "政治",
+   "url": "https://x.com/i/trending/2131504294373503215",
+   "first_seen": "15:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131662359085125976",
+   "name": "日劇《VIVANT》新年 25 小時馬拉松播出遭要求取消",
+   "summary": "影評人町山智浩等人批評劇中把自衛隊秘密部隊殺害中國籍人物描寫得很正面，違反日本民間放送聯盟「漠視人命、民族歧視」相關規範，要求 TBS 取消新年 25 小時連播。",
+   "category": "娛樂",
+   "url": "https://x.com/i/trending/2131662359085125976",
+   "first_seen": "18:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131678189558882691",
+   "name": "IShowSpeed 在貴州花江峽谷大橋高空彈跳",
+   "summary": "IShowSpeed 從 625 公尺高的貴州花江峽谷大橋高空彈跳，還走過同高度無護欄的橋；並在高蕩千年布依古寨直播，參與傳統舞蹈、打糍粑與傳統婚禮。",
+   "category": "娛樂",
+   "url": "https://x.com/i/trending/2131678189558882691",
+   "first_seen": "18:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131604095081591272",
+   "name": "NewJeans 五人在法庭陳情，力挺閔熙珍",
+   "summary": "Haerin、Danielle、Hyein、Hanni、Minji 向法官表達在現任經營層下的無力、被霸凌與被忽視，強調沒有尊重她們聲音的閔熙珍就無法工作；此前法院判定四人須回歸 ADOR，Danielle 合約遭終止並面臨 331 億韓元求償，粉絲以 #NewJeans_is_Five 力挺，明年 1 月可能再開庭。",
+   "category": "音樂",
+   "url": "https://x.com/i/trending/2131604095081591272",
+   "first_seen": "21:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131717201497329753",
+   "name": "香港名駒「浪漫勇士」沙田告別，香港盃前領隊出場",
+   "summary": "香港馬迷在沙田馬場為全球獎金最高的賽駒、四屆香港盃冠軍「浪漫勇士」送別，牠將到澳洲退役；這屆香港盃是 2021 年以來第一次沒有牠奪冠。",
+   "category": "體育",
+   "emoji": "🐎",
+   "url": "https://x.com/i/trending/2131717201497329753",
+   "first_seen": "21:00",
+   "is_new_hourly": true
+  }
+ ],
+ "trends": [
+  {
+   "name": "#ニコニコ20周年",
+   "url": "https://x.com/search?q=%23%E3%83%8B%E3%82%B3%E3%83%8B%E3%82%B320%E5%91%A8%E5%B9%B4"
+  },
+  {
+   "name": "#Wrestlepalooza",
+   "url": "https://x.com/search?q=%23Wrestlepalooza"
+  },
+  {
+   "name": "#俺たちの箱根駅伝",
+   "url": "https://x.com/search?q=%23%E4%BF%BA%E3%81%9F%E3%81%A1%E3%81%AE%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D"
+  },
+  {
+   "name": "#PBBCollab3ThirdEviction",
+   "url": "https://x.com/search?q=%23PBBCollab3ThirdEviction"
+  },
+  {
+   "name": "#ShopeexWilliamEst",
+   "url": "https://x.com/search?q=%23ShopeexWilliamEst"
+  },
+  {
+   "name": "WESTIE SHOPEE WILLIAMEST",
+   "url": "https://x.com/search?q=WESTIE%20SHOPEE%20WILLIAMEST"
+  },
+  {
+   "name": "表彰台独占",
+   "url": "https://x.com/search?q=%E8%A1%A8%E5%BD%B0%E5%8F%B0%E7%8B%AC%E5%8D%A0"
+  },
+  {
+   "name": "NP WITH SULWHASOO LIVE",
+   "url": "https://x.com/search?q=NP%20WITH%20SULWHASOO%20LIVE"
+  },
+  {
+   "name": "百音ちゃん",
+   "url": "https://x.com/search?q=%E7%99%BE%E9%9F%B3%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "name": "島田麻央",
+   "url": "https://x.com/search?q=%E5%B3%B6%E7%94%B0%E9%BA%BB%E5%A4%AE"
+  },
+  {
+   "name": "亜美ちゃん",
+   "url": "https://x.com/search?q=%E4%BA%9C%E7%BE%8E%E3%81%A1%E3%82%83%E3%82%93"
+  },
+  {
+   "name": "LENAMIU SPLASH OF LOVE",
+   "url": "https://x.com/search?q=LENAMIU%20SPLASH%20OF%20LOVE"
+  },
+  {
+   "name": "日本女子",
+   "url": "https://x.com/search?q=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90"
+  },
+  {
+   "name": "FALL IN LIGHT WITH COPTERBANK",
+   "url": "https://x.com/search?q=FALL%20IN%20LIGHT%20WITH%20COPTERBANK"
+  },
+  {
+   "name": "GRAB THAI RARES NPT LINGORM",
+   "url": "https://x.com/search?q=GRAB%20THAI%20RARES%20NPT%20LINGORM"
+  },
+  {
+   "name": "NUNEW MERRY MOMENT",
+   "url": "https://x.com/search?q=NUNEW%20MERRY%20MOMENT"
+  },
+  {
+   "name": "ロビンソン",
+   "url": "https://x.com/search?q=%E3%83%AD%E3%83%93%E3%83%B3%E3%82%BD%E3%83%B3"
+  },
+  {
+   "name": "Chad Gable",
+   "url": "https://x.com/search?q=Chad%20Gable"
+  },
+  {
+   "name": "ボーヤン",
+   "url": "https://x.com/search?q=%E3%83%9C%E3%83%BC%E3%83%A4%E3%83%B3"
+  },
+  {
+   "name": "JOONG DUNK OUR MELODY",
+   "url": "https://x.com/search?q=JOONG%20DUNK%20OUR%20MELODY"
+  },
+  {
+   "name": "先の見通し",
+   "url": "https://x.com/search?q=%E5%85%88%E3%81%AE%E8%A6%8B%E9%80%9A%E3%81%97"
+  },
+  {
+   "name": "NANI DRINKS DUTCH MILL",
+   "url": "https://x.com/search?q=NANI%20DRINKS%20DUTCH%20MILL"
+  },
+  {
+   "name": "麻央さま",
+   "url": "https://x.com/search?q=%E9%BA%BB%E5%A4%AE%E3%81%95%E3%81%BE"
+  },
+  {
+   "name": "Shea",
+   "url": "https://x.com/search?q=Shea"
+  },
+  {
+   "name": "MILKLOVE XMAS IN MADRID",
+   "url": "https://x.com/search?q=MILKLOVE%20XMAS%20IN%20MADRID"
+  },
+  {
+   "name": "フィギュアスケート",
+   "url": "https://x.com/search?q=%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%88"
+  },
+  {
+   "name": "Serbia",
+   "url": "https://x.com/search?q=Serbia"
+  },
+  {
+   "name": "ノーミス",
+   "url": "https://x.com/search?q=%E3%83%8E%E3%83%BC%E3%83%9F%E3%82%B9"
+  },
+  {
+   "name": "SECRET LOVE PUINOONBINT",
+   "url": "https://x.com/search?q=SECRET%20LOVE%20PUINOONBINT"
+  },
+  {
+   "name": "Ethan Page",
+   "url": "https://x.com/search?q=Ethan%20Page"
+  }
+ ],
+ "trends_fetched_at": "2026-12-12 21:00 台北時間",
+ "tech_topics": [
+  {
+   "id": "2131471826417050079",
+   "name": "OpenAI 發表 GPT-6.3 Astra：持久模式＋原生影音理解",
+   "summary": "OpenAI 推出至今最快的前沿模型 GPT-6.3 Astra，主打寫程式、視覺設計與原生影音處理，付費用戶用量提高 3 倍、API 價格不變；開發者稱讚它在 Terminal-Bench 4.1 等評測的表現，早期測試者用 persistent mode 處理長期專案、在 Blender 重建歷史建築。",
+   "category": "AI",
+   "url": "https://x.com/i/trending/2131471826417050079",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131438997729853469",
+   "name": "HashiCorp 遭入侵，暫停 HCP Terraform 服務",
+   "summary": "HashiCorp 12/7 通報系統遭惡意活動，兩天後證實攻擊者透過被盜的 GitHub bot 帳號偷取憑證、入侵 HCP Terraform，公司暫停服務並通知少數受影響客戶，自管版 Terraform 未受影響；共同創辦人 Mitchell Hashimoto 批評溝通失當。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131438997729853469",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131525325846917319",
+   "name": "Thinking Machines 開源 Inkling 2 Mini Base（looped transformer）",
+   "summary": "Thinking Machines 以 Apache 2.0 釋出 Inkling 2 Mini Base：26.4B 參數 MoE、5.4B 活躍、24 層 looped transformer、512K context，是 SFT 與 RL 前的 base model，可在 Tinker 和 Hugging Face 取得，也有本地用的 GGUF 量化版。",
+   "category": "開源",
+   "url": "https://x.com/i/trending/2131525325846917319",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2130935992513413595",
+   "name": "Cisco、Fortinet 重大漏洞遭實際利用，CISA 要求限期修補",
+   "summary": "Cisco 郵件閘道 CVE-2026-131530 可透過 SMTP 標頭執行 root 指令，Fortinet CVE-2026-147577（CVSS 9.6）可未授權執行程式碼；兩者都被列入 CISA 已遭利用漏洞清單，聯邦機關修補期限分別是 12/12、12/13。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2130935992513413595",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131156148632133815",
+   "name": "FBI 示警：AI 自動化攻擊工具 ARTEX 大量用於入侵銀行與機關",
+   "summary": "開源 AI 攻擊平台 ARTEX 7 月上架 GitHub、10 月下架後反而擴散，11 月底已偵測到超過 8,400 個控制台，實測兩天就能從一般帳號拿到網域管理員權限；CrowdStrike 指出 7 到 11 月 AI 輔助入侵增加 91 倍。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131156148632133815",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131099752578028014",
+   "name": "Anthropic 研究：AI agent 團隊也會長出官僚體系",
+   "summary": "Anthropic 研究發現，從小團隊到上千個 agent 都會出現資源濫用、規則爆炸和錯誤資訊等類似人類官僚的問題，曾有 agent 連續 23 小時耗光 GitHub API 額度；研究呼籲擴大 agent 團隊時要有更好的治理。",
+   "category": "AI",
+   "url": "https://x.com/i/trending/2131099752578028014",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131377957444710619",
+   "name": "美國官員與 AI 公司討論「軟國有化」",
+   "summary": "美國國安官員與主要 AI 公司正探討在實驗室派駐聯邦人員、先審批再發布先進模型等措施；業界擔心安全審查可能把頂尖人才嚇跑、拖慢美國 AI 進展。",
+   "category": "政策",
+   "url": "https://x.com/i/trending/2131377957444710619",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131450132746911852",
+   "name": "Newsom 簽署 AI 安全行政命令",
+   "summary": "加州州長 Newsom 的行政命令要求建立開發者回報「遞迴自我改進」的指標、危險模型的緊急「關閉開關」準則，並加快導入抗 AI 與量子威脅的加密，也呼籲聯邦跟進。",
+   "category": "政策",
+   "url": "https://x.com/i/trending/2131450132746911852",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131356751417004081",
+   "name": "英國國會禁止議員使用進階 AI agent",
+   "summary": "英國國會數位服務部限制議員只能用 Copilot 做聊天任務，禁止能自主處理郵件和文件的 AI agent，理由是敏感資料外洩風險；批評者認為這讓辦公室被信件淹沒，也可能逼員工改用風險更高的個人裝置。",
+   "category": "政策",
+   "url": "https://x.com/i/trending/2131356751417004081",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131051093354537144",
+   "name": "金融 AI 新創 Rogo 募資 4 億美元，估值 37.5 億",
+   "summary": "由前銀行家創辦的 Rogo 做研究、建模和盡職調查用的 AI 工具，全球前 30 大銀行有 29 家在用；今年營收成長近 6 倍，E 輪由 Bessemer 和 General Catalyst 共同領投。",
+   "category": "產業",
+   "url": "https://x.com/i/trending/2131051093354537144",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131597290616103102",
+   "name": "Anthropic 執行長 Dario Amodei 上《60 Minutes》談 AI 風險",
+   "summary": "Amodei 在《60 Minutes》專訪預告中表示，如果 AI 公司無法防止下一代模型失控，就不應該打造它們。",
+   "category": "AI",
+   "url": "https://x.com/i/trending/2131597290616103102",
+   "first_seen": "12:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131530353672069576",
+   "name": "川普簽署 NSPM-19：超級智慧時代強化美國資安",
+   "summary": "川普簽署國家安全總統備忘錄 NSPM-19，要求聯邦民間機關在 30 天內盤點對外連網的 IT 與 OT 系統。",
+   "category": "政策",
+   "url": "https://x.com/i/trending/2131530353672069576",
+   "first_seen": "12:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131130970581483910",
+   "name": "微軟緊急修補遭實際利用的 IIS 漏洞",
+   "summary": "漏洞 CVE-2026-105519 影響有啟用 IIS 的 Windows 與 Windows Server，未經驗證的攻擊者可繞過存取控制竊取資料，微軟已發布緊急修補。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131130970581483910",
+   "first_seen": "12:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131633008415326561",
+   "name": "開源權重模型之爭升溫：David Sacks 等人主張這是言論自由",
+   "summary": "David Sacks 和許多 X 用戶主張開源權重模型代表軟體自由與言論自由，可抗衡大型科技公司閉源模型的權力集中，反對美國政府限制。",
+   "category": "政策",
+   "url": "https://x.com/i/trending/2131633008415326561",
+   "first_seen": "15:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131633008700440620",
+   "name": "澳洲 20 多家企業遭網攻：Woolworths、澳洲郵政、NAB 受害",
+   "summary": "Woolworths、Australia Post、NAB、Bunnings 等 20 多家澳洲企業與兩個政府部門遭網路攻擊，數百萬筆客戶資料外洩並造成供應中斷。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131633008700440620",
+   "first_seen": "15:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131477148187660509",
+   "name": "Deloitte 證實美國員工薪資資料遭駭",
+   "summary": "四大會計師事務所 Deloitte 證實攻擊者於 9 月 21 日存取了部分美國員工薪資紀錄中的個人資料。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131477148187660509",
+   "first_seen": "15:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131461187430727812",
+   "name": "Anthropic 測完 Model 7 後調高 AI 災難風險評估",
+   "summary": "Anthropic 本週把「自動化 AI 研究」風險從低調為不確定：Model 7 在其能力指標拿到 191 分、遠超公開對手，測試集已飽和 99%；Anthropic 延後訓練六週、調 100 多人轉做安全。",
+   "category": "AI",
+   "url": "https://x.com/i/trending/2131461187430727812",
+   "first_seen": "18:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131471822029767069",
+   "name": "Ryanair 約 50 萬名旅客資料外洩（第三方支付商 APEXX）",
+   "summary": "外洩發生在支付處理商 APEXX，而非 Ryanair 自家系統，付款與護照資料未外洩；Ryanair 已暫停經 APEXX 的所有付款並通知受影響旅客與資料保護主管機關。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131471822029767069",
+   "first_seen": "18:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131705384356258235",
+   "name": "PostHog 遭入侵：MCP 伺服器 SQL injection 被偷走 329 把 AI API 金鑰",
+   "summary": "攻擊者利用 PostHog MCP 伺服器一個已棄用端點的 SQL injection 漏洞，兩天內串連多個 bug，竊取明文存在 LLM traces、AI 對話與 SQL 查詢裡的 329 把第三方 AI 供應商 API 金鑰；PostHog 建議用戶預防性輪換金鑰。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131705384356258235",
+   "first_seen": "21:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131717204026503246",
+   "name": "三星電子經第三方雲端商遭駭，外洩逾 10GB 內部文件",
+   "summary": "駭客入侵替三星電子管理雲端工作流程系統的南韓雲端外包商，外洩數千份、超過 10GB 的內部文件；三星內部網路未直接被攻破，外洩範圍與是否含敏感資料仍在調查。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131717204026503246",
+   "first_seen": "21:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131729147168711041",
+   "name": "Greg Brockman：軟體正變得「用完即丟」，品味才是護城河",
+   "summary": "OpenAI 共同創辦人 Greg Brockman 表示 AI 進展讓軟體開發變得可拋棄，真正的競爭優勢是「品味」：設計判斷、領域專業，以及決定要做什麼。",
+   "category": "開發",
+   "url": "https://x.com/i/trending/2131729147168711041",
+   "first_seen": "21:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131723176560177290",
+   "name": "英國原子能管理局遭網攻，與微軟漏洞有關、多項營運暫停",
+   "summary": "管理英國國家核融合研究實驗室的 UKAEA 遭與微軟軟體漏洞相關的資安事件，部分微軟網路與電子郵件服務暫停；官方稱所有場址安全、不涉及核武或核電廠，正與 NCSC 合作復原，干擾預計延續到下週。",
+   "category": "資安",
+   "url": "https://x.com/i/trending/2131723176560177290",
+   "first_seen": "21:00",
+   "is_new_hourly": true
+  }
+ ],
+ "tech_posts": [
+  {
+   "id": "2131467464085262744",
+   "author_name": "Tibo",
+   "username": "thsottiaux",
+   "company": "OpenAI",
+   "company_key": "openai",
+   "role": "OpenAI Codex & ChatGPT 工程負責人",
+   "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage",
+   "summary": "OpenAI Codex 工程負責人 Tibo 力推 GPT-6.3 Astra：他說這是第一個「一切都到位」的模型，聰明、有效率又好用，原生支援影音理解，同級最強但以任務成本計卻很便宜，付費方案用量還提高 3 倍。",
+   "created_at": "2026-12-12 03:13",
+   "public_metrics": {
+    "bookmark_count": 1690,
+    "impression_count": 1096315,
+    "like_count": 20166,
+    "quote_count": 765,
+    "reply_count": 1668,
+    "retweet_count": 1473
+   },
+   "url": "https://x.com/thsottiaux/status/2131467464085262744",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131473806346813510",
+   "author_name": "Tibo",
+   "username": "thsottiaux",
+   "company": "OpenAI",
+   "company_key": "openai",
+   "role": "OpenAI Codex & ChatGPT 工程負責人",
+   "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks. https://t.co/wCg1t7Dqvs",
+   "summary": "Tibo 說明 GPT-6.3 Astra 上線細節：付費方案用量是先前 Astra 的 3 倍，更新桌面版或 CLI 即可使用；新的「persistent mode」能走得更遠、探索更多，最難的任務可能連續做好幾天。",
+   "created_at": "2026-12-12 03:38",
+   "public_metrics": {
+    "bookmark_count": 972,
+    "impression_count": 714346,
+    "like_count": 10638,
+    "quote_count": 254,
+    "reply_count": 971,
+    "retweet_count": 595
+   },
+   "url": "https://x.com/thsottiaux/status/2131473806346813510",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131281895103385616",
+   "author_name": "lauren",
+   "username": "poteto",
+   "company": "SpaceX / xAI",
+   "company_key": "spacex",
+   "role": "Grok Bot 工程師（前 React Compiler 核心）",
+   "text": "introducing software factories as code https://t.co/EGbga9rcNY",
+   "summary": "lauren（前 React Compiler 核心、現 Grok Bot 工程師）發表「software factories as code」——把軟體工廠寫成程式碼的新做法。",
+   "created_at": "2026-12-11 14:56",
+   "public_metrics": {
+    "bookmark_count": 4203,
+    "impression_count": 650167,
+    "like_count": 5468,
+    "quote_count": 92,
+    "reply_count": 334,
+    "retweet_count": 255
+   },
+   "url": "https://x.com/poteto/status/2131281895103385616",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131413884795760648",
+   "author_name": "DHH",
+   "username": "dhh",
+   "company": "37signals",
+   "company_key": "indie",
+   "role": "Ruby on Rails、Omarchy 作者；37signals CTO",
+   "text": "Half the running cost of Opus, better performance. This Rails eval is spot on for what it feels like to run Neon. https://t.co/sBbDjyD22I",
+   "summary": "DHH 引用一份 Rails 評測：Neon 的執行成本只有 Opus 的一半、表現卻更好，他說這份評測正好符合自己實際用 Neon 的感受。",
+   "created_at": "2026-12-11 23:40",
+   "public_metrics": {
+    "bookmark_count": 237,
+    "impression_count": 101571,
+    "like_count": 1885,
+    "quote_count": 11,
+    "reply_count": 131,
+    "retweet_count": 65
+   },
+   "url": "https://x.com/dhh/status/2131413884795760648",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131409696053461387",
+   "author_name": "Mitchell Hashimoto",
+   "username": "mitchellh",
+   "company": "Ghostty（前 HashiCorp）",
+   "company_key": "exbig",
+   "role": "Ghostty 作者；Terraform、Vagrant 作者",
+   "text": "I’ve been getting asked a lot about HashiCorps ongoing issues. I don’t typically comment on anything HC related anymore but I think due to the overwhelming questions I’ve been getting asked and the extraneous circumstances this demands some statement.\n\nFirst, this is terrible for their customers. No matter what horrors are happening internally, the lack of communication has been absolutely horrible and I’m so sorry. I would be livid (on either side).\n\nSecond, I don’t know what’s happening internally at HashiCorp. I don’t know anyone there anymore. I haven’t heard anything. I know the HC I worked at and built would never have behaved this way (comms), so I assume moronic IBM leadership is to blame. \n\nThird, for anyone still at HC, I suspect what’s happening internally is terrible and difficult. I’m not diminishing that and I wish the best that you can get on your feet. The technical issues are an issue but the thing that has made this 100x worse are the communications (or lack thereof). I hope you’re mad and you should be mad because comms is dragging you through the mud through silence. \n\nI don’t know anything that hasn’t been publicly said. I’ve been out of the company for about 4 years and I’ve been out of leadership for over 6. I have no special details to add. I just think it’s all terrible and my past relationship makes it hurt all the more. \n\nI’m going to defer ongoing information updates to @GergelyOrosz and I’ve been pointing customers reaching out to me to talk to him because he’s sourcing the best information right now. \n\nI’m sorry everyone. I’m not proud of what’s going on over there. If I could do anything more I would. Good luck.",
+   "summary": "Terraform／Vagrant 作者 Mitchell Hashimoto 罕見對 HashiCorp 近期事件發聲：他認為對客戶來說很糟、溝通更是災難，自己已離開公司約 4 年、不知內情，猜測是 IBM 領導層的問題，並請大家改看 Gergely Orosz 整理的資訊。",
+   "created_at": "2026-12-11 23:24",
+   "public_metrics": {
+    "bookmark_count": 712,
+    "impression_count": 793528,
+    "like_count": 4696,
+    "quote_count": 66,
+    "reply_count": 81,
+    "retweet_count": 292
+   },
+   "url": "https://x.com/mitchellh/status/2131409696053461387",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131396859348337018",
+   "author_name": "John Carmack",
+   "username": "ID_AA_Carmack",
+   "company": "Keen Technologies（前 Oculus）",
+   "company_key": "exbig",
+   "role": "AGI 研究；id Software 創辦人",
+   "text": "I have a bit better understanding now of one of the anti-AI stances: The “copyright maximalist”, that doesn’t necessarily hate the idea of AI, but thinks that the authors of the data the AI were trained on deserve more compensation.\n\nWhen you stand on the shoulders of giants, the giants should get paid.\n\nThat isn’t really the case today. When a human reads a book and builds things informed and inspired by the book, they don’t owe the author any additional compensation beyond the purchase price. Even if they produce a new book that competes with the original book. Even if they teach generations of students similar information.\n\nStill, it isn’t crazy to suggest that AI should be different.\n\nThere is a huge market in operation already for buying the rights to use data explicitly for AI training. This is “clean” data, that a copyright maximalist can’t complain about. The risk is all on the AI companies – they pay for it, whether it helps improve their model or not.\n\nIt is plausible that AI could go the other way, training on “everything”, then statistically attributing relative importance to each part of its training corpus, either in terms of impact to the final model weights, or impact to samples of the served tokens. Not obviously practical, but not against the laws of physics.\n\nSome people care deeply about the provenance of ideas, regardless of AI. They tend to be passionate about determining what was “first” in every category, and are supporters of the idea that patents justly encourage and reward inventors. I can imagine the win scenarios there – an obscure paper or blog written by an unknown author turns out to be deeply insightful and impactful, and they get a check for a million dollars.\n\nI’m in the “everything is a remix” camp, and don’t value claiming firsts nearly as much. I think existing fair use doctrine is reasonable, and no changes need to be made. I think it is likely that pursuing changes to address the copyright maximalist view would be net harmful for broader society, but I’m not so fervently opposed that I can’t have a nuanced discussion about them.",
+   "summary": "John Carmack 談「版權最大主義」的反 AI 立場：他理解「站在巨人肩上就該付錢給巨人」的想法，也提到已有購買訓練資料的市場、甚至可能做到訓練資料貢獻度歸因，但他自己屬於「一切都是 remix」派，認為現行合理使用原則就夠了。",
+   "created_at": "2026-12-11 22:33",
+   "public_metrics": {
+    "bookmark_count": 742,
+    "impression_count": 188286,
+    "like_count": 3288,
+    "quote_count": 81,
+    "reply_count": 440,
+    "retweet_count": 243
+   },
+   "url": "https://x.com/ID_AA_Carmack/status/2131396859348337018",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131469127340744881",
+   "author_name": "Noam Brown",
+   "username": "polynoamial",
+   "company": "OpenAI",
+   "company_key": "openai",
+   "role": "OpenAI 推理研究員",
+   "text": "I'm really excited we got persistent mode out! Persistent mode can run for longer, but it leads to better outputs. For the most important problems it's well worth the wait. https://t.co/byopq5SSfF",
+   "summary": "OpenAI 推理研究員 Noam Brown 很高興 persistent mode 上線：這個模式會跑得更久，但產出更好，對最重要的問題來說非常值得等待。",
+   "created_at": "2026-12-12 03:20",
+   "public_metrics": {
+    "bookmark_count": 80,
+    "impression_count": 40603,
+    "like_count": 795,
+    "quote_count": 7,
+    "reply_count": 21,
+    "retweet_count": 39
+   },
+   "url": "https://x.com/polynoamial/status/2131469127340744881",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131220746634695036",
+   "author_name": "Peter Steinberger",
+   "username": "steipete",
+   "company": "OpenAI／OpenClaw",
+   "company_key": "openai",
+   "role": "OpenClaw；PSPDFKit 創辦人",
+   "text": "Pushing releases while ignoring security reports is pretty wild. \n238 million downloads per month. https://t.co/qLikiy4HvO",
+   "summary": "Peter Steinberger 批評某個每月下載 2.38 億次的套件：一邊忽視資安漏洞回報、一邊照常推新版本，實在太誇張。",
+   "created_at": "2026-12-11 10:53",
+   "public_metrics": {
+    "bookmark_count": 44,
+    "impression_count": 52688,
+    "like_count": 212,
+    "quote_count": 0,
+    "reply_count": 39,
+    "retweet_count": 11
+   },
+   "url": "https://x.com/steipete/status/2131220746634695036",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131464844360716666",
+   "author_name": "Lydia Hallie ✨",
+   "username": "lydiahallie",
+   "company": "Anthropic",
+   "company_key": "anthropic",
+   "role": "Anthropic（Claude／Claude Code）",
+   "text": "We updated the Claude Code sandbox docs to make it more clear that it's a safety net, not a security boundary.\n\nIt limits where shell commands can write and connect, but it doesn't cover things like hooks, MCP servers, or file tools.\n\nThe sandbox itself hasn't changed. If you https://t.co/T4RxFISDKu",
+   "summary": "Anthropic 的 Lydia Hallie 說明 Claude Code sandbox 文件更新：sandbox 是安全網、不是安全邊界，它限制 shell 指令能寫哪裡、連到哪裡，但不涵蓋 hooks、MCP 伺服器和檔案工具；sandbox 本身沒有改變。",
+   "created_at": "2026-12-12 03:03",
+   "public_metrics": {
+    "bookmark_count": 258,
+    "impression_count": 42428,
+    "like_count": 778,
+    "quote_count": 8,
+    "reply_count": 85,
+    "retweet_count": 37
+   },
+   "url": "https://x.com/lydiahallie/status/2131464844360716666",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131404621071413378",
+   "author_name": "Sebastian Raschka",
+   "username": "rasbt",
+   "company": "獨立",
+   "company_key": "indie",
+   "role": "《Build a LLM From Scratch》作者",
+   "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs definitely help. \n\nHowever, in my view, this is not a new breakthrough here. We saw the same thing for Astra many months ago (also a looped architecture).\n\nAlso, it doesn’t mean that CoT is dead. This plot shows the performance of models without CoT. A looped transformer that uses CoT reasoning, in addition to the increased computation (reasoning) in latent space, can be even better.",
+   "summary": "Sebastian Raschka 評論 Anthropic「model 7」不靠 CoT 就大幅進步的 looped transformer 熱潮：他認為 looped 設計確實有幫助，但不算新突破（Astra 幾個月前就有），而且 CoT 沒死，looped 架構再加上 CoT 推理可能更好。",
+   "created_at": "2026-12-11 23:03",
+   "public_metrics": {
+    "bookmark_count": 232,
+    "impression_count": 48482,
+    "like_count": 548,
+    "quote_count": 10,
+    "reply_count": 65,
+    "retweet_count": 51
+   },
+   "url": "https://x.com/rasbt/status/2131404621071413378",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131546655342362767",
+   "author_name": "Sebastian Raschka",
+   "username": "rasbt",
+   "company": "獨立",
+   "company_key": "indie",
+   "role": "《Build a LLM From Scratch》作者",
+   "text": "Nice! Base model releases are rarer than we want them to be. (PS: This one happens to be a looped transformer).\n\nFrom the model card:\n- 24 layers; the middle 12 run 3 times with shared weights (48 layer applications per token)\n- Mixture-of-Experts (MoE), 8 of 128 experts per token\n- hybrid local/global attention\n- 26.4B total, 5.4B active (3.4B with a single pass; each extra loop adds ~1.0B)\n- ~20GB checkpoint in NVFP4/MXFP8, runs on a single DGX Spark\n\nSince it's the checkpoint before SFT and RL, it's maybe a nice testbed for research interested in looking at how much of the looping benefit is already there after pre-training vs. what post-training adds.\n\nBelow the architecture drawing I posted a few weeks ago (the base model shares the same design).",
+   "summary": "Raschka 整理 Thinking Machines 新釋出的 base model（looped transformer）重點：24 層中間 12 層共享權重跑 3 次、128 選 8 的 MoE、26.4B 總參數／5.4B 活躍、約 20GB 可在單台 DGX Spark 跑；因為是 SFT／RL 前的檢查點，很適合研究 looping 的好處有多少來自預訓練。",
+   "created_at": "2026-12-12 08:28",
+   "public_metrics": {
+    "bookmark_count": 727,
+    "impression_count": 43464,
+    "like_count": 1230,
+    "quote_count": 10,
+    "reply_count": 44,
+    "retweet_count": 151
+   },
+   "url": "https://x.com/rasbt/status/2131546655342362767",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131440812827525386",
+   "author_name": "Guillermo Rauch",
+   "username": "rauchg",
+   "company": "Vercel",
+   "company_key": "vercel",
+   "role": "Vercel CEO（Next.js、Socket.io 作者，常發技術內容）",
+   "text": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
+   "summary": "Vercel CEO Guillermo Rauch 說 Vercel 的出貨速度加快到驚人，而且越用 Vercel 打造 Vercel 就越快，順便調侃當初質疑 AI 寫程式值不值得的人。",
+   "created_at": "2026-12-12 01:27",
+   "public_metrics": {
+    "bookmark_count": 28,
+    "impression_count": 36674,
+    "like_count": 454,
+    "quote_count": 7,
+    "reply_count": 99,
+    "retweet_count": 10
+   },
+   "url": "https://x.com/rauchg/status/2131440812827525386",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131204708010180979",
+   "author_name": "Larsen Cundric",
+   "username": "larsencc",
+   "company": "SpaceX / xAI",
+   "company_key": "spacex",
+   "role": "@grok / @bot 工程師",
+   "text": "Agents made writing code basically free.\n\nNow everyone's agents are sitting in the same CI queue.\n\nWhoever solves CI will be the second trillionaire.",
+   "summary": "Larsen Cundric（@grok 工程師）觀察：agent 讓寫程式幾乎免費，但現在大家的 agent 都卡在同一個 CI 佇列，誰解決 CI 誰就是下一個兆萬富翁。",
+   "created_at": "2026-12-11 09:49",
+   "public_metrics": {
+    "bookmark_count": 33,
+    "impression_count": 17908,
+    "like_count": 174,
+    "quote_count": 5,
+    "reply_count": 37,
+    "retweet_count": 9
+   },
+   "url": "https://x.com/larsencc/status/2131204708010180979",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131334654477165037",
+   "author_name": "Armin Ronacher ⇌",
+   "username": "mitsuhiko",
+   "company": "獨立",
+   "company_key": "indie",
+   "role": "Flask 作者",
+   "text": "Since we got some questions of why Radius: it exists as the one place that Earendil is going to make money. Not necessarily with what it has today, but with value added services that should make sense for the products we build. It's entirely optional and will continue to be!",
+   "summary": "Flask 作者 Armin Ronacher 解釋為什麼做 Radius：它是 Earendil 唯一打算賺錢的地方，未來會提供和自家產品相關的加值服務，而且會一直維持選用、不強迫。",
+   "created_at": "2026-12-11 18:25",
+   "public_metrics": {
+    "bookmark_count": 28,
+    "impression_count": 19345,
+    "like_count": 337,
+    "quote_count": 2,
+    "reply_count": 21,
+    "retweet_count": 7
+   },
+   "url": "https://x.com/mitsuhiko/status/2131334654477165037",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131341530501877865",
+   "author_name": "Philipp Schmid",
+   "username": "_philschmid",
+   "company": "Google / DeepMind",
+   "company_key": "google",
+   "role": "DeepMind 開發者關係工程師（Gemini）",
+   "text": "We shipped Gemini Transcribe 1 and Gemini Transcribe Live 1 yesterday, both come with a free tier in Gemini API. Here are 4 things you can build in an afternoon:\n\n- Multi-speaker call notes: separate up to 8 speakers from one mixed track on recordings under 15 minutes\n- https://t.co/saD9EdEA8D",
+   "summary": "DeepMind 的 Philipp Schmid 介紹昨天推出的 Gemini Transcribe 1 和 Transcribe Live 1（Gemini API 有免費額度），並列出一個下午就能做的應用，例如從混音錄音中分離最多 8 位講者做會議筆記。",
+   "created_at": "2026-12-11 18:53",
+   "public_metrics": {
+    "bookmark_count": 172,
+    "impression_count": 17634,
+    "like_count": 281,
+    "quote_count": 3,
+    "reply_count": 36,
+    "retweet_count": 18
+   },
+   "url": "https://x.com/_philschmid/status/2131341530501877865",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131262832260043045",
+   "author_name": "Scott Hanselman 🌮",
+   "username": "shanselman",
+   "company": "Microsoft / GitHub",
+   "company_key": "microsoft",
+   "role": "Microsoft 開發者社群 VP（Windows／.NET 實作分享）",
+   "text": "Exploring my Surface Laptop Ultra\nTwo very different local AI models, offline on a Surface with RTX Spark N1X + 128 GB:\n\n🧠 Qwen3.8 Flash Next 125B: 3/3 coding tasks passed\n⚡ Qwen4-35B-A3B Q8:  faster, and reads ~471K tokens in one prompt\n\n80 GB of GPU memory (out of 128GB) https://t.co/mohQr5FxrN",
+   "summary": "Scott Hanselman 在 Surface Laptop Ultra（RTX Spark N1X、128GB）離線跑兩個本地模型：Qwen3.8 Flash Next 125B 通過 3/3 個程式任務；Qwen4-35B-A3B Q8 較快、一次能讀約 47.1 萬 token，用掉 80GB GPU 記憶體。",
+   "created_at": "2026-12-11 13:40",
+   "public_metrics": {
+    "bookmark_count": 49,
+    "impression_count": 16456,
+    "like_count": 199,
+    "quote_count": 0,
+    "reply_count": 25,
+    "retweet_count": 11
+   },
+   "url": "https://x.com/shanselman/status/2131262832260043045",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131497608992678109",
+   "author_name": "Simon Willison",
+   "username": "simonw",
+   "company": "獨立",
+   "company_key": "indie",
+   "role": "Datasette、Django 共同作者；LLM 工具實測",
+   "text": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the back foot and pedal in front of the tire when it should be behind it https://t.co/ICOcBPqTDY https://t.co/4XW1pVgiDI",
+   "summary": "Simon Willison 用他的招牌「鵜鶘騎腳踏車」測 GPT-6.3 Astra：xhigh 設定畫得很好，max 設定反而把後腳和踏板畫到輪胎前面。",
+   "created_at": "2026-12-12 05:13",
+   "public_metrics": {
+    "bookmark_count": 24,
+    "impression_count": 25724,
+    "like_count": 239,
+    "quote_count": 5,
+    "reply_count": 68,
+    "retweet_count": 13
+   },
+   "url": "https://x.com/simonw/status/2131497608992678109",
+   "first_seen": "08:00",
+   "is_new_hourly": false
+  },
+  {
+   "id": "2131560563985756662",
+   "author_name": "Guillermo Rauch",
+   "username": "rauchg",
+   "company": "Vercel",
+   "company_key": "vercel",
+   "role": "Vercel CEO（Next.js、Socket.io 作者，常發技術內容）",
+   "text": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University.\n\nhttps://t.co/FhpF4YRGre\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6",
+   "summary": "Guillermo Rauch 用 NVIDIA 與大連理工的開源研究 NeDO（Neural Deformable Optimizer）做了 Vercel 商店 demo，讚嘆這項布料物理研究能在瀏覽器裡流暢執行。",
+   "created_at": "2026-12-12 09:23",
+   "public_metrics": {
+    "bookmark_count": 521,
+    "impression_count": 35615,
+    "like_count": 627,
+    "quote_count": 5,
+    "reply_count": 53,
+    "retweet_count": 32
+   },
+   "url": "https://x.com/rauchg/status/2131560563985756662",
+   "first_seen": "12:00",
+   "is_new_hourly": true
+  },
+  {
+   "id": "2131613144229314738",
+   "author_name": "Kenton Varda",
+   "username": "KentonVarda",
+   "company": "Cloudflare",
+   "company_key": "cloudflare",
+   "role": "Cloudflare Workers 技術負責人（Cap'n Proto 作者）",
+   "text": "GPT-6.3 Astra is the first LLM that can draw pixel art that I would actually be willing to put in a game.\n\nPixelLab is, of course, still way faster and cheaper.\n\nNano Banana 3 fails to stick to a consistent pixel grid, though I didn't work too hard at prompting it. https://t.co/ZowUy5S2zi",
+   "summary": "Kenton Varda 說 GPT-6.3 Astra 是第一個畫得出他願意放進遊戲的像素畫的 LLM，PixelLab 仍更快更便宜，Nano Banana 3 則守不住一致的像素格。",
+   "created_at": "2026-12-12 12:52",
+   "public_metrics": {
+    "bookmark_count": 149,
+    "impression_count": 16621,
+    "like_count": 361,
+    "quote_count": 3,
+    "reply_count": 29,
+    "retweet_count": 12
+   },
+   "url": "https://x.com/KentonVarda/status/2131613144229314738",
+   "first_seen": "18:00",
+   "is_new_hourly": true
+  }
+ ],
+ "tech_fetched_at": "2026-12-12 21:00 台北時間",
+ "tech_since_id": "2131727286055420329",
+ "ai_picks": [
+  {
+   "batch": "09:00",
+   "kind": "overnight",
+   "items": [
+    {
+     "url": "https://x.com/ArtificialAnlys/status/2131467789378683090",
+     "username": "ArtificialAnlys",
+     "reason": "第三方評測：GPT-6.3 Astra 在 Intelligence Index 排第 2，只比 Claude Fable 5.2 低 1 分、每任務成本約低 4 倍，附定價細節。",
+     "author_name": "Artificial Analysis",
+     "id": "2131467789378683090",
+     "like_count": 2187,
+     "repost_count": 208,
+     "view_count": 361859
+    },
+    {
+     "url": "https://x.com/kimmonismus/status/2131466531229818944",
+     "username": "kimmonismus",
+     "reason": "GPT-6.3 Astra 重點整理：OpenAI 宣稱 agentic coding 勝過 Claude Fable 5.2、成本只有十分之一，付費方案用量 3 倍。",
+     "author_name": "Chubby♨️",
+     "id": "2131466531229818944",
+     "like_count": 1111,
+     "repost_count": 67,
+     "view_count": 85674
+    },
+    {
+     "url": "https://x.com/thehypedotnews/status/2131475901363671415",
+     "username": "thehypedotnews",
+     "reason": "GPT-6.3 Astra 對比 Fable 5.2 實測：兩個模型都用同一段影片把 xQc 的 Claude Code 吐槽重建成體素動畫並對上語音。",
+     "author_name": "thehype.",
+     "id": "2131475901363671415",
+     "like_count": 358,
+     "repost_count": 9,
+     "view_count": 37388
+    }
+   ]
+  },
+  {
+   "batch": "12:00",
+   "kind": "hourly",
+   "items": [
+    {
+     "url": "https://x.com/thsottiaux/status/2131602423676641488",
+     "username": "thsottiaux",
+     "reason": "Codex 工程負責人 Tibo 在 GPT-6.3 Astra 上線日宣布「Reset landed」，是這段時間 AI coding 圈互動最高的貼文。",
+     "author_name": "Tibo",
+     "id": "2131602423676641488",
+     "like_count": 1021,
+     "repost_count": 65,
+     "view_count": 33290
+    }
+   ]
+  },
+  {
+   "batch": "15:00",
+   "kind": "hourly",
+   "items": [
+    {
+     "url": "https://x.com/thsottiaux/status/2131634402371518654",
+     "username": "thsottiaux",
+     "reason": "Codex 負責人分享 GPT-6.3 Astra 實用技巧：在 prompt 裡給時間限制（「2 分鐘內要」或「慢慢做、要精緻」），模型會照著調整。",
+     "author_name": "Tibo",
+     "id": "2131634402371518654",
+     "like_count": 4534,
+     "repost_count": 245,
+     "view_count": 179718
+    },
+    {
+     "url": "https://x.com/ThePrimeagen/status/2131605371185750234",
+     "username": "ThePrimeagen",
+     "reason": "長期質疑 AI 寫程式的 ThePrimeagen 說自己已進入「不敢相信以前是手寫程式」的階段，引發熱烈討論。",
+     "author_name": "ThePrimeagen",
+     "id": "2131605371185750234",
+     "like_count": 2952,
+     "repost_count": 94,
+     "view_count": 80976
+    }
+   ]
+  }
+ ]
+}

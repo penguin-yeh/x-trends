@@ -1,0 +1,802 @@
+{
+  "verified_at": "2026-10-28 10:20 台北時間（get_users_by_usernames 確認存在 + 合併搜尋抽查近兩週原創貼文）",
+  "principles": [
+    "夠熱門、有影響力的資深工程師／研究員，常在 X 分享技術想法、實作、觀點",
+    "在職或已離職都可以；公司標籤寫現在的公司（已離開大廠的寫新公司，並在職稱註明「前 X」）",
+    "純軟／AI 為主；官方帳號不放，純 CEO 宣傳型少放（只留常發技術內容的，例如 Rauch、Malte Ubl）",
+    "近兩週要有原創貼文（用合併搜尋抽查），幾乎不發文的拿掉；公司不用強制平均，但不偏某一家",
+    "用 get_users_by_usernames 確認帳號存在"
+  ],
+  "companies": {
+    "google": {
+      "label": "Google / DeepMind",
+      "color": "#4285f4"
+    },
+    "spacex": {
+      "label": "SpaceX / xAI",
+      "color": "#7f8c99"
+    },
+    "anthropic": {
+      "label": "Anthropic",
+      "color": "#d97757"
+    },
+    "openai": {
+      "label": "OpenAI",
+      "color": "#10a37f"
+    },
+    "meta": {
+      "label": "Meta",
+      "color": "#0866ff"
+    },
+    "microsoft": {
+      "label": "Microsoft / GitHub",
+      "color": "#00a4ef"
+    },
+    "aws": {
+      "label": "Amazon / AWS",
+      "color": "#ff9900"
+    },
+    "stripe": {
+      "label": "Stripe",
+      "color": "#635bff"
+    },
+    "vercel": {
+      "label": "Vercel",
+      "color": "#8b98a5"
+    },
+    "cloudflare": {
+      "label": "Cloudflare",
+      "color": "#f38020"
+    },
+    "shopify": {
+      "label": "Shopify",
+      "color": "#95bf47"
+    },
+    "nvidia": {
+      "label": "NVIDIA",
+      "color": "#76b900"
+    },
+    "exbig": {
+      "label": "前大廠／新創",
+      "color": "#c77dff"
+    },
+    "indie": {
+      "label": "獨立開發者",
+      "color": "#1d9bf0"
+    }
+  },
+  "accounts": [
+    {
+      "username": "OfficialLoganK",
+      "id": "284333988",
+      "name": "Logan Kilpatrick",
+      "company_key": "google",
+      "company": "Google / DeepMind",
+      "note": "Gemini API / AI Studio 產品負責人",
+      "evidence": "bio: Google DeepMind"
+    },
+    {
+      "username": "_philschmid",
+      "id": "1141052916570214400",
+      "name": "Philipp Schmid",
+      "company_key": "google",
+      "company": "Google / DeepMind",
+      "note": "DeepMind 開發者關係工程師（Gemini）",
+      "evidence": "bio: @GoogleDeepMind"
+    },
+    {
+      "username": "rakyll",
+      "id": "10809412",
+      "name": "Jaana Dogan",
+      "company_key": "google",
+      "company": "Google / DeepMind",
+      "note": "Google ML/AI 系統資深工程師（Go、可觀測性老手）",
+      "evidence": "bio: ML/AI Systems at Google"
+    },
+    {
+      "username": "sedielem",
+      "id": "2902658140",
+      "name": "Sander Dieleman",
+      "company_key": "google",
+      "company": "Google / DeepMind",
+      "note": "DeepMind 研究科學家（擴散模型）",
+      "evidence": "bio: Research Scientist @GoogleDeepMind"
+    },
+    {
+      "username": "DynamicWebPaige",
+      "id": "18104734",
+      "name": "Paige Bailey",
+      "company_key": "google",
+      "company": "Google / DeepMind",
+      "note": "DeepMind 開發者關係工程負責人",
+      "evidence": "bio: Google DeepMind"
+    },
+    {
+      "username": "poteto",
+      "id": "2832427459",
+      "name": "lauren",
+      "company_key": "spacex",
+      "company": "SpaceX / xAI",
+      "note": "Grok Bot 工程師（前 React Compiler 核心）",
+      "evidence": "bio: SpaceX / Grok Bot"
+    },
+    {
+      "username": "larsencc",
+      "id": "1899375311680372736",
+      "name": "Larsen Cundric",
+      "company_key": "spacex",
+      "company": "SpaceX / xAI",
+      "note": "@grok / @bot 工程師",
+      "evidence": "bio: @grok @bot"
+    },
+    {
+      "username": "ericzakariasson",
+      "id": "505835394",
+      "name": "eric zakariasson",
+      "company_key": "spacex",
+      "company": "SpaceX / xAI",
+      "note": "Grok Bot 開發者體驗／工程",
+      "evidence": "bio: SpaceX"
+    },
+    {
+      "username": "lingxi",
+      "id": "899564621631299585",
+      "name": "Lingxi",
+      "company_key": "spacex",
+      "company": "SpaceX / xAI",
+      "note": "SpaceX 工程",
+      "evidence": "bio: engineering @SpaceX"
+    },
+    {
+      "username": "milichab",
+      "id": "2867234365",
+      "name": "Andrew Milich",
+      "company_key": "spacex",
+      "company": "SpaceX / xAI",
+      "note": "SpaceX／Cursor 工程",
+      "evidence": "bio: SpaceX"
+    },
+    {
+      "username": "felixrieseberg",
+      "id": "28576494",
+      "name": "Felix Rieseberg",
+      "company_key": "anthropic",
+      "company": "Anthropic",
+      "note": "Anthropic 工程（Claude 桌面版；Electron 維護者）",
+      "evidence": "bio: Anthropic"
+    },
+    {
+      "username": "lydiahallie",
+      "id": "879696238953865217",
+      "name": "Lydia Hallie",
+      "company_key": "anthropic",
+      "company": "Anthropic",
+      "note": "Anthropic（Claude／Claude Code）",
+      "evidence": "bio: Anthropic"
+    },
+    {
+      "username": "addyosmani",
+      "id": "35432643",
+      "name": "Addy Osmani",
+      "company_key": "anthropic",
+      "company": "Anthropic",
+      "note": "Anthropic Claude Code（前 Google Chrome 工程主管）",
+      "evidence": "bio: Claude Code @AnthropicAI"
+    },
+    {
+      "username": "bcherny",
+      "id": "159337660",
+      "name": "Boris Cherny",
+      "company_key": "anthropic",
+      "company": "Anthropic",
+      "note": "Claude Code 創建者",
+      "evidence": "bio: Claude @anthropicai"
+    },
+    {
+      "username": "polynoamial",
+      "id": "825088493764407298",
+      "name": "Noam Brown",
+      "company_key": "openai",
+      "company": "OpenAI",
+      "note": "OpenAI 推理研究員",
+      "evidence": "bio: OpenAI"
+    },
+    {
+      "username": "thsottiaux",
+      "id": "1953337039510003712",
+      "name": "Tibo",
+      "company_key": "openai",
+      "company": "OpenAI",
+      "note": "OpenAI Codex & ChatGPT 工程負責人",
+      "evidence": "bio: Codex & ChatGPT @OpenAI"
+    },
+    {
+      "username": "romainhuet",
+      "id": "3946301",
+      "name": "Romain Huet",
+      "company_key": "openai",
+      "company": "OpenAI",
+      "note": "OpenAI 開發者體驗負責人（Codex、API）",
+      "evidence": "bio: Head of Developer Experience @OpenAI"
+    },
+    {
+      "username": "steipete",
+      "id": "25401953",
+      "name": "Peter Steinberger",
+      "company_key": "openai",
+      "company": "OpenAI／OpenClaw",
+      "note": "OpenClaw；PSPDFKit 創辦人",
+      "evidence": "bio: @OpenClaw + @OpenAI"
+    },
+    {
+      "username": "giffmana",
+      "id": "2236047510",
+      "name": "Lucas Beyer",
+      "company_key": "meta",
+      "company": "Meta",
+      "note": "Meta 研究員（前 OpenAI、DeepMind）",
+      "evidence": "bio: Researcher (now: Meta)"
+    },
+    {
+      "username": "jaseweston",
+      "id": "14551614",
+      "name": "Jason Weston",
+      "company_key": "meta",
+      "company": "Meta",
+      "note": "Meta 資深總監暨研究科學家（LLM、自我改進 AI）",
+      "evidence": "bio: Senior Director & RS @Meta"
+    },
+    {
+      "username": "ezyang",
+      "id": "14930686",
+      "name": "Edward Z. Yang",
+      "company_key": "meta",
+      "company": "Meta",
+      "note": "Meta PyTorch 核心工程師",
+      "evidence": "bio: I work on PyTorch at Meta"
+    },
+    {
+      "username": "davidfowl",
+      "id": "19481808",
+      "name": "David Fowler",
+      "company_key": "microsoft",
+      "company": "Microsoft / GitHub",
+      "note": "Microsoft 傑出工程師（ASP.NET Core、Aspire、SignalR）",
+      "evidence": "bio: Distinguished Engineer at Microsoft"
+    },
+    {
+      "username": "burkeholland",
+      "id": "14679272",
+      "name": "Burke Holland",
+      "company_key": "microsoft",
+      "company": "Microsoft / GitHub",
+      "note": "GitHub Copilot／VS Code",
+      "evidence": "bio: GitHub Copilot"
+    },
+    {
+      "username": "shanselman",
+      "id": "5676102",
+      "name": "Scott Hanselman",
+      "company_key": "microsoft",
+      "company": "Microsoft / GitHub",
+      "note": "Microsoft 開發者社群 VP（Windows／.NET 實作分享）",
+      "evidence": "bio: Microsoft"
+    },
+    {
+      "username": "DrJimFan",
+      "id": "1007413134",
+      "name": "Jim Fan",
+      "company_key": "nvidia",
+      "company": "NVIDIA",
+      "note": "NVIDIA 機器人總監、傑出科學家",
+      "evidence": "bio: NVIDIA Director of Robotics"
+    },
+    {
+      "username": "clare_liguori",
+      "id": "803133209177272321",
+      "name": "Clare Liguori",
+      "company_key": "aws",
+      "company": "Amazon / AWS",
+      "note": "AWS 資深首席工程師（Kiro、Strands Agents、MCP 維護者）",
+      "evidence": "bio: Senior Principal Engineer, AWS Agentic AI"
+    },
+    {
+      "username": "stevekaliski",
+      "id": "207708725",
+      "name": "Steve Kaliski",
+      "company_key": "stripe",
+      "company": "Stripe",
+      "note": "Stripe AI／Agent 商務",
+      "evidence": "bio: ai, agents, commerce @stripe"
+    },
+    {
+      "username": "jeff_weinstein",
+      "id": "14707959",
+      "name": "Jeff Weinstein",
+      "company_key": "stripe",
+      "company": "Stripe",
+      "note": "Stripe 產品（Link、agent 支付）",
+      "evidence": "bio: product at @stripe"
+    },
+    {
+      "username": "cramforce",
+      "id": "15534471",
+      "name": "Malte Ubl",
+      "company_key": "vercel",
+      "company": "Vercel",
+      "note": "Vercel CTO（技術型，常分享實作）",
+      "evidence": "bio: @Vercel CTO"
+    },
+    {
+      "username": "acdlite",
+      "id": "21782915",
+      "name": "Andrew Clark",
+      "company_key": "vercel",
+      "company": "Vercel",
+      "note": "React 核心團隊／Next.js @ Vercel",
+      "evidence": "bio: @reactjs core team, @nextjs, @vercel"
+    },
+    {
+      "username": "rauchg",
+      "id": "15540222",
+      "name": "Guillermo Rauch",
+      "company_key": "vercel",
+      "company": "Vercel",
+      "note": "Vercel CEO（Next.js、Socket.io 作者，常發技術內容）",
+      "evidence": "bio: @vercel CEO"
+    },
+    {
+      "username": "KentonVarda",
+      "id": "17459118",
+      "name": "Kenton Varda",
+      "company_key": "cloudflare",
+      "company": "Cloudflare",
+      "note": "Cloudflare Workers 技術負責人（Cap'n Proto 作者）",
+      "evidence": "bio: Tech lead for @Cloudflare Workers"
+    },
+    {
+      "username": "irvinebroque",
+      "id": "191977049",
+      "name": "Brendan Irvine-Broque",
+      "company_key": "cloudflare",
+      "company": "Cloudflare",
+      "note": "Cloudflare Workers 產品資深總監",
+      "evidence": "bio: sr director of product, workers @cloudflare"
+    },
+    {
+      "username": "tenderlove",
+      "id": "14761655",
+      "name": "Aaron Patterson",
+      "company_key": "shopify",
+      "company": "Shopify",
+      "note": "Shopify 工程師（Ruby／Rails 核心）",
+      "evidence": "bio: Job: @Shopify"
+    },
+    {
+      "username": "JeffDean",
+      "id": "911297187664949248",
+      "name": "Jeff Dean",
+      "company_key": "exbig",
+      "company": "Discovery Loop（前 Google 首席科學家）",
+      "note": "Discovery Loop 共同創辦人；TPU、TensorFlow、MapReduce、Bigtable",
+      "evidence": "bio: Former Chief Scientist, Google"
+    },
+    {
+      "username": "fchollet",
+      "id": "68746721",
+      "name": "François Chollet",
+      "company_key": "exbig",
+      "company": "Ndea（前 Google）",
+      "note": "Keras、ARC-AGI 作者",
+      "evidence": "bio: Co-founder @ndea, Creator of Keras"
+    },
+    {
+      "username": "soumithchintala",
+      "id": "70831441",
+      "name": "Soumith Chintala",
+      "company_key": "exbig",
+      "company": "Thinking Machines（前 Meta）",
+      "note": "PyTorch 共同創辦人",
+      "evidence": "bio: @thinkymachines, Cofounded @PyTorch"
+    },
+    {
+      "username": "cHHillee",
+      "id": "117233133",
+      "name": "Horace He",
+      "company_key": "exbig",
+      "company": "Thinking Machines（前 PyTorch／Meta）",
+      "note": "PyTorch 編譯器／效能",
+      "evidence": "bio: @thinkymachines, Formerly @PyTorch"
+    },
+    {
+      "username": "jaredpalmer",
+      "id": "44936471",
+      "name": "Jared Palmer",
+      "company_key": "exbig",
+      "company": "Cognition（前 Microsoft、Vercel）",
+      "note": "Devin 工程 VP；Turborepo 作者",
+      "evidence": "bio: vp of engineering @cognition"
+    },
+    {
+      "username": "mitchellh",
+      "id": "12819682",
+      "name": "Mitchell Hashimoto",
+      "company_key": "exbig",
+      "company": "Ghostty（前 HashiCorp）",
+      "note": "Ghostty 作者；Terraform、Vagrant 作者",
+      "evidence": "bio: Creator of Ghostty, Prev founded @HashiCorp"
+    },
+    {
+      "username": "ID_AA_Carmack",
+      "id": "175624200",
+      "name": "John Carmack",
+      "company_key": "exbig",
+      "company": "Keen Technologies（前 Oculus）",
+      "note": "AGI 研究；id Software 創辦人",
+      "evidence": "bio: AGI at Keen Technologies, former CTO Oculus VR"
+    },
+    {
+      "username": "simonw",
+      "id": "12497",
+      "name": "Simon Willison",
+      "company_key": "indie",
+      "company": "獨立",
+      "note": "Datasette、Django 共同作者；LLM 工具實測",
+      "evidence": "bio: Creator @datasetteproj, co-creator Django"
+    },
+    {
+      "username": "swyx",
+      "id": "33521530",
+      "name": "swyx",
+      "company_key": "indie",
+      "company": "Latent Space",
+      "note": "AI Engineer 社群、Latent Space podcast",
+      "evidence": "bio: @latentspacepod @aidotengineer"
+    },
+    {
+      "username": "ThePrimeagen",
+      "id": "291797158",
+      "name": "ThePrimeagen",
+      "company_key": "indie",
+      "company": "獨立（前 Netflix）",
+      "note": "程式直播主、Vim",
+      "evidence": "account exists; 24h 原創貼文"
+    },
+    {
+      "username": "dhh",
+      "id": "14561327",
+      "name": "DHH",
+      "company_key": "indie",
+      "company": "37signals",
+      "note": "Ruby on Rails、Omarchy 作者；37signals CTO",
+      "evidence": "bio: Creator of Ruby on Rails, CTO of 37signals"
+    },
+    {
+      "username": "mitsuhiko",
+      "id": "12963432",
+      "name": "Armin Ronacher",
+      "company_key": "indie",
+      "company": "獨立",
+      "note": "Flask 作者",
+      "evidence": "bio: Creator of Flask"
+    },
+    {
+      "username": "antirez",
+      "id": "5813712",
+      "name": "antirez",
+      "company_key": "indie",
+      "company": "獨立",
+      "note": "Redis 作者",
+      "evidence": "bio + 24h 原創貼文"
+    },
+    {
+      "username": "thorstenball",
+      "id": "414333187",
+      "name": "Thorsten Ball",
+      "company_key": "indie",
+      "company": "Amp",
+      "note": "Amp coding agent；《Writing an Interpreter in Go》作者",
+      "evidence": "bio: Working on @ampcode"
+    },
+    {
+      "username": "kentcdodds",
+      "id": "389681470",
+      "name": "Kent C. Dodds",
+      "company_key": "indie",
+      "company": "獨立",
+      "note": "Testing Library、Epic Web 講師",
+      "evidence": "bio: Dev, Educator"
+    },
+    {
+      "username": "rasbt",
+      "id": "865622395",
+      "name": "Sebastian Raschka",
+      "company_key": "indie",
+      "company": "獨立",
+      "note": "《Build a LLM From Scratch》作者",
+      "evidence": "bio: ML/AI research engineer"
+    },
+    {
+      "username": "threepointone",
+      "id": "1593171",
+      "name": "Sunil Pai",
+      "company_key": "indie",
+      "company": "獨立（PartyKit）",
+      "note": "前 Cloudflare agents／PartyKit",
+      "evidence": "account exists; 24h 原創貼文"
+    }
+  ],
+  "query_groups": [
+    {
+      "name": "A",
+      "companies": [
+        "Google / DeepMind",
+        "Cloudflare",
+        "Shopify",
+        "NVIDIA"
+      ],
+      "usernames": [
+        "OfficialLoganK",
+        "_philschmid",
+        "rakyll",
+        "sedielem",
+        "DynamicWebPaige",
+        "DrJimFan",
+        "KentonVarda",
+        "irvinebroque",
+        "tenderlove"
+      ],
+      "query": "(from:OfficialLoganK OR from:_philschmid OR from:rakyll OR from:sedielem OR from:DynamicWebPaige OR from:DrJimFan OR from:KentonVarda OR from:irvinebroque OR from:tenderlove) -is:retweet -is:reply"
+    },
+    {
+      "name": "B",
+      "companies": [
+        "SpaceX / xAI",
+        "Stripe",
+        "Amazon / AWS"
+      ],
+      "usernames": [
+        "poteto",
+        "larsencc",
+        "ericzakariasson",
+        "lingxi",
+        "milichab",
+        "clare_liguori",
+        "stevekaliski",
+        "jeff_weinstein"
+      ],
+      "query": "(from:poteto OR from:larsencc OR from:ericzakariasson OR from:lingxi OR from:milichab OR from:clare_liguori OR from:stevekaliski OR from:jeff_weinstein) -is:retweet -is:reply"
+    },
+    {
+      "name": "C",
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "usernames": [
+        "felixrieseberg",
+        "lydiahallie",
+        "addyosmani",
+        "bcherny",
+        "polynoamial",
+        "thsottiaux",
+        "romainhuet",
+        "steipete"
+      ],
+      "query": "(from:felixrieseberg OR from:lydiahallie OR from:addyosmani OR from:bcherny OR from:polynoamial OR from:thsottiaux OR from:romainhuet OR from:steipete) -is:retweet -is:reply"
+    },
+    {
+      "name": "D",
+      "companies": [
+        "Meta",
+        "Microsoft / GitHub",
+        "Vercel"
+      ],
+      "usernames": [
+        "giffmana",
+        "jaseweston",
+        "ezyang",
+        "davidfowl",
+        "burkeholland",
+        "shanselman",
+        "cramforce",
+        "acdlite",
+        "rauchg"
+      ],
+      "query": "(from:giffmana OR from:jaseweston OR from:ezyang OR from:davidfowl OR from:burkeholland OR from:shanselman OR from:cramforce OR from:acdlite OR from:rauchg) -is:retweet -is:reply"
+    },
+    {
+      "name": "E",
+      "companies": [
+        "前大廠／新創"
+      ],
+      "usernames": [
+        "JeffDean",
+        "fchollet",
+        "soumithchintala",
+        "cHHillee",
+        "jaredpalmer",
+        "mitchellh",
+        "ID_AA_Carmack"
+      ],
+      "query": "(from:JeffDean OR from:fchollet OR from:soumithchintala OR from:cHHillee OR from:jaredpalmer OR from:mitchellh OR from:ID_AA_Carmack) -is:retweet -is:reply"
+    },
+    {
+      "name": "F",
+      "companies": [
+        "獨立開發者"
+      ],
+      "usernames": [
+        "simonw",
+        "swyx",
+        "ThePrimeagen",
+        "dhh",
+        "mitsuhiko",
+        "antirez",
+        "thorstenball",
+        "kentcdodds",
+        "rasbt",
+        "threepointone"
+      ],
+      "query": "(from:simonw OR from:swyx OR from:ThePrimeagen OR from:dhh OR from:mitsuhiko OR from:antirez OR from:thorstenball OR from:kentcdodds OR from:rasbt OR from:threepointone) -is:retweet -is:reply"
+    }
+  ],
+  "removed": [
+    {
+      "username": "sundarpichai",
+      "reason": "CEO／官方型，非工程師分享"
+    },
+    {
+      "username": "demishassabis",
+      "reason": "高層，非工程師分享"
+    },
+    {
+      "username": "koraykv",
+      "reason": "高層"
+    },
+    {
+      "username": "joshwoodward",
+      "reason": "高層"
+    },
+    {
+      "username": "GoogleDeepMind",
+      "reason": "官方帳號"
+    },
+    {
+      "username": "GoogleAI",
+      "reason": "官方帳號"
+    },
+    {
+      "username": "NVIDIAAI",
+      "reason": "官方帳號"
+    },
+    {
+      "username": "satyanadella",
+      "reason": "CEO"
+    },
+    {
+      "username": "osanseviero",
+      "reason": "在職 Google 但近 7 天只 1 則原創貼文"
+    },
+    {
+      "username": "NeelNanda5",
+      "reason": "近 7 天 0 則原創"
+    },
+    {
+      "username": "YiTayML / mgechev / ammaar / shaneguML",
+      "reason": "在職 Google，但 Google 已 5 人、為了公司比例不再加"
+    },
+    {
+      "username": "trq212",
+      "reason": "bio 寫 formerly Claude Code，已離開"
+    },
+    {
+      "username": "pierceboggan",
+      "reason": "GitHub 在職但近 7 天沒原創貼文"
+    },
+    {
+      "username": "aidan_mclau / embirico",
+      "reason": "OpenAI 在職但近 7 天幾乎沒原創"
+    },
+    {
+      "username": "jxnlco",
+      "reason": "OpenAI 在職但近期多為生活閒聊"
+    },
+    {
+      "username": "_jasonwei / denny_zhou",
+      "reason": "Meta 在職但近 7 天 0–1 則"
+    },
+    {
+      "username": "angeloskath / zcbenz",
+      "reason": "Apple MLX 在職但近 7 天 0 則原創"
+    },
+    {
+      "username": "awnihannun",
+      "reason": "bio 沒寫公司，無法確認"
+    },
+    {
+      "username": "jeffbarr / colmmacc",
+      "reason": "AWS 在職但近 7 天沒原創貼文"
+    },
+    {
+      "username": "heitor_lessa / nathankpeck / jbesw",
+      "reason": "已離開 AWS"
+    },
+    {
+      "username": "timneutkens",
+      "reason": "Vercel 在職但近 7 天沒原創貼文"
+    },
+    {
+      "username": "nicoalbanese10",
+      "reason": "已從 Vercel 轉到 OpenAI Codex，且活躍度未查"
+    },
+    {
+      "username": "elithrar",
+      "reason": "已離開 Cloudflare（現 OpenAI 產品）"
+    },
+    {
+      "username": "rafaelfranca",
+      "reason": "Shopify 在職但近 7 天沒原創"
+    },
+    {
+      "username": "brandur",
+      "reason": "已離開 Stripe"
+    },
+    {
+      "username": "skcd42 / ebbyamir / ibab",
+      "reason": "已離開 xAI"
+    },
+    {
+      "username": "mntruell / amanrsanger / gdb / mikeyk",
+      "reason": "創辦人／高層，盡量少放"
+    },
+    {
+      "username": "SpaceX 其他在職者（leerob、shaoruu、parkersmith、mattyp 等）",
+      "reason": "在職但 SpaceX 已 5 人，為公司均衡不再加"
+    },
+    {
+      "username": "Netflix",
+      "reason": "找不到 bio 可證明在職且活躍的工程師（brendangregg 已離職）"
+    },
+    {
+      "username": "karpathy",
+      "reason": "帳號確認存在，但近兩週搜尋不到原創貼文，先不放；之後有發文再加"
+    },
+    {
+      "username": "ylecun",
+      "reason": "近兩週搜尋不到原創貼文"
+    },
+    {
+      "username": "brendangregg",
+      "reason": "近兩週沒有原創貼文"
+    },
+    {
+      "username": "sebmarkbage",
+      "reason": "bio: Left for bluer skies，幾乎不在 X 發文"
+    },
+    {
+      "username": "tri_dao / jeremyphoward / awnihannun",
+      "reason": "近兩週沒有原創貼文"
+    },
+    {
+      "username": "hardmaru",
+      "reason": "Sakana AI CEO，近兩週只 1 則"
+    },
+    {
+      "username": "realGeorgeHotz",
+      "reason": "此帳號 0 則貼文（非本人常用帳號）"
+    },
+    {
+      "username": "t3dotgg",
+      "reason": "bio 寫此帳號屬於 @theo，非主帳號"
+    },
+    {
+      "username": "leerob",
+      "reason": "近兩週只有 1 則宣傳貼文"
+    },
+    {
+      "username": "julian_wood",
+      "reason": "近期貼文多為閒聊，內容不足"
+    }
+  ]
+}
