@@ -24,6 +24,30 @@
   {
    "id": "web-20261216-euro-banknotes",
    "name": "歐洲央行公布新版歐元紙鈔設計：鳥類與河流"
+  },
+  {
+   "id": "web-20261216-twin-city-forum-close",
+   "name": "雙城論壇閉幕：蔣萬安呼籲減少對抗，陸委會回應"
+  },
+  {
+   "id": "web-20261216-taiex-up-2pct",
+   "name": "台股收漲 2.12%，收在 36,866 點"
+  },
+  {
+   "id": "web-20261216-ru-ua-prisoner-swap",
+   "name": "俄烏展開開戰以來最大規模換俘"
+  },
+  {
+   "id": "web-20261216-zelensky-step-aside",
+   "name": "澤倫斯基：若能結束戰爭，願意下台不連任"
+  },
+  {
+   "id": "web-20261216-g20-doral-declaration",
+   "name": "G20 邁阿密峰會通過《多拉爾宣言》，巴西未背書"
+  },
+  {
+   "id": "web-20261216-pretti-agent-charged",
+   "name": "美國邊境巡邏隊員被控謀殺明州護理師 Alex Pretti"
   }
  ],
  "tech": {
@@ -55,6 +79,34 @@
    {
     "id": "web-20261216-m365-second-outage",
     "name": "Microsoft 24 小時內第二次當機，Microsoft 365 歐洲受影響"
+   },
+   {
+    "id": "web-20261216-gemini-mac-computer-use-free",
+    "name": "Gemini 的 Mac 電腦操作開放免費用戶使用"
+   },
+   {
+    "id": "web-20261216-ai-hulud-worm",
+    "name": "AI-Hulud 蠕蟲專攻 coding agent 的設定檔"
+   },
+   {
+    "id": "web-20261216-anthropic-scaling-agents",
+    "name": "Anthropic：內部 AI agent 數量約是員工的 8 倍"
+   },
+   {
+    "id": "web-20261216-decision-models",
+    "name": "Nvidia、Google 先後推出 decision model"
+   },
+   {
+    "id": "web-20261216-meta-muse-india",
+    "name": "Meta 個人 AI agent Muse 進軍印度，WhatsApp 也能用"
+   },
+   {
+    "id": "web-20261216-allstate-ai-cyberattack",
+    "name": "Allstate 向 SEC 承認大當機是 AI 驅動的網路攻擊"
+   },
+   {
+    "id": "web-20261216-goodfire-200m",
+    "name": "AI 可解釋性新創 Goodfire 募資 2 億美元"
    }
   ],
   "posts": [],

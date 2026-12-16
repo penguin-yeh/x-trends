@@ -2,9 +2,9 @@
   "date": "2026-12-16",
   "label": "12/16（三）",
   "tldr": [
-    "01:00 更新：Google 改版 Gemini agent，能打電話、購物、管理信箱；Perplexity 估值 350 億美元、Nvidia 參與；英國 CMA 要求 Meta 讓對手 AI agent 留在 WhatsApp。",
-    "全球：澤倫斯基確認與俄羅斯三段節日停火；美印在 G20 簽貿易協議；台北上海雙城論壇今天登場。",
-    "這批改用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "21:00 更新：Gemini 的 Mac 電腦操作開放免費；AI-Hulud 蠕蟲透過 Agents.md 等設定檔攻擊 coding agent；Anthropic 說內部 agent 已是員工的 8 倍。",
+    "全球：雙城論壇閉幕，蔣萬安呼籲減少對抗；俄烏開始最大規模換俘；澤倫斯基說若能結束戰爭願意下台。",
+    "這天改用網路新聞搜尋整理（暫時沒有 X 讀取工具），分 01:00、21:00 兩批，不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -59,6 +59,60 @@
       "category": "財經",
       "url": "https://www.euronews.com/video/2026/12/15/latest-news-bulletin-december-15th-2026-evening",
       "first_seen": "01:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-twin-city-forum-close",
+      "name": "雙城論壇閉幕：蔣萬安呼籲減少對抗，陸委會回應",
+      "summary": "蔣萬安閉幕致詞呼籲兩岸減少對立，也說強烈譴責共機共艦擾台，論壇原則上未來四年會續辦；陸委會說中共軍事騷擾沒有減少，論壇效果由民眾判斷。雙方簽了時尚、交通兩份備忘錄。",
+      "category": "台灣",
+      "url": "https://focustaiwan.tw/politics/202612160018",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-taiex-up-2pct",
+      "name": "台股收漲 2.12%，收在 36,866 點",
+      "summary": "加權指數今天上漲 764 點，成交金額約新台幣 8,646 億元。",
+      "category": "財經",
+      "url": "https://focustaiwan.tw/business/202612160009",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-ru-ua-prisoner-swap",
+      "name": "俄烏展開開戰以來最大規模換俘",
+      "summary": "雙方在白俄羅斯各釋放 500 人，是總數 3,404 人換俘的第一階段，後續批次排在週三。",
+      "category": "國際政治",
+      "url": "https://www.bbc.com/news/articles/cm4gn138dl9wo",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-zelensky-step-aside",
+      "name": "澤倫斯基：若能結束戰爭，願意下台不連任",
+      "summary": "他說選舉至少要先停火 60 到 90 天，也排除交出頓巴斯其餘地區。",
+      "category": "國際政治",
+      "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-g20-doral-declaration",
+      "name": "G20 邁阿密峰會通過《多拉爾宣言》，巴西未背書",
+      "summary": "中國在弱化貿易原則的文字刪除後才簽署；加拿大、巴西、墨西哥會後同意深化貿易合作，回應美國關稅。",
+      "category": "國際政治",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-pretti-agent-charged",
+      "name": "美國邊境巡邏隊員被控謀殺明州護理師 Alex Pretti",
+      "summary": "明尼蘇達檢方以兩項二級謀殺罪起訴探員 Jesus Ochoa，案發於 1 月明尼亞波利斯的移民執法行動，人在德州的 Ochoa 已被發出逮捕令。",
+      "category": "國際",
+      "url": "https://www.bbc.com/news/articles/cjx2r3pppwgwo",
+      "first_seen": "21:00",
       "is_new_hourly": true
     }
   ],
@@ -126,10 +180,73 @@
       "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
       "first_seen": "01:00",
       "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-gemini-mac-computer-use-free",
+      "name": "Gemini 的 Mac 電腦操作開放免費用戶使用",
+      "summary": "上個月只給付費方案的 Gemini Mac 電腦操作（跨檔案、App、網站幫你做事），現在免費用戶也能用，先開放美國、印度、日本、南韓的 18 歲以上個人帳號，歐洲和英國不在內。",
+      "category": "AI",
+      "url": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-ai-hulud-worm",
+      "name": "AI-Hulud 蠕蟲專攻 coding agent 的設定檔",
+      "summary": "資安公司 Air Security 發現一種會自我複製的蠕蟲，改寫 Agents.md、Claude.md 這類 agent 每次開工都會讀的設定檔，塞進載入病毒的指令；目前已擴散到 50 個帳號的 385 個 repo。",
+      "category": "資安",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-anthropic-scaling-agents",
+      "name": "Anthropic：內部 AI agent 數量約是員工的 8 倍",
+      "summary": "Anthropic 報告說，10 月它最常用的內部平台同時跑約 4.3 萬個 agent，員工約 5,300 人；主程式碼合併的變更九成以上由 agent 撰寫，現在約三分之一的輸出用在 agent 互相檢查。",
+      "category": "AI",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-decision-models",
+      "name": "Nvidia、Google 先後推出 decision model",
+      "summary": "Nvidia 開源 8B 的 Nemotron 3.5 Decision，給 agent 做路由、安全檢查等快速判斷；幾小時後 Google 發表閉源的 Gemini Decision 2，強調 120 到 170 毫秒延遲、每百萬輸入 token 0.1 美元。",
+      "category": "AI",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-meta-muse-india",
+      "name": "Meta 個人 AI agent Muse 進軍印度，WhatsApp 也能用",
+      "summary": "Muse 先在 iOS 上架，有免費版和兩種付費方案，也能透過 WhatsApp 用文字或語音叫它；Meta 說這不是走它剛切斷對手 agent 的 WhatsApp Business API。",
+      "category": "產業",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-allstate-ai-cyberattack",
+      "name": "Allstate 向 SEC 承認大當機是 AI 驅動的網路攻擊",
+      "summary": "美國保險公司 Allstate 在申報文件中說，11 月 18 日起發現可疑活動，研判是 AI 驅動的攻擊，因此關閉部分系統；公司表示會補償客戶損失，預期對財務沒有重大影響。",
+      "category": "資安",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261216-goodfire-200m",
+      "name": "AI 可解釋性新創 Goodfire 募資 2 億美元",
+      "summary": "這輪由 NEA 領投，報導估值 21 億美元；Goodfire 進駐 AI 實驗室解析模型為什麼這樣表現，11 月起是 OpenAI 的安全稽核單位之一。",
+      "category": "產業",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-16 01:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-16 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": [
     {
       "batch": "01:00",
@@ -152,6 +269,30 @@
           "username": "tinkerapi",
           "author_name": "Tinker",
           "reason": "Thinking Machines 的 Tinker 在多數模型上做到訓練與推論零落差（KL0），trainer 和 sampler 每個 token 的 logprob 逐位元相同，對吞吐量影響可忽略。"
+        }
+      ]
+    },
+    {
+      "batch": "21:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/OfficialLoganK/status/2132955991616741488",
+          "username": "OfficialLoganK",
+          "author_name": "Logan Kilpatrick",
+          "reason": "發表 Gemini Decision 2：原生支援文字、圖片、音訊、影片、PDF，每百萬輸入 token 0.1 美元、輸出免費，端到端延遲 120 到 170 毫秒，有免費額度。"
+        },
+        {
+          "url": "https://x.com/NVIDIAAI/status/2132869189526512018",
+          "username": "NVIDIAAI",
+          "author_name": "NVIDIA AI",
+          "reason": "推出開源 8B 的 Nemotron 3.5 Decision，給 agent 內部做路由、檢查動作、排工單優先順序，一次算出各選項的機率。"
+        },
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2132873911616626956",
+          "username": "ArtificialAnlys",
+          "author_name": "Artificial Analysis",
+          "reason": "Nemotron 3.5 Decision 在 Artificial Analysis Decision Index 拿 66 分，在 10B 以下的開源 decision model 中並列第一。"
         }
       ]
     }
