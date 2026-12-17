@@ -1,112 +1,48 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "topics": [
   {
-   "id": "web-20261216-twin-city-forum",
-   "name": "台北上海雙城論壇 12/16 登場，陸委會：代表層級由市長決定"
+   "id": "web-20261217-tw-jp-efa",
+   "name": "台日簽署經濟架構協定"
   },
   {
-   "id": "web-20261216-ukraine-holiday-ceasefire",
-   "name": "澤倫斯基確認與俄羅斯三段節日停火"
+   "id": "web-20261217-first-cold-air",
+   "name": "今天起北部、東北部有雨，入冬首波冷氣團週日報到"
   },
   {
-   "id": "web-20261216-us-india-trade-deal",
-   "name": "美印在 G20 邁阿密峰會簽貿易協議"
+   "id": "web-20261217-eu-india-fta",
+   "name": "歐盟與印度簽署自由貿易協定"
   },
   {
-   "id": "web-20261216-hormuz-lng-carrier",
-   "name": "卡達相關 LNG 船在荷莫茲海峽遭不明物體擊中"
+   "id": "web-20261217-iran-blockade",
+   "name": "伊朗稱軍隊奉命打破美國海上封鎖，荷莫茲海峽傳出爆炸"
   },
   {
-   "id": "web-20261216-ferrari-vasseur",
-   "name": "法拉利 F1 車隊領隊 Vasseur 即刻辭職"
-  },
-  {
-   "id": "web-20261216-euro-banknotes",
-   "name": "歐洲央行公布新版歐元紙鈔設計：鳥類與河流"
-  },
-  {
-   "id": "web-20261216-twin-city-forum-close",
-   "name": "雙城論壇閉幕：蔣萬安呼籲減少對抗，陸委會回應"
-  },
-  {
-   "id": "web-20261216-taiex-up-2pct",
-   "name": "台股收漲 2.12%，收在 36,866 點"
-  },
-  {
-   "id": "web-20261216-ru-ua-prisoner-swap",
-   "name": "俄烏展開開戰以來最大規模換俘"
-  },
-  {
-   "id": "web-20261216-zelensky-step-aside",
-   "name": "澤倫斯基：若能結束戰爭，願意下台不連任"
-  },
-  {
-   "id": "web-20261216-g20-doral-declaration",
-   "name": "G20 邁阿密峰會通過《多拉爾宣言》，巴西未背書"
-  },
-  {
-   "id": "web-20261216-pretti-agent-charged",
-   "name": "美國邊境巡邏隊員被控謀殺明州護理師 Alex Pretti"
+   "id": "web-20261217-us-stocks-rebound",
+   "name": "美股反彈，那斯達克 100 漲 2.04%"
   }
  ],
  "tech": {
   "topics": [
    {
-    "id": "web-20261216-gemini-agent",
-    "name": "Google 改版 Gemini agent：能打電話、購物、管理信箱"
+    "id": "web-20261217-gemini-titanium",
+    "name": "Google DeepMind 推出資安專用模型 Gemini Titanium"
    },
    {
-    "id": "web-20261216-perplexity-35b",
-    "name": "Perplexity 估值 350 億美元，新一輪由 Nvidia 參與"
+    "id": "web-20261217-replit-cline",
+    "name": "Replit 收購開源 coding agent Cline"
    },
    {
-    "id": "web-20261216-cma-whatsapp-agents",
-    "name": "英國 CMA 下令 Meta 讓對手 AI agent 留在 WhatsApp"
+    "id": "web-20261217-google-ftc-1b",
+    "name": "Google 付 10 億美元和解 FTC：Gemini 預設開給 13 歲以下兒童"
    },
    {
-    "id": "web-20261216-apple-siri-recap-delay",
-    "name": "Apple 無限期延後 Apple Watch 的 Siri Recap 與 Live Rewind"
+    "id": "web-20261217-states-sue-ai-labs",
+    "name": "美國四州控告 OpenAI、Anthropic、Google、Meta 等開發「高風險 AI」"
    },
    {
-    "id": "web-20261216-meta-project-vellum",
-    "name": "Meta 被指大量掃描實體書訓練 AI（Project Vellum）"
-   },
-   {
-    "id": "web-20261216-oracle-fully-funded",
-    "name": "Oracle：AI 擴建資金已到位至 2030，提前完成 OpenAI 資料中心"
-   },
-   {
-    "id": "web-20261216-m365-second-outage",
-    "name": "Microsoft 24 小時內第二次當機，Microsoft 365 歐洲受影響"
-   },
-   {
-    "id": "web-20261216-gemini-mac-computer-use-free",
-    "name": "Gemini 的 Mac 電腦操作開放免費用戶使用"
-   },
-   {
-    "id": "web-20261216-ai-hulud-worm",
-    "name": "AI-Hulud 蠕蟲專攻 coding agent 的設定檔"
-   },
-   {
-    "id": "web-20261216-anthropic-scaling-agents",
-    "name": "Anthropic：內部 AI agent 數量約是員工的 8 倍"
-   },
-   {
-    "id": "web-20261216-decision-models",
-    "name": "Nvidia、Google 先後推出 decision model"
-   },
-   {
-    "id": "web-20261216-meta-muse-india",
-    "name": "Meta 個人 AI agent Muse 進軍印度，WhatsApp 也能用"
-   },
-   {
-    "id": "web-20261216-allstate-ai-cyberattack",
-    "name": "Allstate 向 SEC 承認大當機是 AI 驅動的網路攻擊"
-   },
-   {
-    "id": "web-20261216-goodfire-200m",
-    "name": "AI 可解釋性新創 Goodfire 募資 2 億美元"
+    "id": "web-20261217-skala-recruitment",
+    "name": "Anthropic、OpenAI、Meta 揭露俄國公司用 AI 騙人上戰場"
    }
   ],
   "posts": [],

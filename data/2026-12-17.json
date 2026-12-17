@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17",
+  "label": "12/17（四）",
+  "tldr": [
+    "科技：Google 推出只給審核單位用的資安模型 Gemini Titanium；Replit 收購 Cline；Google 付 10 億美元和解 FTC 兒童隱私案；美國四州告 AI 大廠。",
+    "全球：台日簽經濟架構協定；入冬首波冷氣團週日報到；歐盟與印度簽自由貿易協定；伊朗稱要打破美國海上封鎖。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261217-tw-jp-efa",
+      "name": "台日簽署經濟架構協定",
+      "summary": "謝長廷和日方代表 12/16 在東京簽署，以對話機制推動經濟韌性、數位貿易、防災產業合作等，也支持台灣加入 CPTPP。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869604",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-first-cold-air",
+      "name": "今天起北部、東北部有雨，入冬首波冷氣團週日報到",
+      "summary": "週一、週二清晨最冷，中北部、宜蘭、花蓮平地低溫 12 到 15 度，局部可能接近 10 度；南部和台東約 16 到 17 度。",
+      "category": "天氣",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869627",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-eu-india-fta",
+      "name": "歐盟與印度簽署自由貿易協定",
+      "summary": "談了近 20 年的協定 12/16 簽署，涵蓋近 20 億人的市場；印方預估批准加上實施約需四到五個月，2027 年中上路。",
+      "category": "國際",
+      "url": "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-iran-blockade",
+      "name": "伊朗稱軍隊奉命打破美國海上封鎖，荷莫茲海峽傳出爆炸",
+      "summary": "伊朗官員說已下令打破封鎖、不排除先發制人；伊朗革命衛隊海軍聲稱海峽東西兩側有 4 艘油輪爆炸（伊方說法），英國海事單位另回報亞丁灣有油輪遇襲沉沒。",
+      "category": "國際",
+      "url": "https://newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-us-stocks-rebound",
+      "name": "美股反彈，那斯達克 100 漲 2.04%",
+      "summary": "科技股帶頭，標普 500 漲 1.08%、道瓊漲 0.42%；美元指數升到 106.59，油價漲 3.5% 到 4%。今晚歐洲央行、英國央行公布利率決策。",
+      "category": "財經",
+      "url": "https://newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261217-gemini-titanium",
+      "name": "Google DeepMind 推出資安專用模型 Gemini Titanium",
+      "summary": "定位是攻防兩用的資安模型，只開放給審核過的關鍵基礎設施業者、盟國政府和授權研究人員；Google 說它在 Chrome 安全團隊測試中找到 140 個未知的 Chromium 漏洞，每百萬輸入 token 6 美元。",
+      "category": "資安",
+      "url": "https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-replit-cline",
+      "name": "Replit 收購開源 coding agent Cline",
+      "summary": "以股票交易收購，報導估值約 1.1 億美元，是 Replit 最大一筆收購；Cline 在 GitHub 有超過 7.2 萬顆星，Salesforce、SAP 是企業客戶。",
+      "category": "開發工具",
+      "url": "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-google-ftc-1b",
+      "name": "Google 付 10 億美元和解 FTC：Gemini 預設開給 13 歲以下兒童",
+      "summary": "FTC 指控 Google 沒取得家長同意就對兒童預設開啟 Gemini，創下兒童隱私法最高罰款；Google 要提供不含 AI 的搜尋模式、讓家長能關掉 Gemini，並刪除相關兒童資料。",
+      "category": "政策",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-states-sue-ai-labs",
+      "name": "美國四州控告 OpenAI、Anthropic、Google、Meta 等開發「高風險 AI」",
+      "summary": "羅德島、肯塔基、新罕布夏、新墨西哥州也告了 SpaceX 和 DeepSeek 等中國業者，要求法院下令讓第三方監督者審核後才能開發部署先進模型，並把至少一成算力用在安全研究，不求賠償。",
+      "category": "政策",
+      "url": "https://abc7news.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-skala-recruitment",
+      "name": "Anthropic、OpenAI、Meta 揭露俄國公司用 AI 騙人上戰場",
+      "summary": "莫斯科的 SKALA Technologies 用 AI 寫假的非戰鬥職缺廣告，鎖定辛巴威、剛果等地男性；Anthropic 說至少 61 人被辦簽證、15 人到了俄國，三家都已封鎖相關帳號。",
+      "category": "AI",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-17 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+          "username": "GoogleDeepMind",
+          "author_name": "Google DeepMind",
+          "reason": "發表 Gemini Titanium，說它是為了跑贏自動化攻擊而做的前沿資安模型，在多個外部基準拿到最佳成績。"
+        },
+        {
+          "url": "https://x.com/Replit/status/2133233042080883161",
+          "username": "Replit",
+          "author_name": "Replit",
+          "reason": "宣布收購 Cline，是它最大的一筆收購；Replit 說每天有超過 10 萬名開發者用 Cline，合併後提供雲端和地端的 agent 部署。"
+        }
+      ]
+    }
+  ]
+}
