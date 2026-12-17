@@ -2,9 +2,9 @@
   "date": "2026-12-17",
   "label": "12/17（四）",
   "tldr": [
-    "科技：Google 推出只給審核單位用的資安模型 Gemini Titanium；Replit 收購 Cline；Google 付 10 億美元和解 FTC 兒童隱私案；美國四州告 AI 大廠。",
-    "全球：台日簽經濟架構協定；入冬首波冷氣團週日報到；歐盟與印度簽自由貿易協定；伊朗稱要打破美國海上封鎖。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：Google 推出全雙工即時對話模型 Gemini Live Duplex 1；Databricks 估值 2,360 億美元；Character.AI 出售獲法院核准；Perplexity 推資安判斷模型。",
+    "全球：台股大漲 3.8%；花蓮縣長落選人提選舉無效之訴；法國最高法院駁回勒朋請求；聯合國秘書長人選卡關。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -51,6 +51,42 @@
       "url": "https://newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-taiex-up-3-8pct",
+      "name": "台股大漲 3.8%，收在 38,267 點",
+      "summary": "加權指數今天上漲 1,400 點，成交金額約新台幣 7,367 億元。",
+      "category": "財經",
+      "url": "https://focustaiwan.tw/business/202612170008",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261217-hualien-election-suit",
+      "name": "花蓮縣長落選人張峻提選舉無效之訴",
+      "summary": "重新計票後游淑貞以 238 票差距勝出，張峻向花蓮地院提告要求選舉及當選無效，也提刑事告發；游淑貞陣營呼籲接受結果。",
+      "category": "台灣",
+      "url": "https://focustaiwan.tw/society/202612170007",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261217-le-pen-court",
+      "name": "法國最高法院駁回勒朋的違憲審查請求",
+      "summary": "勒朋挪用歐盟資金案的上訴 2027 年 3 月 4 日開庭、約一個月後宣判，趕在 4 月總統大選首輪之前。",
+      "category": "國際政治",
+      "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261217-un-sg-deadlock",
+      "name": "聯合國秘書長人選卡關，古特瑞斯年底卸任",
+      "summary": "安理會試投票中格林斯潘拿 10 票、努塞貝 8 票，但都沒有五常任理事國一致支持，外交官正準備可能的代理人選。",
+      "category": "國際",
+      "url": "https://www.10things.news/p/10-things-global-news-17th-december-96f",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -99,10 +135,55 @@
       "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261217-gemini-live-duplex",
+      "name": "Google 推出 Gemini Live Duplex 1 和 Gemini Live 1",
+      "summary": "Duplex 1 是 Google 第一個能同時看、聽、說的全雙工即時對話模型，可邊開鏡頭或分享螢幕邊聊；Live 1 是升級版語音模型，支援 70 多種語言，已在 AI Studio 和 Gemini API 開放。",
+      "category": "AI",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261217-databricks-4b-236b",
+      "name": "Databricks 募資 40 億美元，估值 2,360 億美元",
+      "summary": "年營收跑率達 80 億美元、年增超過七成，這輪由 TPG 領投；資金會用在企業 agent Genie 和要開源的 Unity Ontology。",
+      "category": "產業",
+      "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261217-characterai-sale",
+      "name": "Character.AI 以約 2,470 萬美元出售，法院核准",
+      "summary": "破產法官選了 Octave 支持的買家，排除孫宇晨背景的 4,000 萬美元出價，理由是可能卡在美國限制個資流向中國的規定；州檢察長對轉移用戶資料仍有疑慮。",
+      "category": "產業",
+      "url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261217-perplexity-guardian-decider",
+      "name": "Perplexity 推出資安判斷模型 Guardian 1 Decider",
+      "summary": "只做分類、不生成文字，讀日誌或 agent 工作紀錄後給出 0 到 1 的風險機率；透過 Perplexity API 和 OpenRouter 提供，每百萬輸入 token 0.02 美元，成績數字都是 Perplexity 自己公布的。",
+      "category": "資安",
+      "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261217-anthropic-mercor-pause",
+      "name": "報導：Anthropic 因資安事件暫停和 Mercor 合作",
+      "summary": "Forbes 引述知情人士說，AI 訓練資料供應商 Mercor 在 11 月底遭網路攻擊後，Anthropic 暫停合作；Anthropic 說沒有證據顯示模型或客戶資料受影響。",
+      "category": "資安",
+      "url": "https://www.unite.ai/anthropic-reportedly-suspends-mercor-work-after-cyberattack/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-17 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-17 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": [
     {
       "batch": "09:00",
@@ -119,6 +200,24 @@
           "username": "Replit",
           "author_name": "Replit",
           "reason": "宣布收購 Cline，是它最大的一筆收購；Replit 說每天有超過 10 萬名開發者用 Cline，合併後提供雲端和地端的 agent 部署。"
+        }
+      ]
+    },
+    {
+      "batch": "21:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/sundarpichai/status/2133291624889458987",
+          "username": "sundarpichai",
+          "author_name": "Sundar Pichai",
+          "reason": "宣布 Gemini Live Duplex 1 和 Gemini Live 1 兩個即時語音模型，說它們在 Artificial Analysis 語音對語音排行拿下第 1 和第 3。"
+        },
+        {
+          "url": "https://x.com/WOLF_Financial/status/2133196558027968641",
+          "username": "WOLF_Financial",
+          "author_name": "WOLF",
+          "reason": "整理 WSJ 報導：Databricks 以 2,360 億美元估值募資 40 億美元，年營收跑率突破 80 億美元。"
         }
       ]
     }

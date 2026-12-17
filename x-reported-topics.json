@@ -1,107 +1,143 @@
 {
- "date": "2026-12-17",
- "topics": [
-  {
-   "id": "web-20261217-tw-jp-efa",
-   "name": "台日簽署經濟架構協定"
-  },
-  {
-   "id": "web-20261217-first-cold-air",
-   "name": "今天起北部、東北部有雨，入冬首波冷氣團週日報到"
-  },
-  {
-   "id": "web-20261217-eu-india-fta",
-   "name": "歐盟與印度簽署自由貿易協定"
-  },
-  {
-   "id": "web-20261217-iran-blockade",
-   "name": "伊朗稱軍隊奉命打破美國海上封鎖，荷莫茲海峽傳出爆炸"
-  },
-  {
-   "id": "web-20261217-us-stocks-rebound",
-   "name": "美股反彈，那斯達克 100 漲 2.04%"
-  }
- ],
- "tech": {
+  "date": "2026-12-17",
   "topics": [
-   {
-    "id": "web-20261217-gemini-titanium",
-    "name": "Google DeepMind 推出資安專用模型 Gemini Titanium"
-   },
-   {
-    "id": "web-20261217-replit-cline",
-    "name": "Replit 收購開源 coding agent Cline"
-   },
-   {
-    "id": "web-20261217-google-ftc-1b",
-    "name": "Google 付 10 億美元和解 FTC：Gemini 預設開給 13 歲以下兒童"
-   },
-   {
-    "id": "web-20261217-states-sue-ai-labs",
-    "name": "美國四州控告 OpenAI、Anthropic、Google、Meta 等開發「高風險 AI」"
-   },
-   {
-    "id": "web-20261217-skala-recruitment",
-    "name": "Anthropic、OpenAI、Meta 揭露俄國公司用 AI 騙人上戰場"
-   }
+    {
+      "id": "web-20261217-tw-jp-efa",
+      "name": "台日簽署經濟架構協定"
+    },
+    {
+      "id": "web-20261217-first-cold-air",
+      "name": "今天起北部、東北部有雨，入冬首波冷氣團週日報到"
+    },
+    {
+      "id": "web-20261217-eu-india-fta",
+      "name": "歐盟與印度簽署自由貿易協定"
+    },
+    {
+      "id": "web-20261217-iran-blockade",
+      "name": "伊朗稱軍隊奉命打破美國海上封鎖，荷莫茲海峽傳出爆炸"
+    },
+    {
+      "id": "web-20261217-us-stocks-rebound",
+      "name": "美股反彈，那斯達克 100 漲 2.04%"
+    },
+    {
+      "id": "web-20261217-taiex-up-3-8pct",
+      "name": "台股大漲 3.8%，收在 38,267 點"
+    },
+    {
+      "id": "web-20261217-hualien-election-suit",
+      "name": "花蓮縣長落選人張峻提選舉無效之訴"
+    },
+    {
+      "id": "web-20261217-le-pen-court",
+      "name": "法國最高法院駁回勒朋的違憲審查請求"
+    },
+    {
+      "id": "web-20261217-un-sg-deadlock",
+      "name": "聯合國秘書長人選卡關，古特瑞斯年底卸任"
+    }
   ],
-  "posts": [],
-  "since_id": "2132820124369633741",
-  "pending": [
-   {
-    "id": "2132706163531936205",
-    "username": "cHHillee",
-    "created_at": "2026-12-15T05:15:47.000Z",
-    "summary": "Horace He 補充：sliding window API 的細節是他最愛的 bug 之一，因為非常常見又很難抓。",
-    "added": "2026-12-15 15:00",
-    "post": {
-     "id": "2132706163531936205",
-     "author_name": "Horace He",
-     "username": "cHHillee",
-     "company": "Thinking Machines（前 PyTorch／Meta）",
-     "company_key": "exbig",
-     "role": "PyTorch 編譯器／效能",
-     "text": "Oh, and the sliding window API subtlety is one of my favorite bugs, largely for how common it is and how hard it is to catch without KL0 😆 At various points, you can find this bug in unsloth, verl, miles, etc. @tri_dao got many things right, but this was not one of them :^)\n1/3 https://t.co/P2Bay9oFOX https://t.co/CpknCsNalW",
-     "summary": "Horace He 補充：sliding window API 的細節是他最愛的 bug 之一，因為非常常見又很難抓。",
-     "created_at": "2026-12-15 13:15",
-     "public_metrics": {
-      "bookmark_count": 91,
-      "impression_count": 10337,
-      "like_count": 149,
-      "quote_count": 2,
-      "reply_count": 7,
-      "retweet_count": 5
-     },
-     "url": "https://x.com/cHHillee/status/2132706163531936205"
-    }
-   },
-   {
-    "id": "2132692066895585411",
-    "username": "larsencc",
-    "created_at": "2026-12-15T04:19:46.000Z",
-    "summary": "Larsen 分享他很多 PR 不用打開就合併：CI 全綠、審查 bot 簽核、範圍小且低風險。",
-    "added": "2026-12-15 15:00",
-    "post": {
-     "id": "2132692066895585411",
-     "author_name": "Larsen Cundric",
-     "username": "larsencc",
-     "company": "SpaceX / xAI",
-     "company_key": "spacex",
-     "role": "@grok / @bot 工程師",
-     "text": "A lot of my PRs merge without me ever opening them.\n\nSounds weird but:\n> CI is fully green\n> a reviewer bot signed off\n> it's small scoped and low risk\n\nWork comes in from X mentions, bug reports and my own asks. A bot hands each one to its own agent, and each agent ships one PR.",
-     "summary": "Larsen 分享他很多 PR 不用打開就合併：CI 全綠、審查 bot 簽核、範圍小且低風險。",
-     "created_at": "2026-12-15 12:19",
-     "public_metrics": {
-      "bookmark_count": 24,
-      "impression_count": 3424,
-      "like_count": 44,
-      "quote_count": 0,
-      "reply_count": 5,
-      "retweet_count": 3
-     },
-     "url": "https://x.com/larsencc/status/2132692066895585411"
-    }
-   }
-  ]
- }
+  "tech": {
+    "topics": [
+      {
+        "id": "web-20261217-gemini-titanium",
+        "name": "Google DeepMind 推出資安專用模型 Gemini Titanium"
+      },
+      {
+        "id": "web-20261217-replit-cline",
+        "name": "Replit 收購開源 coding agent Cline"
+      },
+      {
+        "id": "web-20261217-google-ftc-1b",
+        "name": "Google 付 10 億美元和解 FTC：Gemini 預設開給 13 歲以下兒童"
+      },
+      {
+        "id": "web-20261217-states-sue-ai-labs",
+        "name": "美國四州控告 OpenAI、Anthropic、Google、Meta 等開發「高風險 AI」"
+      },
+      {
+        "id": "web-20261217-skala-recruitment",
+        "name": "Anthropic、OpenAI、Meta 揭露俄國公司用 AI 騙人上戰場"
+      },
+      {
+        "id": "web-20261217-gemini-live-duplex",
+        "name": "Google 推出 Gemini Live Duplex 1 和 Gemini Live 1"
+      },
+      {
+        "id": "web-20261217-databricks-4b-236b",
+        "name": "Databricks 募資 40 億美元，估值 2,360 億美元"
+      },
+      {
+        "id": "web-20261217-characterai-sale",
+        "name": "Character.AI 以約 2,470 萬美元出售，法院核准"
+      },
+      {
+        "id": "web-20261217-perplexity-guardian-decider",
+        "name": "Perplexity 推出資安判斷模型 Guardian 1 Decider"
+      },
+      {
+        "id": "web-20261217-anthropic-mercor-pause",
+        "name": "報導：Anthropic 因資安事件暫停和 Mercor 合作"
+      }
+    ],
+    "posts": [],
+    "since_id": "2132820124369633741",
+    "pending": [
+      {
+        "id": "2132706163531936205",
+        "username": "cHHillee",
+        "created_at": "2026-12-15T05:15:47.000Z",
+        "summary": "Horace He 補充：sliding window API 的細節是他最愛的 bug 之一，因為非常常見又很難抓。",
+        "added": "2026-12-15 15:00",
+        "post": {
+          "id": "2132706163531936205",
+          "author_name": "Horace He",
+          "username": "cHHillee",
+          "company": "Thinking Machines（前 PyTorch／Meta）",
+          "company_key": "exbig",
+          "role": "PyTorch 編譯器／效能",
+          "text": "Oh, and the sliding window API subtlety is one of my favorite bugs, largely for how common it is and how hard it is to catch without KL0 😆 At various points, you can find this bug in unsloth, verl, miles, etc. @tri_dao got many things right, but this was not one of them :^)\n1/3 https://t.co/P2Bay9oFOX https://t.co/CpknCsNalW",
+          "summary": "Horace He 補充：sliding window API 的細節是他最愛的 bug 之一，因為非常常見又很難抓。",
+          "created_at": "2026-12-15 13:15",
+          "public_metrics": {
+            "bookmark_count": 91,
+            "impression_count": 10337,
+            "like_count": 149,
+            "quote_count": 2,
+            "reply_count": 7,
+            "retweet_count": 5
+          },
+          "url": "https://x.com/cHHillee/status/2132706163531936205"
+        }
+      },
+      {
+        "id": "2132692066895585411",
+        "username": "larsencc",
+        "created_at": "2026-12-15T04:19:46.000Z",
+        "summary": "Larsen 分享他很多 PR 不用打開就合併：CI 全綠、審查 bot 簽核、範圍小且低風險。",
+        "added": "2026-12-15 15:00",
+        "post": {
+          "id": "2132692066895585411",
+          "author_name": "Larsen Cundric",
+          "username": "larsencc",
+          "company": "SpaceX / xAI",
+          "company_key": "spacex",
+          "role": "@grok / @bot 工程師",
+          "text": "A lot of my PRs merge without me ever opening them.\n\nSounds weird but:\n> CI is fully green\n> a reviewer bot signed off\n> it's small scoped and low risk\n\nWork comes in from X mentions, bug reports and my own asks. A bot hands each one to its own agent, and each agent ships one PR.",
+          "summary": "Larsen 分享他很多 PR 不用打開就合併：CI 全綠、審查 bot 簽核、範圍小且低風險。",
+          "created_at": "2026-12-15 12:19",
+          "public_metrics": {
+            "bookmark_count": 24,
+            "impression_count": 3424,
+            "like_count": 44,
+            "quote_count": 0,
+            "reply_count": 5,
+            "retweet_count": 3
+          },
+          "url": "https://x.com/larsencc/status/2132692066895585411"
+        }
+      }
+    ]
+  }
 }
