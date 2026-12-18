@@ -20,6 +20,22 @@
     {
       "id": "web-20261218-us-stocks-surge",
       "name": "美股大漲，標普 500 漲 3.2%、那斯達克漲 4.1%"
+    },
+    {
+      "id": "web-20261218-cash-handout-10k",
+      "name": "立法院通過動支預算，普發一萬元往前一步"
+    },
+    {
+      "id": "web-20261218-tainan-police-killing",
+      "name": "台南殺警案二審撤銷死刑，改判兩個無期徒刑"
+    },
+    {
+      "id": "web-20261218-af-officers-spy",
+      "name": "兩名退役空軍軍官涉共諜案遭起訴"
+    },
+    {
+      "id": "web-20261218-f16v-arrive",
+      "name": "再 3 架 F-16V Block 70 抵台，累計 8 架"
     }
   ],
   "tech": {
@@ -39,6 +55,26 @@
       {
         "id": "web-20261218-openai-raise-stalls",
         "name": "Fortune：OpenAI 200 億美元募資卡關，估值目標下修"
+      },
+      {
+        "id": "web-20261218-claude-quick-write",
+        "name": "Claude 推出 Quick Write，按住快捷鍵就能在任何 App 語音輸入"
+      },
+      {
+        "id": "web-20261218-inkling-interaction",
+        "name": "Thinking Machines 推出即時互動模型 Inkling Interaction"
+      },
+      {
+        "id": "web-20261218-eu-fines-tiktok",
+        "name": "歐盟依《數位服務法》重罰 TikTok 19.1 億歐元"
+      },
+      {
+        "id": "web-20261218-skill-rotsquatting",
+        "name": "資安公司揭露「skill rotsquatting」：AI agent 會下載被搶註的套件"
+      },
+      {
+        "id": "web-20261218-openai-impact-report",
+        "name": "OpenAI 發布首份公益影響報告：每週 12 億用戶"
       }
     ],
     "posts": [],
