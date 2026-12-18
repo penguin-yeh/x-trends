@@ -1,84 +1,44 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "topics": [
     {
-      "id": "web-20261217-tw-jp-efa",
-      "name": "台日簽署經濟架構協定"
+      "id": "web-20261218-cbc-rate-hike",
+      "name": "央行升息半碼，結束連 10 次凍漲"
     },
     {
-      "id": "web-20261217-first-cold-air",
-      "name": "今天起北部、東北部有雨，入冬首波冷氣團週日報到"
+      "id": "web-20261218-porcupine-act-house",
+      "name": "美眾議院通過「豪豬法案」，送交白宮"
     },
     {
-      "id": "web-20261217-eu-india-fta",
-      "name": "歐盟與印度簽署自由貿易協定"
+      "id": "web-20261218-allowance-318m",
+      "name": "八大津貼 12 月底入帳，約 318 萬人受惠"
     },
     {
-      "id": "web-20261217-iran-blockade",
-      "name": "伊朗稱軍隊奉命打破美國海上封鎖，荷莫茲海峽傳出爆炸"
+      "id": "web-20261218-ecb-hike-boe-hold",
+      "name": "歐洲央行今年第三度升息，英國央行意外按兵不動"
     },
     {
-      "id": "web-20261217-us-stocks-rebound",
-      "name": "美股反彈，那斯達克 100 漲 2.04%"
-    },
-    {
-      "id": "web-20261217-taiex-up-3-8pct",
-      "name": "台股大漲 3.8%，收在 38,267 點"
-    },
-    {
-      "id": "web-20261217-hualien-election-suit",
-      "name": "花蓮縣長落選人張峻提選舉無效之訴"
-    },
-    {
-      "id": "web-20261217-le-pen-court",
-      "name": "法國最高法院駁回勒朋的違憲審查請求"
-    },
-    {
-      "id": "web-20261217-un-sg-deadlock",
-      "name": "聯合國秘書長人選卡關，古特瑞斯年底卸任"
+      "id": "web-20261218-us-stocks-surge",
+      "name": "美股大漲，標普 500 漲 3.2%、那斯達克漲 4.1%"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261217-gemini-titanium",
-        "name": "Google DeepMind 推出資安專用模型 Gemini Titanium"
+        "id": "web-20261218-claude-conjectures",
+        "name": "Anthropic 公布 Claude Conjectures：AI 找出數百個生物學猜想"
       },
       {
-        "id": "web-20261217-replit-cline",
-        "name": "Replit 收購開源 coding agent Cline"
+        "id": "web-20261218-mistral-5",
+        "name": "Mistral 推出開放權重模型 Mistral 5 Nano 和 Flash"
       },
       {
-        "id": "web-20261217-google-ftc-1b",
-        "name": "Google 付 10 億美元和解 FTC：Gemini 預設開給 13 歲以下兒童"
+        "id": "web-20261218-workspace-mcp-rule",
+        "name": "Google 規定第三方 AI agent 存取 Gmail、Drive 要走 MCP"
       },
       {
-        "id": "web-20261217-states-sue-ai-labs",
-        "name": "美國四州控告 OpenAI、Anthropic、Google、Meta 等開發「高風險 AI」"
-      },
-      {
-        "id": "web-20261217-skala-recruitment",
-        "name": "Anthropic、OpenAI、Meta 揭露俄國公司用 AI 騙人上戰場"
-      },
-      {
-        "id": "web-20261217-gemini-live-duplex",
-        "name": "Google 推出 Gemini Live Duplex 1 和 Gemini Live 1"
-      },
-      {
-        "id": "web-20261217-databricks-4b-236b",
-        "name": "Databricks 募資 40 億美元，估值 2,360 億美元"
-      },
-      {
-        "id": "web-20261217-characterai-sale",
-        "name": "Character.AI 以約 2,470 萬美元出售，法院核准"
-      },
-      {
-        "id": "web-20261217-perplexity-guardian-decider",
-        "name": "Perplexity 推出資安判斷模型 Guardian 1 Decider"
-      },
-      {
-        "id": "web-20261217-anthropic-mercor-pause",
-        "name": "報導：Anthropic 因資安事件暫停和 Mercor 合作"
+        "id": "web-20261218-openai-raise-stalls",
+        "name": "Fortune：OpenAI 200 億美元募資卡關，估值目標下修"
       }
     ],
     "posts": [],

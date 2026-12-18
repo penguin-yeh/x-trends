@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-18",
+  "label": "12/18（五）",
+  "tldr": [
+    "科技：Anthropic 公布 AI 找出的數百個生物學猜想並提供 1 億美元補助；Mistral 推出 Mistral 5；Google 要求第三方 agent 走 MCP 存取 Gmail；OpenAI 募資卡關。",
+    "全球：央行升息半碼並鬆綁房貸；美眾院通過豪豬法案；八大津貼月底入帳；歐洲央行升息、英國央行按兵不動；美股大漲。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261218-cbc-rate-hike",
+      "name": "央行升息半碼，結束連 10 次凍漲",
+      "summary": "央行 12/17 理監事會升息 0.125 個百分點，同時鬆綁房市信用管制，取消自然人第二戶房貸成數上限。",
+      "category": "財經",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5676395",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261218-porcupine-act-house",
+      "name": "美眾議院通過「豪豬法案」，送交白宮",
+      "summary": "法案讓台灣比照「北約+」國家適用軍售程序，加快對台軍售流程。",
+      "category": "台灣",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5676395",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261218-allowance-318m",
+      "name": "八大津貼 12 月底入帳，約 318 萬人受惠",
+      "summary": "行政院以行政命令補發加給，24 日起先從國民年金基本保證年金開始發放。",
+      "category": "生活",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5676395",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261218-ecb-hike-boe-hold",
+      "name": "歐洲央行今年第三度升息，英國央行意外按兵不動",
+      "summary": "歐洲央行把存款利率從 2.5% 調到 2.75%，12/23 生效，原因是能源衝擊讓通膨仍高；英國央行則維持 4% 利率。",
+      "category": "財經",
+      "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261218-us-stocks-surge",
+      "name": "美股大漲，標普 500 漲 3.2%、那斯達克漲 4.1%",
+      "summary": "AI 相關股帶頭反彈，道瓊漲 2.2%；標普 500 創今年第二大單日漲幅。",
+      "category": "財經",
+      "url": "https://en.oninvest.com/article/u-s-stocks-posted-their-strongest-gain-in-nearly-a-month-since-huang-returned-to-nvidia",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261218-claude-conjectures",
+      "name": "Anthropic 公布 Claude Conjectures：AI 找出數百個生物學猜想",
+      "summary": "Claude agent 花兩個月掃公開基因體資料，整理出數百個未經實驗證實的分子生物學猜想並公開目錄；Anthropic 另提供最多 1 億美元補助讓外部科學家驗證，科學家提醒部分可能是錯的或早已知道。",
+      "category": "AI",
+      "url": "https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261218-mistral-5",
+      "name": "Mistral 推出開放權重模型 Mistral 5 Nano 和 Flash",
+      "summary": "預覽版，Nano 總參數 95B（啟用 7B）、Flash 422B（啟用 24B），每百萬輸入 token 分別 0.105 和 0.21 美元；授權是改版 MIT，大公司和模型託管商使用有限制。",
+      "category": "開源",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261218-workspace-mcp-rule",
+      "name": "Google 規定第三方 AI agent 存取 Gmail、Drive 要走 MCP",
+      "summary": "2027 年 2 月 1 日起，第三方 agent 要透過 Google 的 MCP 伺服器或 Workspace CLI 存取 Workspace 資料，嵌入向量和記憶最多留 30 天、不得拿來訓練模型；4 月起 MCP 呼叫改分級計費。",
+      "category": "開發",
+      "url": "https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261218-openai-raise-stalls",
+      "name": "Fortune：OpenAI 200 億美元募資卡關，估值目標下修",
+      "summary": "11 月開始的這輪目前只募到 110 億美元，目標估值從至少 1.4 兆美元降到 1.25 兆；報導說 OpenAI 營收低於預期，投資人也能直接買已上市的 Anthropic 股票。",
+      "category": "產業",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-18 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/MistralAI/status/2133629913743663493",
+          "username": "MistralAI",
+          "author_name": "Mistral",
+          "reason": "發表 Mistral 5 Nano 和 Flash（暱稱 NemoChonks），自稱以同等權重來看是目前最強的開放模型。"
+        },
+        {
+          "url": "https://x.com/AndrewCurran_/status/2133621909782986975",
+          "username": "AndrewCurran_",
+          "author_name": "Andrew Curran",
+          "reason": "整理 Anthropic 的 Claude Conjectures：用大量 Claude agent 掃公開基因體資料，提出遺傳密碼可能一次讀 8 個字母等新猜想。"
+        }
+      ]
+    }
+  ]
+}
