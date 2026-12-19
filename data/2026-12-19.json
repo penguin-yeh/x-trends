@@ -2,9 +2,9 @@
   "date": "2026-12-19",
   "label": "12/19（六）",
   "tldr": [
-    "科技：OpenAI 推 GPT-Live-1.2 語音視訊；Google 推 Gemini Helium；Skydive 上 Windows；Neel Nanda 離開 DeepMind 呼籲放慢 AI；微軟提前後量子加密期限。",
-    "全球：菲律賓副總統莎拉·杜特蒂被彈劾解職；日本通過新版安保三文件；李在明與川普會談；美股續漲。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：Anthropic 下一代 Opus 起封鎖 LLM 預訓練研究；美國要求「反向收購人才」交易申報審查；文遠知行右駕 Robotaxi 量產；Google 批評歐盟搜尋資料分享規定。",
+    "全球：川普說與習近平幾乎沒談台灣；新疆傳 MERS 疾管署發旅遊注意；川普威脅從南韓撤軍；羅馬尼亞外海商船遭無人機攻擊；法國預算過關。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -42,6 +42,51 @@
       "url": "https://investrade.com/market-review-december-18-2026/",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-trump-xi-taiwan",
+      "name": "川普：與習近平晚宴「幾乎沒談台灣」",
+      "summary": "川普說美方希望台海和平；中國外交部說習近平表達了台灣立場，美國國務院官員則說中方說法不正確、美國對台政策沒變。",
+      "category": "台灣",
+      "url": "https://focustaiwan.tw/politics/202612190005",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261219-mers-xinjiang-advisory",
+      "name": "新疆傳 MERS 病例，疾管署發布第一級旅遊疫情注意",
+      "summary": "烏魯木齊通報 3 例、1 人死亡，是中國 2015 年以來首次公開通報；感染來源仍不明，台灣從未出現 MERS 確診。",
+      "category": "健康",
+      "url": "https://focustaiwan.tw/society/202612190007",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261219-trump-korea-troops",
+      "name": "川普對李在明喊話：談不攏貿易和軍費，美軍可能撤出南韓",
+      "summary": "川普在海湖莊園說南韓長期幾乎免費得到軍事保護，「希望能談出結果，不然我們就得離開」；雙方同意繼續協商，川普也說預計 2027 年和金正恩見面。",
+      "category": "國際政治",
+      "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/643d0866-f3b4-456c-a3fd-52abe83c1df5",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261219-black-sea-drones-romania",
+      "name": "羅馬尼亞外海 3 艘商船遭無人機攻擊，布加勒斯特指控俄國",
+      "summary": "一艘巴拿馬籍空油輪在蘇利納港外起火，14 名船員救起 13 人；羅馬尼亞稱這是「不負責任的升級」並派出 F-16，俄方否認。",
+      "category": "國際",
+      "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/0ed81e66-5152-44e6-918f-b060b7bd342f",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261219-france-budget-lecornu",
+      "name": "法國總理勒科爾尼撐過 4 次不信任投票，2027 年預算過關",
+      "summary": "極右派國民聯盟沒支持倒閣案；法國公債占 GDP 達 119.6% 創新高，全國週六出動約 7 萬名警力防範抗議。",
+      "category": "國際政治",
+      "url": "https://earlybulletin.com/edition/2026-12-19-world-news/article/8b721a15-3f3e-484e-ba27-03904be8756a",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -99,10 +144,46 @@
       "url": "https://www.techmeme.com/261218/p41",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-anthropic-pretraining-block",
+      "name": "Anthropic：下一代 Opus 起，Claude 不再協助 LLM 預訓練研究",
+      "summary": "封鎖範圍包含預訓練資料、tokenizer、模型架構、優化器和擴展研究，被擋的工作會自動改用較早的 Claude 模型並顯示給使用者；Anthropic 說是為了放慢前沿能力擴散，內部研究模型不受限。",
+      "category": "AI",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261219-reverse-acquihire-review",
+      "name": "美國 FTC 和司法部：「反向收購人才」交易要申報反壟斷審查",
+      "summary": "兩機關發布聯合政策聲明，認定大公司以技術授權加挖角新創團隊的交易，適用《哈特-斯科特-羅迪諾法》的申報規定。",
+      "category": "政策",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261219-weride-rhd-robotaxi",
+      "name": "文遠知行右駕 Robotaxi GXR 量產下線",
+      "summary": "自稱全球首款原廠量產的右駕自駕計程車，先進新加坡和香港，預計 2027 年部署 200 到 300 輛。",
+      "category": "科技",
+      "url": "https://www.techinasia.com/news/chinas-weride-rolls-out-right-hand-drive-robotaxi-for-sg-hk",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261219-google-eu-dma-search-data",
+      "name": "Google 批評歐盟要求分享搜尋資料，說會危及使用者隱私",
+      "summary": "Google Research 撰文指歐盟《數位市場法》要求分享查詢、點擊等搜尋資料，卻沒採用成熟的匿名化方法，可能讓數百萬歐洲用戶的隱私曝險。",
+      "category": "政策",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-19 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-19 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": [
     {
       "batch": "09:00",
@@ -125,6 +206,24 @@
           "username": "neelnanda5",
           "author_name": "Neel Nanda",
           "reason": "宣布離開 Google DeepMind 並呼籲放慢 AI 發展。"
+        }
+      ]
+    },
+    {
+      "batch": "21:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+          "username": "Sam_McCandlish",
+          "author_name": "Sam McCandlish",
+          "reason": "Anthropic 共同創辦人宣布擴大 Claude 用於 AI 研究的限制：下一代 Opus 起封鎖 LLM 預訓練研究，被擋的工作會自動改用較早的模型。"
+        },
+        {
+          "url": "https://x.com/JusticeATR/status/2133677485736796448",
+          "username": "JusticeATR",
+          "author_name": "美國司法部反壟斷司",
+          "reason": "宣布與 FTC 發布聯合政策聲明，說明「反向收購人才」交易的反壟斷申報規定。"
         }
       ]
     }
