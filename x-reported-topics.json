@@ -1,80 +1,48 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "topics": [
     {
-      "id": "web-20261218-cbc-rate-hike",
-      "name": "央行升息半碼，結束連 10 次凍漲"
+      "id": "web-20261219-sara-duterte-convicted",
+      "name": "菲律賓副總統莎拉·杜特蒂彈劾案被判有罪，立即解職"
     },
     {
-      "id": "web-20261218-porcupine-act-house",
-      "name": "美眾議院通過「豪豬法案」，送交白宮"
+      "id": "web-20261219-japan-security-docs",
+      "name": "日本內閣通過新版安保三文件"
     },
     {
-      "id": "web-20261218-allowance-318m",
-      "name": "八大津貼 12 月底入帳，約 318 萬人受惠"
+      "id": "web-20261219-lee-trump-summit",
+      "name": "李在明與川普在海湖莊園會談"
     },
     {
-      "id": "web-20261218-ecb-hike-boe-hold",
-      "name": "歐洲央行今年第三度升息，英國央行意外按兵不動"
-    },
-    {
-      "id": "web-20261218-us-stocks-surge",
-      "name": "美股大漲，標普 500 漲 3.2%、那斯達克漲 4.1%"
-    },
-    {
-      "id": "web-20261218-cash-handout-10k",
-      "name": "立法院通過動支預算，普發一萬元往前一步"
-    },
-    {
-      "id": "web-20261218-tainan-police-killing",
-      "name": "台南殺警案二審撤銷死刑，改判兩個無期徒刑"
-    },
-    {
-      "id": "web-20261218-af-officers-spy",
-      "name": "兩名退役空軍軍官涉共諜案遭起訴"
-    },
-    {
-      "id": "web-20261218-f16v-arrive",
-      "name": "再 3 架 F-16V Block 70 抵台，累計 8 架"
+      "id": "web-20261219-us-stocks-1218",
+      "name": "美股續漲，標普 500 漲 1.46%、那斯達克漲 1.92%"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261218-claude-conjectures",
-        "name": "Anthropic 公布 Claude Conjectures：AI 找出數百個生物學猜想"
+        "id": "web-20261219-gpt-live-1-2",
+        "name": "OpenAI 推出 GPT-Live-1.2：語音對話時能同時看鏡頭和螢幕"
       },
       {
-        "id": "web-20261218-mistral-5",
-        "name": "Mistral 推出開放權重模型 Mistral 5 Nano 和 Flash"
+        "id": "web-20261219-gemini-helium",
+        "name": "Google 推出更快更便宜的 Gemini Helium"
       },
       {
-        "id": "web-20261218-workspace-mcp-rule",
-        "name": "Google 規定第三方 AI agent 存取 Gmail、Drive 要走 MCP"
+        "id": "web-20261219-skydive-windows",
+        "name": "OpenAI 的 Skydive 電腦操作工具登上 Windows"
       },
       {
-        "id": "web-20261218-openai-raise-stalls",
-        "name": "Fortune：OpenAI 200 億美元募資卡關，估值目標下修"
+        "id": "web-20261219-neel-nanda-resigns",
+        "name": "可解釋性研究者 Neel Nanda 離開 Google DeepMind，呼籲放慢 AI"
       },
       {
-        "id": "web-20261218-claude-quick-write",
-        "name": "Claude 推出 Quick Write，按住快捷鍵就能在任何 App 語音輸入"
+        "id": "web-20261219-ms-pqc-2027",
+        "name": "微軟把後量子加密遷移期限提前到 2027 年底"
       },
       {
-        "id": "web-20261218-inkling-interaction",
-        "name": "Thinking Machines 推出即時互動模型 Inkling Interaction"
-      },
-      {
-        "id": "web-20261218-eu-fines-tiktok",
-        "name": "歐盟依《數位服務法》重罰 TikTok 19.1 億歐元"
-      },
-      {
-        "id": "web-20261218-skill-rotsquatting",
-        "name": "資安公司揭露「skill rotsquatting」：AI agent 會下載被搶註的套件"
-      },
-      {
-        "id": "web-20261218-openai-impact-report",
-        "name": "OpenAI 發布首份公益影響報告：每週 12 億用戶"
+        "id": "web-20261219-muse-glimmer-1-5",
+        "name": "Meta 釋出 30B 開放權重模型 Muse Glimmer 1.5"
       }
     ],
     "posts": [],

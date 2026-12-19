@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-19",
+  "label": "12/19（六）",
+  "tldr": [
+    "科技：OpenAI 推 GPT-Live-1.2 語音視訊；Google 推 Gemini Helium；Skydive 上 Windows；Neel Nanda 離開 DeepMind 呼籲放慢 AI；微軟提前後量子加密期限。",
+    "全球：菲律賓副總統莎拉·杜特蒂被彈劾解職；日本通過新版安保三文件；李在明與川普會談；美股續漲。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261219-sara-duterte-convicted",
+      "name": "菲律賓副總統莎拉·杜特蒂彈劾案被判有罪，立即解職",
+      "summary": "參議院彈劾法庭以 15 票有罪、4 票無罪定讞「財產來源不明」一案，她被解職並終身不得擔任公職，2028 年參選總統之路也斷了；她否認指控。",
+      "category": "國際政治",
+      "url": "https://newsinfo.inquirer.net/2359712/sara-duterte-convicted-ousted-barred-from-govt-posts",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-japan-security-docs",
+      "name": "日本內閣通過新版安保三文件",
+      "summary": "維持非核三原則，核動力潛艦問題預計在 2027 財年內做出結論。",
+      "category": "國際",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5677466",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-lee-trump-summit",
+      "name": "李在明與川普在海湖莊園會談",
+      "summary": "川普說貿易逆差要先解決；被問到是否在任內提供南韓核潛艦燃料時沒有明確回答，只說「我們正在完成很多事」。",
+      "category": "國際政治",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900468",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-us-stocks-1218",
+      "name": "美股續漲，標普 500 漲 1.46%、那斯達克漲 1.92%",
+      "summary": "道瓊漲 1.23% 收在 49,575 點，標普 500 收 7,301 點；大型科技股普遍上漲，思科創歷史新高。",
+      "category": "財經",
+      "url": "https://investrade.com/market-review-december-18-2026/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261219-gpt-live-1-2",
+      "name": "OpenAI 推出 GPT-Live-1.2：語音對話時能同時看鏡頭和螢幕",
+      "summary": "ChatGPT Plus、Pro、Business、Enterprise 用戶在 iOS、Android 上講話時，可以給它看即時鏡頭或分享手機畫面；GPT-Live-1.2 成為這些方案的預設語音模型，也開放 API。",
+      "category": "AI",
+      "url": "https://www.unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-gemini-helium",
+      "name": "Google 推出更快更便宜的 Gemini Helium",
+      "summary": "主打寫程式、日常工作流程和平行跑的 AI agent；報導說最高推理設定在 Artificial Analysis 智能指數追平 Claude Opus 5.5，成本約三分之一。",
+      "category": "AI",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-skydive-windows",
+      "name": "OpenAI 的 Skydive 電腦操作工具登上 Windows",
+      "summary": "ChatGPT Windows 桌面版加入 Skydive 語音操控，Plus 和 Business Standard 用戶在 1 月 2 日前每週可免費用 1 小時。",
+      "category": "AI",
+      "url": "https://www.techmeme.com/261218/p41",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-neel-nanda-resigns",
+      "name": "可解釋性研究者 Neel Nanda 離開 Google DeepMind，呼籲放慢 AI",
+      "summary": "他在《衛報》投書說業界跑太快、可能失去看懂模型運作的能力，警告恐出現「AI 車諾比」；報導說他將加入評估機構 METR。",
+      "category": "AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-ms-pqc-2027",
+      "name": "微軟把後量子加密遷移期限提前到 2027 年底",
+      "summary": "CyberScoop 報導，微軟以 AI 帶來的威脅為由，加快抗量子加密的轉換時程。",
+      "category": "資安",
+      "url": "https://www.techmeme.com/261218/p41",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261219-muse-glimmer-1-5",
+      "name": "Meta 釋出 30B 開放權重模型 Muse Glimmer 1.5",
+      "summary": "The New Stack 報導，這是 Meta 的開放權重模型，相關報導說能在 Mac 上本機跑寫程式任務。",
+      "category": "開源",
+      "url": "https://www.techmeme.com/261218/p41",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-19 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/OpenAI/status/2133960980988342624",
+          "username": "OpenAI",
+          "author_name": "OpenAI",
+          "reason": "發表 GPT-Live-1.2，語音對話時能同時聽、說、看。"
+        },
+        {
+          "url": "https://x.com/sundarpichai/status/2133963942745776573",
+          "username": "sundarpichai",
+          "author_name": "Sundar Pichai",
+          "reason": "宣布 Gemini Helium，Google 說它用更少輸出 token 達到 Hydrogen 的最高智能分數。"
+        },
+        {
+          "url": "https://x.com/neelnanda5/status/2134011578966216936",
+          "username": "neelnanda5",
+          "author_name": "Neel Nanda",
+          "reason": "宣布離開 Google DeepMind 並呼籲放慢 AI 發展。"
+        }
+      ]
+    }
+  ]
+}
