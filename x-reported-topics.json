@@ -1,84 +1,40 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "topics": [
     {
-      "id": "web-20261219-sara-duterte-convicted",
-      "name": "菲律賓副總統莎拉·杜特蒂彈劾案被判有罪，立即解職"
+      "id": "web-20261220-suao-frigate-fire",
+      "name": "蘇澳軍港軍艦焊接時起火，一名士官殉職"
     },
     {
-      "id": "web-20261219-japan-security-docs",
-      "name": "日本內閣通過新版安保三文件"
+      "id": "web-20261220-hokkaido-quake",
+      "name": "北海道東部外海規模 7.4 地震，日本發布巨大地震注意"
     },
     {
-      "id": "web-20261219-lee-trump-summit",
-      "name": "李在明與川普在海湖莊園會談"
+      "id": "web-20261220-us-bans-chinese-cars",
+      "name": "美國國會通過禁止中國聯網車輛，至少 15 年"
     },
     {
-      "id": "web-20261219-us-stocks-1218",
-      "name": "美股續漲，標普 500 漲 1.46%、那斯達克漲 1.92%"
-    },
-    {
-      "id": "web-20261219-trump-xi-taiwan",
-      "name": "川普：與習近平晚宴「幾乎沒談台灣」"
-    },
-    {
-      "id": "web-20261219-mers-xinjiang-advisory",
-      "name": "新疆傳 MERS 病例，疾管署發布第一級旅遊疫情注意"
-    },
-    {
-      "id": "web-20261219-trump-korea-troops",
-      "name": "川普對李在明喊話：談不攏貿易和軍費，美軍可能撤出南韓"
-    },
-    {
-      "id": "web-20261219-black-sea-drones-romania",
-      "name": "羅馬尼亞外海 3 艘商船遭無人機攻擊，布加勒斯特指控俄國"
-    },
-    {
-      "id": "web-20261219-france-budget-lecornu",
-      "name": "法國總理勒科爾尼撐過 4 次不信任投票，2027 年預算過關"
+      "id": "web-20261220-tel-aviv-rally",
+      "name": "特拉維夫爆發艾森柯特上任以來最大抗議，6 名警員受傷"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261219-gpt-live-1-2",
-        "name": "OpenAI 推出 GPT-Live-1.2：語音對話時能同時看鏡頭和螢幕"
+        "id": "web-20261220-anthropic-block-backlash",
+        "name": "Anthropic 封鎖預訓練研究引發反彈，批評者說是在打壓對手"
       },
       {
-        "id": "web-20261219-gemini-helium",
-        "name": "Google 推出更快更便宜的 Gemini Helium"
+        "id": "web-20261220-openai-codex-oversight",
+        "name": "OpenAI 研究：Codex 做的研究決策暴增，研究員常沒跟上"
       },
       {
-        "id": "web-20261219-skydive-windows",
-        "name": "OpenAI 的 Skydive 電腦操作工具登上 Windows"
+        "id": "web-20261220-faa-ai-whistleblower",
+        "name": "FAA 吹哨者：AI 航管系統倉促上線，管制員「困惑又沮喪」"
       },
       {
-        "id": "web-20261219-neel-nanda-resigns",
-        "name": "可解釋性研究者 Neel Nanda 離開 Google DeepMind，呼籲放慢 AI"
-      },
-      {
-        "id": "web-20261219-ms-pqc-2027",
-        "name": "微軟把後量子加密遷移期限提前到 2027 年底"
-      },
-      {
-        "id": "web-20261219-muse-glimmer-1-5",
-        "name": "Meta 釋出 30B 開放權重模型 Muse Glimmer 1.5"
-      },
-      {
-        "id": "web-20261219-anthropic-pretraining-block",
-        "name": "Anthropic：下一代 Opus 起，Claude 不再協助 LLM 預訓練研究"
-      },
-      {
-        "id": "web-20261219-reverse-acquihire-review",
-        "name": "美國 FTC 和司法部：「反向收購人才」交易要申報反壟斷審查"
-      },
-      {
-        "id": "web-20261219-weride-rhd-robotaxi",
-        "name": "文遠知行右駕 Robotaxi GXR 量產下線"
-      },
-      {
-        "id": "web-20261219-google-eu-dma-search-data",
-        "name": "Google 批評歐盟要求分享搜尋資料，說會危及使用者隱私"
+        "id": "web-20261220-spanner-code-graph",
+        "name": "Google 開源 SpannerCG，讓 coding agent 最多省一半 token"
       }
     ],
     "posts": [],

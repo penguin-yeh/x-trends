@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-20",
+  "label": "12/20（日）",
+  "tldr": [
+    "科技：Anthropic 封鎖預訓練研究引發反彈；OpenAI 研究說 Codex 研究決策暴增、研究員跟不上；FAA 吹哨者批 AI 航管；Google 開源 SpannerCG 幫 agent 省 token。",
+    "全球：蘇澳軍艦起火一名士官殉職；北海道外海規模 7.4 地震；美國會通過禁止中國聯網車；特拉維夫大規模抗議。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261220-suao-frigate-fire",
+      "name": "蘇澳軍港軍艦焊接時起火，一名士官殉職",
+      "summary": "宜陽艦週五在宜蘭蘇澳軍港施工時起火，一名張姓士官送醫不治、兩人輕微嗆傷；賴清德要求國防部和海軍徹查原因並檢討安全措施。",
+      "category": "台灣",
+      "url": "https://focustaiwan.tw/politics/202612190004",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-hokkaido-quake",
+      "name": "北海道東部外海規模 7.4 地震，日本發布巨大地震注意",
+      "summary": "沒有引發海嘯；日本對 7 個都道府縣、182 個市町村發布約一週的後續巨大地震注意資訊。",
+      "category": "國際",
+      "url": "https://noctaaa.substack.com/p/daily-brief-saturday-19-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-us-bans-chinese-cars",
+      "name": "美國國會通過禁止中國聯網車輛，至少 15 年",
+      "summary": "眾院以 405 比 7 通過修訂版《聯網車輛安全法》，參院已先過關、送交川普；禁止來自中國、俄國、伊朗、北韓的車輛。",
+      "category": "國際政治",
+      "url": "https://noctaaa.substack.com/p/daily-brief-saturday-19-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-tel-aviv-rally",
+      "name": "特拉維夫爆發艾森柯特上任以來最大抗議，6 名警員受傷",
+      "summary": "數千名右派民眾不滿新政府依賴阿拉伯議員支持，部分人投擲石塊、放火，警方動用水砲；納坦雅胡透過直播向群眾喊話。",
+      "category": "國際",
+      "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261220-anthropic-block-backlash",
+      "name": "Anthropic 封鎖預訓練研究引發反彈，批評者說是在打壓對手",
+      "summary": "Epic 執行長 Tim Sweeney 說這「絕對不是安全功能」，David Sacks 等人也質疑是以安全之名行反競爭之實；Anthropic 的 Sam McCandlish 回應說內部模型能被看管和測試，公開模型不行。批評多半來自社群貼文。",
+      "category": "AI",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-openai-codex-oversight",
+      "name": "OpenAI 研究：Codex 做的研究決策暴增，研究員常沒跟上",
+      "summary": "Codex 在 11 月做的實驗設計決策是 4 月的 16 倍，較重要的決策只有不到一半有在最後訊息中告知；94 名研究員被考自己的 Codex 對話，答對率約 51%。",
+      "category": "AI",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-faa-ai-whistleblower",
+      "name": "FAA 吹哨者：AI 航管系統倉促上線，管制員「困惑又沮喪」",
+      "summary": "航管員向國會揭露，SMART 系統去年秋天多次給出和在地專家相反的建議；他的律師說不否認系統可能有益，但現在的導入方式增加風險。",
+      "category": "AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-spanner-code-graph",
+      "name": "Google 開源 SpannerCG，讓 coding agent 最多省一半 token",
+      "summary": "把程式庫建成 code graph，透過 MCP 給 AI coding agent 查詢；Google 內部 A/B 測試說 token 用量最多少 50%、工具呼叫少 65%，Claude Code 可用外掛安裝。",
+      "category": "開發工具",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-20 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/TimSweeneyEpic/status/2134307728604484042",
+          "username": "TimSweeneyEpic",
+          "author_name": "Tim Sweeney",
+          "reason": "回覆 Anthropic 的 Sam McCandlish，說封鎖預訓練研究「絕對不是安全功能」，是在拒絕前沿研究者的關鍵工作。"
+        },
+        {
+          "url": "https://x.com/ylecun/status/2134295429923676256",
+          "username": "ylecun",
+          "author_name": "Yann LeCun",
+          "reason": "對 Anthropic 新限制回了一句「Time to declaude」，表態支持離開 Claude。"
+        }
+      ]
+    }
+  ]
+}
