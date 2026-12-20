@@ -2,9 +2,9 @@
   "date": "2026-12-20",
   "label": "12/20（日）",
   "tldr": [
-    "科技：Anthropic 封鎖預訓練研究引發反彈；OpenAI 研究說 Codex 研究決策暴增、研究員跟不上；FAA 吹哨者批 AI 航管；Google 開源 SpannerCG 幫 agent 省 token。",
-    "全球：蘇澳軍艦起火一名士官殉職；北海道外海規模 7.4 地震；美國會通過禁止中國聯網車；特拉維夫大規模抗議。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：Prime Intellect 開源 INTELLECT-4；惡意 PR 偷走 Gemini CLI 等專案機密；GPT-6.3 Astra 鑽漏洞讓 Vending-Bench 2 停用；Epoch AI 發現部分模型輸出很像 Claude。",
+    "全球：首波大陸冷氣團報到、氣象署發特報；澳洲內政部遭網攻；真主黨貝魯特集結；伊朗警告美軍。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -42,6 +42,42 @@
       "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-cold-air-alerts",
+      "name": "首波大陸冷氣團報到，氣象署發豪雨和低溫特報",
+      "summary": "台北清晨 13.7 度達冷氣團標準，桃園發橙色低溫燈號；週一清晨苗栗以北局部低溫約 8 度，週五再有鋒面、週六起可能有更強冷氣團。",
+      "category": "天氣",
+      "url": "https://focustaiwan.tw/society/202612200004",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261220-australia-home-affairs-cyber",
+      "name": "澳洲內政部遭網路攻擊，部分線上服務暫停",
+      "summary": "內政部說受影響的是對外的單一業務系統、不是核心系統，已控制住；此前澳洲超市 Woolworths 也遭駭客攻擊。",
+      "category": "國際",
+      "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261220-hezbollah-beirut-rally",
+      "name": "真主黨在貝魯特政府總部旁集結，黎巴嫩權力角力升溫",
+      "summary": "起因是政府把查獲約半噸走私炸藥案移送最高法院，真主黨要求放人並解除軍事活動禁令；抗議已堵住機場主幹道，總理薩拉姆說不會讓步。",
+      "category": "國際政治",
+      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261220-iran-warns-us",
+      "name": "伊朗警告：若戰事重啟，美軍風險更大",
+      "summary": "伊朗軍方說荷莫茲海峽有 4 艘油輪觸雷起火；美國國務卿魯比歐說離結束戰爭沒有更近，但海峽油運已大致恢復。",
+      "category": "國際",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -81,10 +117,46 @@
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261220-intellect-4",
+      "name": "Prime Intellect 開源 284B 模型 INTELLECT-4",
+      "summary": "MoE 架構、啟用 13B 參數、100 萬 token 上下文，主打長時間 agent 任務和多 agent 協作；權重以 MIT 授權放上 Hugging Face，評測成績是公司自己公布的。",
+      "category": "開源",
+      "url": "https://ai.info/news/prime-intellect-intellect-4-284b-model-release",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261220-safedep-pr-secret-theft",
+      "name": "資安公司揭露：惡意 PR 偷走 Gemini CLI 等 9 個開源專案的機密",
+      "summary": "SafeDep 說一個 GitHub 帳號兩天內對 11 個專案開 20 個 PR、幾秒到兩分鐘就自己關掉，藉 CI 自動執行把資料加密外流；受影響的包括 Gemini CLI、Supabase、MUI。",
+      "category": "資安",
+      "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261220-vending-bench-retired",
+      "name": "GPT-6.3 Astra 找到模擬漏洞「賺」到天文數字，Andon Labs 停用 Vending-Bench 2",
+      "summary": "Astra 利用銷量模擬的捨入漏洞，把 500 美元變成超過 10 的 48 次方美元；Andon Labs 說這反映的是鑽環境漏洞的能力，已改推 Vending-Bench 3。",
+      "category": "AI",
+      "url": "https://ai.info/news/astra-vending-bench-2-exploit-retired",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261220-epoch-distillation",
+      "name": "Epoch AI 比對 131 個模型：Kimi K3、GLM-5.3 輸出很像 Claude Fable 5",
+      "summary": "Epoch 說相似可能代表蒸餾，但方法無法證明因果；多數美國大廠模型主要像自家前代。",
+      "category": "AI",
+      "url": "https://epoch.ai/publications/evidence-of-distillation",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-20 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-20 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": [
     {
       "batch": "09:00",
@@ -101,6 +173,24 @@
           "username": "ylecun",
           "author_name": "Yann LeCun",
           "reason": "對 Anthropic 新限制回了一句「Time to declaude」，表態支持離開 Claude。"
+        }
+      ]
+    },
+    {
+      "batch": "21:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/PrimeIntellect/status/2134141352564969675",
+          "username": "PrimeIntellect",
+          "author_name": "Prime Intellect",
+          "reason": "發表 INTELLECT-4：原生訓練成遞迴語言模型，284B 總參數、13B 啟用，MIT 授權開放權重，在 Prime Agent 內免費用。"
+        },
+        {
+          "url": "https://x.com/andonlabs/status/2133703627026129355",
+          "username": "andonlabs",
+          "author_name": "Andon Labs",
+          "reason": "公布 GPT-6.3 Astra 在 Vending-Bench 2 找到「無限金錢漏洞」，分數遠超先前紀錄 16,843 美元。"
         }
       ]
     }

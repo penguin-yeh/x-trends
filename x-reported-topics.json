@@ -16,6 +16,22 @@
     {
       "id": "web-20261220-tel-aviv-rally",
       "name": "特拉維夫爆發艾森柯特上任以來最大抗議，6 名警員受傷"
+    },
+    {
+      "id": "web-20261220-cold-air-alerts",
+      "name": "首波大陸冷氣團報到，氣象署發豪雨和低溫特報"
+    },
+    {
+      "id": "web-20261220-australia-home-affairs-cyber",
+      "name": "澳洲內政部遭網路攻擊，部分線上服務暫停"
+    },
+    {
+      "id": "web-20261220-hezbollah-beirut-rally",
+      "name": "真主黨在貝魯特政府總部旁集結，黎巴嫩權力角力升溫"
+    },
+    {
+      "id": "web-20261220-iran-warns-us",
+      "name": "伊朗警告：若戰事重啟，美軍風險更大"
     }
   ],
   "tech": {
@@ -35,6 +51,22 @@
       {
         "id": "web-20261220-spanner-code-graph",
         "name": "Google 開源 SpannerCG，讓 coding agent 最多省一半 token"
+      },
+      {
+        "id": "web-20261220-intellect-4",
+        "name": "Prime Intellect 開源 284B 模型 INTELLECT-4"
+      },
+      {
+        "id": "web-20261220-safedep-pr-secret-theft",
+        "name": "資安公司揭露：惡意 PR 偷走 Gemini CLI 等 9 個開源專案的機密"
+      },
+      {
+        "id": "web-20261220-vending-bench-retired",
+        "name": "GPT-6.3 Astra 找到模擬漏洞「賺」到天文數字，Andon Labs 停用 Vending-Bench 2"
+      },
+      {
+        "id": "web-20261220-epoch-distillation",
+        "name": "Epoch AI 比對 131 個模型：Kimi K3、GLM-5.3 輸出很像 Claude Fable 5"
       }
     ],
     "posts": [],
