@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-21",
+  "label": "12/21（一）",
+  "tldr": [
+    "科技：Anthropic 市值破 2 兆美元、今天進那斯達克 100；Meta Muse 對話可用於廣告；Epic 禁止用遊戲內容訓練 AI；iOS 27.2 為 AI 修圖加隱形浮水印。",
+    "全球：中央社 2026 台灣十大新聞；伊朗全國公家機關停班省能源；美加車輛關稅可能升級；葉門胡塞組織攻擊吉達；美參院否決 FTC 提名人。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261221-taiwan-top10-2026",
+      "name": "中央社選出 2026 台灣十大新聞",
+      "summary": "包括地方選舉與核電公投、台股衝破 4 萬點、淡江大橋通車、台美貿易協議、柯文哲一審判 17 年、行政與立法衝突等。",
+      "category": "台灣",
+      "url": "https://focustaiwan.tw/society/202612200012",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261221-iran-offices-closed",
+      "name": "伊朗 12/22 全國公家機關停班省能源，川普稱「兩週內伊朗沒油」",
+      "summary": "伊朗副外長說荷莫茲海峽會繼續禁止軍艦通行；伊朗革命衛隊說週日又有兩艘油輪觸雷起火。",
+      "category": "國際",
+      "url": "https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261221-us-canada-car-tariff",
+      "name": "美加關稅可能在元旦升級：川普威脅加拿大車輛關稅調到 50%",
+      "summary": "加拿大總理卡尼說談判「快談成了」。",
+      "category": "財經",
+      "url": "https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261221-houthi-jeddah",
+      "name": "葉門胡塞組織稱攻擊沙烏地吉達港和天然氣公司",
+      "summary": "沙烏地領導的聯軍證實有無人機攻擊吉達一家天然氣公司。",
+      "category": "國際",
+      "url": "https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261221-senate-rejects-ftc-nominee",
+      "name": "美國參議院否決川普提名的 FTC 人選",
+      "summary": "4 名共和黨參議員反對 Chris Mufarrige；參院同時通過 CFPB 局長及 SEC、CFTC 新委員任命。",
+      "category": "國際政治",
+      "url": "https://stocknow.ai/en/breaking-news/idrz1ewc5h6eywun55sn9vxg/daily-asia-pac-opening-news-21st-december-2026",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261221-anthropic-2t-nasdaq100",
+      "name": "Anthropic 市值首度突破 2 兆美元，今天加入那斯達克 100",
+      "summary": "週五收盤市值首次站上 2 兆美元，週一正式納入那斯達克 100 指數。",
+      "category": "產業",
+      "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261221-muse-interests-ads",
+      "name": "Meta 的 Muse 推「Interests」連結，對話摘要可用來投放廣告",
+      "summary": "這是選擇性功能，開啟後會把 Muse 對話摘要分享給 Facebook 和 Instagram，用來個人化內容和廣告。",
+      "category": "AI",
+      "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261221-epic-ai-training-ban",
+      "name": "Epic Games 禁止用自家遊戲內容訓練 AI",
+      "summary": "新條款 2027 年 1 月 21 日生效，禁止把擷取的遊戲內容或程式碼拿去訓練生成式 AI，放大畫質、內容分類等用途例外。",
+      "category": "遊戲",
+      "url": "https://www.digitaltrends.com/gaming/epic-games-ai-training-ban-gta-6-hypocrisy",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261221-ios-synthid",
+      "name": "iOS 27.2 起，用 Apple AI 工具改過的照片會加上隱形 SynthID 浮水印",
+      "summary": "包含清除、延伸、Image Playground 等功能；浮水印由 Google DeepMind 開發，看不見但可用 SynthID.com 檢測，裁切和濾鏡也難去除。",
+      "category": "科技",
+      "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-21 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/guillermoflor/status/2133938610256699841",
+          "username": "guillermoflor",
+          "author_name": "Guillermo Flor",
+          "reason": "引述 CNBC：Anthropic 加入那斯達克 100，摩根大通估計會帶來約 187 億美元 ETF 買盤，約占指數 2.4%。"
+        }
+      ]
+    }
+  ]
+}

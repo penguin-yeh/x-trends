@@ -1,72 +1,44 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "topics": [
     {
-      "id": "web-20261220-suao-frigate-fire",
-      "name": "蘇澳軍港軍艦焊接時起火，一名士官殉職"
+      "id": "web-20261221-taiwan-top10-2026",
+      "name": "中央社選出 2026 台灣十大新聞"
     },
     {
-      "id": "web-20261220-hokkaido-quake",
-      "name": "北海道東部外海規模 7.4 地震，日本發布巨大地震注意"
+      "id": "web-20261221-iran-offices-closed",
+      "name": "伊朗 12/22 全國公家機關停班省能源，川普稱「兩週內伊朗沒油」"
     },
     {
-      "id": "web-20261220-us-bans-chinese-cars",
-      "name": "美國國會通過禁止中國聯網車輛，至少 15 年"
+      "id": "web-20261221-us-canada-car-tariff",
+      "name": "美加關稅可能在元旦升級：川普威脅加拿大車輛關稅調到 50%"
     },
     {
-      "id": "web-20261220-tel-aviv-rally",
-      "name": "特拉維夫爆發艾森柯特上任以來最大抗議，6 名警員受傷"
+      "id": "web-20261221-houthi-jeddah",
+      "name": "葉門胡塞組織稱攻擊沙烏地吉達港和天然氣公司"
     },
     {
-      "id": "web-20261220-cold-air-alerts",
-      "name": "首波大陸冷氣團報到，氣象署發豪雨和低溫特報"
-    },
-    {
-      "id": "web-20261220-australia-home-affairs-cyber",
-      "name": "澳洲內政部遭網路攻擊，部分線上服務暫停"
-    },
-    {
-      "id": "web-20261220-hezbollah-beirut-rally",
-      "name": "真主黨在貝魯特政府總部旁集結，黎巴嫩權力角力升溫"
-    },
-    {
-      "id": "web-20261220-iran-warns-us",
-      "name": "伊朗警告：若戰事重啟，美軍風險更大"
+      "id": "web-20261221-senate-rejects-ftc-nominee",
+      "name": "美國參議院否決川普提名的 FTC 人選"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261220-anthropic-block-backlash",
-        "name": "Anthropic 封鎖預訓練研究引發反彈，批評者說是在打壓對手"
+        "id": "web-20261221-anthropic-2t-nasdaq100",
+        "name": "Anthropic 市值首度突破 2 兆美元，今天加入那斯達克 100"
       },
       {
-        "id": "web-20261220-openai-codex-oversight",
-        "name": "OpenAI 研究：Codex 做的研究決策暴增，研究員常沒跟上"
+        "id": "web-20261221-muse-interests-ads",
+        "name": "Meta 的 Muse 推「Interests」連結，對話摘要可用來投放廣告"
       },
       {
-        "id": "web-20261220-faa-ai-whistleblower",
-        "name": "FAA 吹哨者：AI 航管系統倉促上線，管制員「困惑又沮喪」"
+        "id": "web-20261221-epic-ai-training-ban",
+        "name": "Epic Games 禁止用自家遊戲內容訓練 AI"
       },
       {
-        "id": "web-20261220-spanner-code-graph",
-        "name": "Google 開源 SpannerCG，讓 coding agent 最多省一半 token"
-      },
-      {
-        "id": "web-20261220-intellect-4",
-        "name": "Prime Intellect 開源 284B 模型 INTELLECT-4"
-      },
-      {
-        "id": "web-20261220-safedep-pr-secret-theft",
-        "name": "資安公司揭露：惡意 PR 偷走 Gemini CLI 等 9 個開源專案的機密"
-      },
-      {
-        "id": "web-20261220-vending-bench-retired",
-        "name": "GPT-6.3 Astra 找到模擬漏洞「賺」到天文數字，Andon Labs 停用 Vending-Bench 2"
-      },
-      {
-        "id": "web-20261220-epoch-distillation",
-        "name": "Epoch AI 比對 131 個模型：Kimi K3、GLM-5.3 輸出很像 Claude Fable 5"
+        "id": "web-20261221-ios-synthid",
+        "name": "iOS 27.2 起，用 Apple AI 工具改過的照片會加上隱形 SynthID 浮水印"
       }
     ],
     "posts": [],
