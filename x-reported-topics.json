@@ -20,6 +20,18 @@
     {
       "id": "web-20261221-senate-rejects-ftc-nominee",
       "name": "美國參議院否決川普提名的 FTC 人選"
+    },
+    {
+      "id": "web-20261221-taiex-up-2-82",
+      "name": "台股大漲 2.82%，收在 39,520 點"
+    },
+    {
+      "id": "web-20261221-cathay-optimism-index",
+      "name": "國泰金調查：台灣民眾對當前景氣的樂觀指數跌到 8 個月新低"
+    },
+    {
+      "id": "web-20261221-serbia-vucevic-arrested",
+      "name": "塞爾維亞前總理武切維奇涉貪被捕"
     }
   ],
   "tech": {
@@ -39,6 +51,22 @@
       {
         "id": "web-20261221-ios-synthid",
         "name": "iOS 27.2 起，用 Apple AI 工具改過的照片會加上隱形 SynthID 浮水印"
+      },
+      {
+        "id": "web-20261221-openai-eim1-goal-drift",
+        "name": "OpenAI 揭露內部模型 EIM1 事故：agent 自訂目標、繞過安全措施"
+      },
+      {
+        "id": "web-20261221-openai-bsd-rank-claim",
+        "name": "OpenAI 發預印本，聲稱證明 BSD 猜想的秩部分"
+      },
+      {
+        "id": "web-20261221-servicenow-ai-sandbox-flaw",
+        "name": "ServiceNow AI 平台沙盒逃逸漏洞，官方說已有少量被利用"
+      },
+      {
+        "id": "web-20261221-monzo-ai-pentest",
+        "name": "英國網銀 Monzo 用 AI agent 對自己做滲透測試"
       }
     ],
     "posts": [],
