@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-22",
+  "label": "12/22（二）",
+  "tldr": [
+    "科技：Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6；OpenAI 推資安模型 GPT-6.2 Cyber；Meta 推 Muse Network；xAI 共同創辦人全數離開；AI IDE 爆零點擊漏洞。",
+    "全球：法國外長進入加薩；厄瓜多暴洪 19 死；烏克蘭趁聖誕停火撤離斯拉維揚斯克；美股連四漲。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261222-barrot-enters-gaza",
+      "name": "法國外長巴羅成為開戰以來首位進入加薩的外長",
+      "summary": "他從 Kerem Shalom 口岸短暫進入加薩，同時送入 7 卡車法國人道物資，說這是三年來首次解除封鎖。",
+      "category": "國際",
+      "url": "https://www.euronews.com/video/2026/12/21/frances-barrot-becomes-first-foreign-minister-to-enter-gaza-since-war-began",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261222-ecuador-flash-flood",
+      "name": "厄瓜多沿海小鎮暴洪，19 人死亡含 5 名兒童",
+      "summary": "聖維森特遭與聖嬰現象有關的暴雨襲擊，河水暴漲淹沒市區。",
+      "category": "國際",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261222-sloviansk-truce-evacuation",
+      "name": "烏克蘭趁聖誕短暫停火，呼籲被圍城市斯拉維揚斯克居民撤離",
+      "summary": "官員說城內還有約 2 萬人、其中 344 名兒童；加拿大另宣布提供烏克蘭 31.5 億美元援助。",
+      "category": "國際政治",
+      "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261222-us-stocks-1221",
+      "name": "美股連四漲，標普 500 漲 0.65% 收 7,349 點",
+      "summary": "道瓊漲 0.45%、那斯達克漲 0.52%；大型科技股和能源股領漲，10 年期美債殖利率約 5%。",
+      "category": "財經",
+      "url": "https://investrade.com/market-review-december-21-2026/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261222-claude-opus-sonnet-5-6",
+      "name": "Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6",
+      "summary": "主打寫程式、分析和設計能力大幅提升，電腦操作和空間推理也更好；每 token 價格不變，Sonnet 5.6 成為免費方案預設模型，同時對生物、密碼學等高風險領域加上防護。",
+      "category": "AI",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261222-gpt-6-2-cyber",
+      "name": "OpenAI 推出資安模型 GPT-6.2 Cyber，先給 Daybreak 客戶",
+      "summary": "OpenAI 說這是它找漏洞、修補並測試修補是否穩固最強的模型，目前只開放給特定客戶。",
+      "category": "資安",
+      "url": "https://www.techmeme.com/261221/p41",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261222-meta-muse-network",
+      "name": "Meta 推出 Muse Network，讓你的 AI 助理和親友的助理協作",
+      "summary": "不同使用者的 Muse agent 可以互相比對行事曆、安排聚會、合作專案和追蹤後續。",
+      "category": "AI",
+      "url": "https://www.techmeme.com/261221/p39",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261222-xai-cofounders-gone",
+      "name": "報導：xAI 的 11 位共同創辦人已全數離開",
+      "summary": "最後兩位 Manuel Kroiss 和 Ross Nordeen 也走了；馬斯克兩週前才說 xAI 要「從地基重建」。",
+      "category": "產業",
+      "url": "https://thenextweb.com/news/xai-all-cofounders-departed-musk-spacex-rebuild",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261222-ai-ide-zero-click-rce",
+      "name": "Cursor、Antigravity、Positron 被揭有零點擊遠端執行漏洞",
+      "summary": "資安公司說只要用這些 AI IDE 打開資料夾，就可能執行攻擊者放的程式；VS Code 約一個月前已修，這些分支版本還沒跟上。",
+      "category": "資安",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-22 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/claudeai/status/2135097185549070631",
+          "username": "claudeai",
+          "author_name": "Claude",
+          "reason": "發表 Claude Opus 5.6 和 Sonnet 5.6，說兩者在寫程式、分析和設計上聰明很多，並在高風險領域加強防護。"
+        },
+        {
+          "url": "https://x.com/wadefoster/status/2135098015165661490",
+          "username": "wadefoster",
+          "author_name": "Wade Foster",
+          "reason": "Zapier 執行長說 Opus 5.6 在 AutomationBench 分數是 Opus 5.5 的兩倍，最高設定通過 63% 任務（原本 27%）。"
+        }
+      ]
+    }
+  ]
+}

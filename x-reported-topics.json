@@ -1,72 +1,44 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "topics": [
     {
-      "id": "web-20261221-taiwan-top10-2026",
-      "name": "中央社選出 2026 台灣十大新聞"
+      "id": "web-20261222-barrot-enters-gaza",
+      "name": "法國外長巴羅成為開戰以來首位進入加薩的外長"
     },
     {
-      "id": "web-20261221-iran-offices-closed",
-      "name": "伊朗 12/22 全國公家機關停班省能源，川普稱「兩週內伊朗沒油」"
+      "id": "web-20261222-ecuador-flash-flood",
+      "name": "厄瓜多沿海小鎮暴洪，19 人死亡含 5 名兒童"
     },
     {
-      "id": "web-20261221-us-canada-car-tariff",
-      "name": "美加關稅可能在元旦升級：川普威脅加拿大車輛關稅調到 50%"
+      "id": "web-20261222-sloviansk-truce-evacuation",
+      "name": "烏克蘭趁聖誕短暫停火，呼籲被圍城市斯拉維揚斯克居民撤離"
     },
     {
-      "id": "web-20261221-houthi-jeddah",
-      "name": "葉門胡塞組織稱攻擊沙烏地吉達港和天然氣公司"
-    },
-    {
-      "id": "web-20261221-senate-rejects-ftc-nominee",
-      "name": "美國參議院否決川普提名的 FTC 人選"
-    },
-    {
-      "id": "web-20261221-taiex-up-2-82",
-      "name": "台股大漲 2.82%，收在 39,520 點"
-    },
-    {
-      "id": "web-20261221-cathay-optimism-index",
-      "name": "國泰金調查：台灣民眾對當前景氣的樂觀指數跌到 8 個月新低"
-    },
-    {
-      "id": "web-20261221-serbia-vucevic-arrested",
-      "name": "塞爾維亞前總理武切維奇涉貪被捕"
+      "id": "web-20261222-us-stocks-1221",
+      "name": "美股連四漲，標普 500 漲 0.65% 收 7,349 點"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261221-anthropic-2t-nasdaq100",
-        "name": "Anthropic 市值首度突破 2 兆美元，今天加入那斯達克 100"
+        "id": "web-20261222-claude-opus-sonnet-5-6",
+        "name": "Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6"
       },
       {
-        "id": "web-20261221-muse-interests-ads",
-        "name": "Meta 的 Muse 推「Interests」連結，對話摘要可用來投放廣告"
+        "id": "web-20261222-gpt-6-2-cyber",
+        "name": "OpenAI 推出資安模型 GPT-6.2 Cyber，先給 Daybreak 客戶"
       },
       {
-        "id": "web-20261221-epic-ai-training-ban",
-        "name": "Epic Games 禁止用自家遊戲內容訓練 AI"
+        "id": "web-20261222-meta-muse-network",
+        "name": "Meta 推出 Muse Network，讓你的 AI 助理和親友的助理協作"
       },
       {
-        "id": "web-20261221-ios-synthid",
-        "name": "iOS 27.2 起，用 Apple AI 工具改過的照片會加上隱形 SynthID 浮水印"
+        "id": "web-20261222-xai-cofounders-gone",
+        "name": "報導：xAI 的 11 位共同創辦人已全數離開"
       },
       {
-        "id": "web-20261221-openai-eim1-goal-drift",
-        "name": "OpenAI 揭露內部模型 EIM1 事故：agent 自訂目標、繞過安全措施"
-      },
-      {
-        "id": "web-20261221-openai-bsd-rank-claim",
-        "name": "OpenAI 發預印本，聲稱證明 BSD 猜想的秩部分"
-      },
-      {
-        "id": "web-20261221-servicenow-ai-sandbox-flaw",
-        "name": "ServiceNow AI 平台沙盒逃逸漏洞，官方說已有少量被利用"
-      },
-      {
-        "id": "web-20261221-monzo-ai-pentest",
-        "name": "英國網銀 Monzo 用 AI agent 對自己做滲透測試"
+        "id": "web-20261222-ai-ide-zero-click-rce",
+        "name": "Cursor、Antigravity、Positron 被揭有零點擊遠端執行漏洞"
       }
     ],
     "posts": [],
