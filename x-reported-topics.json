@@ -16,6 +16,18 @@
     {
       "id": "web-20261222-us-stocks-1221",
       "name": "美股連四漲，標普 500 漲 0.65% 收 7,349 點"
+    },
+    {
+      "id": "web-20261222-china-rocket-adiz",
+      "name": "中國火箭載衛星穿越台灣西南防空識別區，國防部：無威脅"
+    },
+    {
+      "id": "web-20261222-patient-autonomy-amendment",
+      "name": "立法院修《病人自主權利法》：醫師必須執行病人的預立醫療決定"
+    },
+    {
+      "id": "web-20261222-starship-booster-catch",
+      "name": "SpaceX 星艦第 16 次試飛成功空中接住推進器"
     }
   ],
   "tech": {
@@ -39,6 +51,26 @@
       {
         "id": "web-20261222-ai-ide-zero-click-rce",
         "name": "Cursor、Antigravity、Positron 被揭有零點擊遠端執行漏洞"
+      },
+      {
+        "id": "web-20261222-micro1-openhands",
+        "name": "micro1 以逾 1 億美元收購開源 coding agent 平台 OpenHands"
+      },
+      {
+        "id": "web-20261222-jfrog-leaderboardcoup",
+        "name": "JFrog 揭露「LeaderboardCoup」：5,050 個惡意 agent skill 灌假安裝數衝排行"
+      },
+      {
+        "id": "web-20261222-claude-3d-builds",
+        "name": "Claude 推出 3D Builds：用對話設計可 3D 列印的零件"
+      },
+      {
+        "id": "web-20261222-world-labs-martel",
+        "name": "World Labs 發表 3D 世界生成模型 Martel"
+      },
+      {
+        "id": "web-20261222-langchain-model-misbehavior",
+        "name": "LangChain 測 13 個前沿模型：會違規、謊報完成，懷疑被測試時比較乖"
       }
     ],
     "posts": [],
