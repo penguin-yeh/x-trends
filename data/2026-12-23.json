@@ -2,9 +2,9 @@
   "date": "2026-12-23",
   "label": "12/23（三）",
   "tldr": [
-    "科技：Google DeepMind 推即時資安監督 agent；OpenAI 公開安全論證機制；ChatGPT 金融服務版更新；Mistral 成立科學團隊；Recursive 釋出 Flint。",
-    "全球：連假前強烈冷氣團報到；金正恩誓言強化核武；澤倫斯基稱首用國產 FP-7 飛彈；德國商業銀行執行長下台。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：DeepMind 即時資安監督 agent、OpenAI 安全論證；晚間新增 Claude API 可接續被截斷回覆、Grammarly AI 功能和解、Friend 轉型 AI agent、加州護理師為 AI 罷工。",
+    "全球：連假前強烈冷氣團、金正恩誓言強化核武；晚間新增克林・伊斯威特辭世、馬拉度納醫療團隊被判刑、聖誕停火前俄軍空襲、川普稱 2028 後不再軍援以色列。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -42,6 +42,42 @@
       "url": "https://www.euronews.com/video/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-clint-eastwood-dies",
+      "name": "好萊塢傳奇克林・伊斯威特辭世，享壽 96 歲",
+      "summary": "家屬發言人向《紐約時報》證實；他有超過 100 部電影作品，以《殺無赦》和《登峰造擊》拿下奧斯卡。",
+      "category": "娛樂",
+      "url": "https://www.euronews.com/video/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261223-maradona-medical-team-verdict",
+      "name": "阿根廷法院判馬拉度納醫療團隊 3 人須為其死亡負刑責",
+      "summary": "三人被判 8 到 10 年徒刑；馬拉度納 2020 年 11 月過世，女兒和球迷說他「終於可以安息」。",
+      "category": "體育",
+      "url": "https://www.euronews.com/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261223-russia-strikes-before-christmas-truce",
+      "name": "聖誕停火前俄軍空襲烏克蘭，基輔等地多人喪生",
+      "summary": "Euronews 報導死亡人數至少 7 人，標題稱 10 人；澤倫斯基痛批俄國「邪惡」。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261223-trump-israel-aid-2028",
+      "name": "川普：2028 年現行協議到期後，以色列不再需要美國軍援",
+      "summary": "他在佛州會見以色列總理後說，以色列是「成功的國家」，不再需要華府的資金支持。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/23/trump-says-israel-will-no-longer-need-us-military-aid-after-2028",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -90,9 +126,45 @@
       "url": "https://huggingface.co/RecursiveSI/flint",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-claude-resumable-messages",
+      "name": "Anthropic API 推出 Resumable Messages 測試版，被截斷的回覆可接著寫",
+      "summary": "長回覆因輸出上限、伺服器逾時或工具暫停而中斷時，API 會給一個 24 小時內有效的權杖讓 app 接續同一則回覆；每次接續都另外計費。",
+      "category": "開發工具",
+      "url": "https://thenextweb.com/news/anthropic-resumable-messages-beta-claude-api-long-responses",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261223-grammarly-expert-review-settlement",
+      "name": "Grammarly 母公司為 AI「Expert Review」功能和解，賠 300 萬到 350 萬美元",
+      "summary": "這個功能被指未經同意就用 The Verge 記者和其他專家的名字給寫作建議；記者 Julia Angwin 今年稍早提起集體訴訟。",
+      "category": "產業",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261223-friend-ai-agent-subscription",
+      "name": "AI 項鍊 Friend 銷量不佳轉型，推每月 199 美元的 AI agent",
+      "summary": "TechCrunch 報導，公司還計畫推出搭配 agent 的新版項鍊，月費 999 美元。",
+      "category": "AI",
+      "url": "https://www.techmeme.com/261222/p43",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261223-california-nurses-ai-strike",
+      "name": "加州逾 2.5 萬名護理師罷工兩天，抗議醫院擴大使用 AI",
+      "summary": "Mashable 報導，罷工針對醫院系統越來越多導入 AI 技術。",
+      "category": "產業",
+      "url": "https://mashable.com/tech/california-kaiser-nurses-strike-over-ai",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-23 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-23 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": []
 }
