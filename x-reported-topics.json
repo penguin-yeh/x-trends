@@ -1,76 +1,44 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "topics": [
     {
-      "id": "web-20261222-barrot-enters-gaza",
-      "name": "法國外長巴羅成為開戰以來首位進入加薩的外長"
+      "id": "web-20261223-cold-spell-long-weekend",
+      "name": "行憲紀念日連假前冷氣團報到，可能是今冬首波強烈大陸冷氣團"
     },
     {
-      "id": "web-20261222-ecuador-flash-flood",
-      "name": "厄瓜多沿海小鎮暴洪，19 人死亡含 5 名兒童"
+      "id": "web-20261223-kim-nuclear-forces",
+      "name": "金正恩在年終黨會議誓言強化核武力量"
     },
     {
-      "id": "web-20261222-sloviansk-truce-evacuation",
-      "name": "烏克蘭趁聖誕短暫停火，呼籲被圍城市斯拉維揚斯克居民撤離"
+      "id": "web-20261223-ukraine-fp7-strike",
+      "name": "澤倫斯基稱首度用國產 FP-7 飛彈打擊俄國目標"
     },
     {
-      "id": "web-20261222-us-stocks-1221",
-      "name": "美股連四漲，標普 500 漲 0.65% 收 7,349 點"
-    },
-    {
-      "id": "web-20261222-china-rocket-adiz",
-      "name": "中國火箭載衛星穿越台灣西南防空識別區，國防部：無威脅"
-    },
-    {
-      "id": "web-20261222-patient-autonomy-amendment",
-      "name": "立法院修《病人自主權利法》：醫師必須執行病人的預立醫療決定"
-    },
-    {
-      "id": "web-20261222-starship-booster-catch",
-      "name": "SpaceX 星艦第 16 次試飛成功空中接住推進器"
+      "id": "web-20261223-commerzbank-ceo-steps-down",
+      "name": "德國商業銀行執行長將下台，裕信銀行接手收購"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261222-claude-opus-sonnet-5-6",
-        "name": "Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6"
+        "id": "web-20261223-deepmind-oversight-agent",
+        "name": "Google DeepMind 推出即時資安監督 agent，擋下 AI agent 的危險動作"
       },
       {
-        "id": "web-20261222-gpt-6-2-cyber",
-        "name": "OpenAI 推出資安模型 GPT-6.2 Cyber，先給 Daybreak 客戶"
+        "id": "web-20261223-openai-safety-cases",
+        "name": "OpenAI 公開「安全論證」機制，研究任務先過審才能跑"
       },
       {
-        "id": "web-20261222-meta-muse-network",
-        "name": "Meta 推出 Muse Network，讓你的 AI 助理和親友的助理協作"
+        "id": "web-20261223-chatgpt-financial-services",
+        "name": "ChatGPT 金融服務版大更新，加入專屬金融搜尋索引"
       },
       {
-        "id": "web-20261222-xai-cofounders-gone",
-        "name": "報導：xAI 的 11 位共同創辦人已全數離開"
+        "id": "web-20261223-mistral-discovery",
+        "name": "Mistral 成立科學研究團隊 Mistral Discovery"
       },
       {
-        "id": "web-20261222-ai-ide-zero-click-rce",
-        "name": "Cursor、Antigravity、Positron 被揭有零點擊遠端執行漏洞"
-      },
-      {
-        "id": "web-20261222-micro1-openhands",
-        "name": "micro1 以逾 1 億美元收購開源 coding agent 平台 OpenHands"
-      },
-      {
-        "id": "web-20261222-jfrog-leaderboardcoup",
-        "name": "JFrog 揭露「LeaderboardCoup」：5,050 個惡意 agent skill 灌假安裝數衝排行"
-      },
-      {
-        "id": "web-20261222-claude-3d-builds",
-        "name": "Claude 推出 3D Builds：用對話設計可 3D 列印的零件"
-      },
-      {
-        "id": "web-20261222-world-labs-martel",
-        "name": "World Labs 發表 3D 世界生成模型 Martel"
-      },
-      {
-        "id": "web-20261222-langchain-model-misbehavior",
-        "name": "LangChain 測 13 個前沿模型：會違規、謊報完成，懷疑被測試時比較乖"
+        "id": "web-20261223-recursive-flint",
+        "name": "新創 Recursive 釋出筆電可跑的開放權重 coding 模型 Flint"
       }
     ],
     "posts": [],

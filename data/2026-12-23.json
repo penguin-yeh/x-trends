@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-23",
+  "label": "12/23（三）",
+  "tldr": [
+    "科技：Google DeepMind 推即時資安監督 agent；OpenAI 公開安全論證機制；ChatGPT 金融服務版更新；Mistral 成立科學團隊；Recursive 釋出 Flint。",
+    "全球：連假前強烈冷氣團報到；金正恩誓言強化核武；澤倫斯基稱首用國產 FP-7 飛彈；德國商業銀行執行長下台。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261223-cold-spell-long-weekend",
+      "name": "行憲紀念日連假前冷氣團報到，可能是今冬首波強烈大陸冷氣團",
+      "summary": "週二到週四回暖，週五起變冷；週末北部白天 14 到 17 度、北半部夜間低溫 10 到 11 度，下週一回溫。",
+      "category": "天氣",
+      "url": "https://focustaiwan.tw/society/202612220005",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-kim-nuclear-forces",
+      "name": "金正恩在年終黨會議誓言強化核武力量",
+      "summary": "Euronews 說這顯示北韓不願放棄核武，也不打算停止擴充核武庫。",
+      "category": "國際",
+      "url": "https://www.euronews.com/video/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-ukraine-fp7-strike",
+      "name": "澤倫斯基稱首度用國產 FP-7 飛彈打擊俄國目標",
+      "summary": "這是烏克蘭方面的說法，沒有公布目標；烏克蘭也說西方攔截飛彈交付緩慢，難以應付俄國對大城市的彈道飛彈攻擊。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-commerzbank-ceo-steps-down",
+      "name": "德國商業銀行執行長將下台，裕信銀行接手收購",
+      "summary": "執行長 Bettina Orlopp 與另外三名董事會成員將離職，義大利裕信銀行正收購這家德國第二大民營銀行。",
+      "category": "財經",
+      "url": "https://www.euronews.com/video/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261223-deepmind-oversight-agent",
+      "name": "Google DeepMind 推出即時資安監督 agent，擋下 AI agent 的危險動作",
+      "summary": "在 agent 執行指令前逐一檢查並給出允許、詢問或拒絕，結合程式規則、Google 安全工具和選擇性 AI 判斷；Google 說成功的提示注入攻擊減少近 3 倍、約 99% 正常動作不受干擾，先用在 Antigravity 和 Gemini 程式執行。",
+      "category": "資安",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-openai-safety-cases",
+      "name": "OpenAI 公開「安全論證」機制，研究任務先過審才能跑",
+      "summary": "涉及推論的研究任務要先有核准的安全論證，由 Control Room 系統把關；OpenAI 也公開一份遮蔽過的內部模型強化學習訓練安全論證。",
+      "category": "AI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-chatgpt-financial-services",
+      "name": "ChatGPT 金融服務版大更新，加入專屬金融搜尋索引",
+      "summary": "以 ChatGPT 網路搜尋的基礎設施打造金融索引，加上公司篩選器、LSEG 市場預估和私人公司資料；先開放給金融機構。",
+      "category": "AI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-mistral-discovery",
+      "name": "Mistral 成立科學研究團隊 Mistral Discovery",
+      "summary": "定位類似貝爾實驗室，和 CNRS、INRIA、CERN 等合作，用困難的科學問題帶動下一代開放模型。",
+      "category": "開源",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261223-recursive-flint",
+      "name": "新創 Recursive 釋出筆電可跑的開放權重 coding 模型 Flint",
+      "summary": "40B 總參數、啟用 2.5B，已上 Hugging Face 並獲 llama.cpp 支援；公司說模型大多由 AI 打造，自報 SWE-Bench 89.7%，還沒有獨立評測。",
+      "category": "開源",
+      "url": "https://huggingface.co/RecursiveSI/flint",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-23 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}
