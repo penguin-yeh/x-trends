@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-24",
+  "label": "12/24（四）",
+  "tldr": [
+    "科技：Sam Altman 呼籲成立聯邦 AI 機構；Cloudflare 說應變求助暴增約 3,000%；Palo Alto 收購 Terra Security；康乃爾估計論文裡有 12.8 萬筆 AI 假引用。",
+    "全球：普發一萬元 1/20 開放登記；新任縣市長 12/25 上任；西班牙人民黨靠 Vox 拿下議長；西班牙連兩年抵制歐洲歌唱大賽。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261224-cash-handout-registration",
+      "name": "普發一萬元：1 月 20 日開放線上預約登記，1 月 26 日起入帳",
+      "summary": "偏鄉 1 月 8 日先登記，2 月 15 日開放 ATM 領現；財政部提醒官方網站還沒公布，可疑訊息請打 165。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869975",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-mayors-elect-appointments",
+      "name": "新任縣市長 12/25 上任，新北、台南、高雄陸續公布副市長人選",
+      "summary": "新北李四川找雲林縣長張麗善任第三副市長，台南陳亭妃、高雄賴瑞隆各公布三位副市長。",
+      "category": "政治",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870023",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-spain-parliament-vox",
+      "name": "西班牙新國會開議，人民黨靠極右 Vox 支持拿下議長",
+      "summary": "人民黨 132 席、社會黨 116 席、Vox 52 席；人民黨黨魁費荷要組閣還需要 Vox，若成真將是佛朗哥之後極右首度入閣。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-spain-eurovision-boycott",
+      "name": "西班牙確定連續第二年抵制歐洲歌唱大賽",
+      "summary": "西班牙廣電 RTVE 董事會認為主辦方歐洲廣播聯盟針對以色列參賽的改革「不夠」。",
+      "category": "音樂",
+      "url": "https://www.euronews.com/video/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261224-altman-federal-ai-agency",
+      "name": "Sam Altman 呼籲成立聯邦 AI 機構",
+      "summary": "他在 X 上說模型在某些重要面向已比人聰明，需要聯邦政府關注；提到的原則包括聚焦少數幾家公司、限制 AI 相對於人的能力。",
+      "category": "政策",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-cloudflare-ir-calls-3000",
+      "name": "Cloudflare：12 月以來資安事件應變求助暴增約 3,000%",
+      "summary": "TechCrunch 報導，Cloudflare 把這波激增歸因於駭客越來越常用自主 AI 工具發動攻擊。",
+      "category": "資安",
+      "url": "https://www.techmeme.com/261223/p30",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-paloalto-terra-security",
+      "name": "Palo Alto Networks 收購以色列 AI 資安新創 Terra Security",
+      "summary": "Terra 成立約兩年，用 AI agent 模擬真實攻擊測試企業防禦；CTech 引述消息人士說價格約 5.5 億美元，官方未公布金額。",
+      "category": "資安",
+      "url": "https://www.techmeme.com/261223/p29",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-cornell-fake-citations",
+      "name": "康乃爾估計：2025 年的研究論文裡約有 12.8 萬筆 AI 捏造的引用",
+      "summary": "The Next Web 報導這項估計，凸顯 AI 寫作工具編造參考文獻的問題。",
+      "category": "AI",
+      "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-24 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "09:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "username": "sama",
+          "author_name": "Sam Altman",
+          "reason": "OpenAI 執行長說模型在某些面向已比人聰明，呼籲聯邦政府設立 AI 機構。"
+        }
+      ]
+    }
+  ]
+}

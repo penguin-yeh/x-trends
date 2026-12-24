@@ -1,76 +1,40 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "topics": [
     {
-      "id": "web-20261223-cold-spell-long-weekend",
-      "name": "行憲紀念日連假前冷氣團報到，可能是今冬首波強烈大陸冷氣團"
+      "id": "web-20261224-cash-handout-registration",
+      "name": "普發一萬元：1 月 20 日開放線上預約登記，1 月 26 日起入帳"
     },
     {
-      "id": "web-20261223-kim-nuclear-forces",
-      "name": "金正恩在年終黨會議誓言強化核武力量"
+      "id": "web-20261224-mayors-elect-appointments",
+      "name": "新任縣市長 12/25 上任，新北、台南、高雄陸續公布副市長人選"
     },
     {
-      "id": "web-20261223-ukraine-fp7-strike",
-      "name": "澤倫斯基稱首度用國產 FP-7 飛彈打擊俄國目標"
+      "id": "web-20261224-spain-parliament-vox",
+      "name": "西班牙新國會開議，人民黨靠極右 Vox 支持拿下議長"
     },
     {
-      "id": "web-20261223-commerzbank-ceo-steps-down",
-      "name": "德國商業銀行執行長將下台，裕信銀行接手收購"
-    },
-    {
-      "id": "web-20261223-clint-eastwood-dies",
-      "name": "好萊塢傳奇克林・伊斯威特辭世，享壽 96 歲"
-    },
-    {
-      "id": "web-20261223-maradona-medical-team-verdict",
-      "name": "阿根廷法院判馬拉度納醫療團隊 3 人須為其死亡負刑責"
-    },
-    {
-      "id": "web-20261223-russia-strikes-before-christmas-truce",
-      "name": "聖誕停火前俄軍空襲烏克蘭，基輔等地多人喪生"
-    },
-    {
-      "id": "web-20261223-trump-israel-aid-2028",
-      "name": "川普：2028 年現行協議到期後，以色列不再需要美國軍援"
+      "id": "web-20261224-spain-eurovision-boycott",
+      "name": "西班牙確定連續第二年抵制歐洲歌唱大賽"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261223-deepmind-oversight-agent",
-        "name": "Google DeepMind 推出即時資安監督 agent，擋下 AI agent 的危險動作"
+        "id": "web-20261224-altman-federal-ai-agency",
+        "name": "Sam Altman 呼籲成立聯邦 AI 機構"
       },
       {
-        "id": "web-20261223-openai-safety-cases",
-        "name": "OpenAI 公開「安全論證」機制，研究任務先過審才能跑"
+        "id": "web-20261224-cloudflare-ir-calls-3000",
+        "name": "Cloudflare：12 月以來資安事件應變求助暴增約 3,000%"
       },
       {
-        "id": "web-20261223-chatgpt-financial-services",
-        "name": "ChatGPT 金融服務版大更新，加入專屬金融搜尋索引"
+        "id": "web-20261224-paloalto-terra-security",
+        "name": "Palo Alto Networks 收購以色列 AI 資安新創 Terra Security"
       },
       {
-        "id": "web-20261223-mistral-discovery",
-        "name": "Mistral 成立科學研究團隊 Mistral Discovery"
-      },
-      {
-        "id": "web-20261223-recursive-flint",
-        "name": "新創 Recursive 釋出筆電可跑的開放權重 coding 模型 Flint"
-      },
-      {
-        "id": "web-20261223-claude-resumable-messages",
-        "name": "Anthropic API 推出 Resumable Messages 測試版，被截斷的回覆可接著寫"
-      },
-      {
-        "id": "web-20261223-grammarly-expert-review-settlement",
-        "name": "Grammarly 母公司為 AI「Expert Review」功能和解，賠 300 萬到 350 萬美元"
-      },
-      {
-        "id": "web-20261223-friend-ai-agent-subscription",
-        "name": "AI 項鍊 Friend 銷量不佳轉型，推每月 199 美元的 AI agent"
-      },
-      {
-        "id": "web-20261223-california-nurses-ai-strike",
-        "name": "加州逾 2.5 萬名護理師罷工兩天，抗議醫院擴大使用 AI"
+        "id": "web-20261224-cornell-fake-citations",
+        "name": "康乃爾估計：2025 年的研究論文裡約有 12.8 萬筆 AI 捏造的引用"
       }
     ],
     "posts": [],
