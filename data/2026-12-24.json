@@ -2,9 +2,9 @@
   "date": "2026-12-24",
   "label": "12/24（四）",
   "tldr": [
-    "科技：Sam Altman 呼籲成立聯邦 AI 機構；Cloudflare 說應變求助暴增約 3,000%；Palo Alto 收購 Terra Security；康乃爾估計論文裡有 12.8 萬筆 AI 假引用。",
-    "全球：普發一萬元 1/20 開放登記；新任縣市長 12/25 上任；西班牙人民黨靠 Vox 拿下議長；西班牙連兩年抵制歐洲歌唱大賽。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：Altman 呼籲聯邦 AI 機構、Cloudflare 應變求助暴增；晚間新增 Anthropic 量子拓樸 Lean 程式庫、Blumenthal 警告勿報復吹哨者、波蘭因駭客攻擊呼籲備現金燃料。",
+    "全球：普發一萬元 1/20 登記、西班牙 Vox 助人民黨拿議長；晚間新增祕魯土石流 61 死、黎智英住院、國安基金擬加倍到 1 兆。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -42,6 +42,33 @@
       "url": "https://www.euronews.com/video/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-peru-landslide-puno",
+      "name": "祕魯普諾大區土石流 61 死、60 人失蹤",
+      "summary": "事發在 San Gabán 附近的跨洋公路，當局說是聖嬰現象帶來的豪雨造成，另有 60 人受傷。",
+      "category": "國際",
+      "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261224-jimmy-lai-hospitalized",
+      "name": "黎智英因肝炎住院，美國呼籲港府給予人道假釋",
+      "summary": "79 歲的黎智英今年 2 月被判刑 20 年，星島日報說他情況穩定；中國外交部反對外部勢力「炒作」，英國也要求立即放人。",
+      "category": "國際政治",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870011",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261224-national-stabilization-fund-1-trillion",
+      "name": "國安基金規模擬加倍到 1 兆元，財委會完成初審",
+      "summary": "朝野都支持，新增銀行借款為資金來源，不需黨團協商、直接送院會二三讀；國民黨部分立委擔心動用退休基金有風險。",
+      "category": "財經",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/24/2003870009",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -81,10 +108,37 @@
       "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261224-anthropic-lean-quantum-topology",
+      "name": "Anthropic 和數學家用 Claude 把整個量子拓樸學寫成 Lean 程式庫",
+      "summary": "涵蓋 385 個里程碑定理和 36 個重要猜想、約 7,700 萬行機器檢驗的 Lean 程式碼；工具還在其他 11 個形式化程式庫抓出 3,916 個疑似重大錯誤，尚待人工確認。",
+      "category": "開源",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261224-blumenthal-whistleblower-letters",
+      "name": "美國參議員 Blumenthal 致信 Google、OpenAI、Meta 等執行長，警告不得報復吹哨者",
+      "summary": "Fox News 報導，他特別點名 Google 和 OpenAI 對待 AI 安全研究員的方式。",
+      "category": "政策",
+      "url": "https://foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261224-poland-cash-fuel-hacks",
+      "name": "駭客癱瘓立陶宛、斯洛伐克加油站後，波蘭呼籲民眾假期備好現金和燃料",
+      "summary": "Fox News 報導，遭攻擊的是波蘭石油公司 Orlen 的加油站；同一天葡萄牙也因 AI 驅動的銀行攻擊增加，把網路危機辦公室升到警戒模式。",
+      "category": "資安",
+      "url": "https://foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-24 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-24 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": [
     {
       "batch": "09:00",

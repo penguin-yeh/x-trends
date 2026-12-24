@@ -16,6 +16,18 @@
     {
       "id": "web-20261224-spain-eurovision-boycott",
       "name": "西班牙確定連續第二年抵制歐洲歌唱大賽"
+    },
+    {
+      "id": "web-20261224-peru-landslide-puno",
+      "name": "祕魯普諾大區土石流 61 死、60 人失蹤"
+    },
+    {
+      "id": "web-20261224-jimmy-lai-hospitalized",
+      "name": "黎智英因肝炎住院，美國呼籲港府給予人道假釋"
+    },
+    {
+      "id": "web-20261224-national-stabilization-fund-1-trillion",
+      "name": "國安基金規模擬加倍到 1 兆元，財委會完成初審"
     }
   ],
   "tech": {
@@ -35,6 +47,18 @@
       {
         "id": "web-20261224-cornell-fake-citations",
         "name": "康乃爾估計：2025 年的研究論文裡約有 12.8 萬筆 AI 捏造的引用"
+      },
+      {
+        "id": "web-20261224-anthropic-lean-quantum-topology",
+        "name": "Anthropic 和數學家用 Claude 把整個量子拓樸學寫成 Lean 程式庫"
+      },
+      {
+        "id": "web-20261224-blumenthal-whistleblower-letters",
+        "name": "美國參議員 Blumenthal 致信 Google、OpenAI、Meta 等執行長，警告不得報復吹哨者"
+      },
+      {
+        "id": "web-20261224-poland-cash-fuel-hacks",
+        "name": "駭客癱瘓立陶宛、斯洛伐克加油站後，波蘭呼籲民眾假期備好現金和燃料"
       }
     ],
     "posts": [],
