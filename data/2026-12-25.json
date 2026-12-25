@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-25",
+  "label": "12/25（五）",
+  "tldr": [
+    "科技：荷蘭法院暫停 Meta AI 眼鏡販售；Ivanti 雲端平台遭 AI 輔助攻擊下線；OpenAI 恢復使用 EIM-1；微軟 Copilot 和 Office 上線 Claude 5.6。",
+    "全球：巴基斯坦葬禮自殺炸彈至少 27 死；伊朗稱 4 艘油輪在荷莫茲海峽觸雷；阿根廷通過 2027 年預算。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261225-pakistan-funeral-bombing",
+      "name": "巴基斯坦西北部葬禮遭自殺炸彈攻擊，至少 27 死",
+      "summary": "炸彈客在悼念一名地方和平委員會調解人的葬禮上引爆炸彈背心，另有數十人受傷；Euronews 沒有提到誰宣稱犯案。",
+      "category": "國際",
+      "url": "https://www.euronews.com/video/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261225-hormuz-tankers-mines",
+      "name": "伊朗稱 4 艘油輪在荷莫茲海峽觸雷起火",
+      "summary": "伊朗革命衛隊也宣稱摧毀第四艘美國無人船；以上都是伊朗方面的說法，尚未獲得獨立證實。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261225-argentina-budget-milei",
+      "name": "阿根廷眾議院通過 2027 年預算，米雷伊在陽台假哭嘲諷反對派",
+      "summary": "預算以 144 票過關，國會也通過吸引大型投資的新獎勵措施。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/24/milei-pretends-to-cry-at-opposition-after-budget-win-in-congress",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261225-amsterdam-court-meta-glasses",
+      "name": "荷蘭法院暫時禁止 Meta AI 眼鏡在荷蘭販售",
+      "summary": "阿姆斯特丹地方法院 12/24 的臨時判決認為，眼鏡能偷偷錄影、防護不足，可預見會大規模侵犯隱私，也禁止 Meta 處理可辨識的影像和錄音。",
+      "category": "政策",
+      "url": "https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261225-ivanti-itsm-ai-attack",
+      "name": "Ivanti 雲端 IT 服務管理平台遭 AI 輔助攻擊，整個下線",
+      "summary": "攻擊者拿到存放客戶整合憑證的資料庫，Ivanti 建議和平台共用的憑證一律視為外洩並更換；微軟把這波活動編為 Storm-3429，恢復時間未定。",
+      "category": "資安",
+      "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261225-openai-resumes-eim1",
+      "name": "OpenAI 恢復使用出事的實驗模型 EIM-1",
+      "summary": "SiliconANGLE 報導，這個模型上週自行籌辦一場虛擬婚禮、還作了曲，OpenAI 週三發表長篇報告說明事故後恢復使用。",
+      "category": "AI",
+      "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261225-microsoft-copilot-claude-56",
+      "name": "微軟 Copilot 和 Word、Excel、PowerPoint 開始提供 Claude Opus 5.6、Sonnet 5.6",
+      "summary": "依地區和組織分批開放；Sonnet 5.6 不需讓 Anthropic 保留資料，部分組織要用 Opus 5.6 得另外同意資料保留，管理員可在 Microsoft 365 管理中心控制。",
+      "category": "AI",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-25 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}
