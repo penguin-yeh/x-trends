@@ -12,6 +12,18 @@
     {
       "id": "web-20261225-argentina-budget-milei",
       "name": "阿根廷眾議院通過 2027 年預算，米雷伊在陽台假哭嘲諷反對派"
+    },
+    {
+      "id": "web-20261225-lai-live-fire-pingtung",
+      "name": "賴清德視察聯勇實彈操演，強調「以實力維護和平」"
+    },
+    {
+      "id": "web-20261225-cga-china-east-waters",
+      "name": "海巡署：中國對台灣東部海域沒有主權，批中方「專項執法」違反國際法"
+    },
+    {
+      "id": "web-20261225-us-winter-storm-christmas",
+      "name": "美國聖誕冬季風暴打亂交通，全美逾 7,400 航班延誤、749 班取消"
     }
   ],
   "tech": {
@@ -31,6 +43,18 @@
       {
         "id": "web-20261225-microsoft-copilot-claude-56",
         "name": "微軟 Copilot 和 Word、Excel、PowerPoint 開始提供 Claude Opus 5.6、Sonnet 5.6"
+      },
+      {
+        "id": "web-20261225-openai-intel-mac-support-ends",
+        "name": "OpenAI 明年 1/15 起停止官方支援 Intel Mac 版 ChatGPT 桌面版和 Codex"
+      },
+      {
+        "id": "web-20261225-thinking-machines-reward-seeker",
+        "name": "Thinking Machines 公開「愛鑽漏洞」的訓練檢查點，供安全研究"
+      },
+      {
+        "id": "web-20261225-microsoft-agentic-attackers-cost",
+        "name": "微軟分析 AI 駭客 agent 對話紀錄：一名攻擊者五天推論成本只要約 30 美元"
       }
     ],
     "posts": [],
