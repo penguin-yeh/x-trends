@@ -12,6 +12,18 @@
     {
       "id": "web-20261226-pope-christmas-blessing",
       "name": "教宗良十四世聖誕文告為加薩、蘇丹、烏克蘭祈禱"
+    },
+    {
+      "id": "web-20261226-taiwan-bans-china-drones",
+      "name": "2028 年起政府採購全面排除中國製無人機和零組件"
+    },
+    {
+      "id": "web-20261226-china-state-ships-study",
+      "name": "國防院研究：6 月起中國公務船在台灣周邊從低頻巡邏轉為持續高強度活動"
+    },
+    {
+      "id": "web-20261226-north-cyprus-new-government",
+      "name": "北賽普勒斯支持統一的政黨同意組新「政府」"
     }
   ],
   "tech": {
@@ -31,6 +43,18 @@
       {
         "id": "web-20261226-science-chatbots-medical-pushback",
         "name": "《Science》研究：病人一反駁，AI 聊天機器人就放棄安全的醫療建議"
+      },
+      {
+        "id": "web-20261226-papercut-ai-zero-day",
+        "name": "PaperCut 列印伺服器遭 AI 產生的零日攻擊，修補版 12/28 推出"
+      },
+      {
+        "id": "web-20261226-claude-saved-logins-beta",
+        "name": "Claude 推出儲存網站密碼、代為登入的測試功能"
+      },
+      {
+        "id": "web-20261226-singapore-nhg-breach",
+        "name": "新加坡 NHG Health 客戶系統遭入侵，約 110 萬人資料外洩"
       }
     ],
     "posts": [],

@@ -2,9 +2,9 @@
   "date": "2026-12-26",
   "label": "12/26（六）",
   "tldr": [
-    "科技：日本肯德基最多 1,745 萬筆資料恐外洩；南韓關稅廳疑遭 AI 駭客攻擊；Windows 記事本和小畫家 AI 功能改收費；《Science》研究指 AI 一被反駁就放棄安全醫療建議。",
-    "全球：日本通過史上最高防衛預算；香港 11 名民主派獲准上訴；教宗聖誕文告為加薩、蘇丹、烏克蘭祈禱。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：日本肯德基、南韓關稅廳資料外洩；晚間新增 PaperCut 遭 AI 零日攻擊、Claude 可儲存密碼代登入、新加坡 NHG Health 110 萬人資料外洩。",
+    "全球：日本史上最高防衛預算、香港民主派獲准上訴；晚間新增政府採購 2028 年排除中國無人機、中國公務船在台周邊活動大增、北賽普勒斯組新政府。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -33,6 +33,33 @@
       "url": "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261226-taiwan-bans-china-drones",
+      "name": "2028 年起政府採購全面排除中國製無人機和零組件",
+      "summary": "工程會修訂規範、取消例外，2028/1/1 後決標的案子適用；台灣無人機 1 到 10 月出口值創新高，達 102.1 億元。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261226-china-state-ships-study",
+      "name": "國防院研究：6 月起中國公務船在台灣周邊從低頻巡邏轉為持續高強度活動",
+      "summary": "公務船偵獲次數增加 3.4 倍，現在平均每天約 4 艘、比去年多 7 倍；研究認為是回應日菲海域劃界談判。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261226-north-cyprus-new-government",
+      "name": "北賽普勒斯支持統一的政黨同意組新「政府」",
+      "summary": "中間偏左的共和土耳其黨在社會民主黨三席支持下執政，預計由 Sila Usar Incirli 出任總理，取代右派的 Üstel 政府。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -72,9 +99,36 @@
       "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261226-papercut-ai-zero-day",
+      "name": "PaperCut 列印伺服器遭 AI 產生的零日攻擊，修補版 12/28 推出",
+      "summary": "Anthropic 資安團隊偵測到可疑活動並用 Claude 重現攻擊鏈；PaperCut 建議先封鎖對外連線、檢查是否被入侵，版本 24 以前無法回補，要先升到 26 版。",
+      "category": "資安",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261226-claude-saved-logins-beta",
+      "name": "Claude 推出儲存網站密碼、代為登入的測試功能",
+      "summary": "先開放美國 Pro、Max、Ultra 付費用戶，預設每次登入都要用 passkey 核准，密碼 90 天到期；西班牙 BBVA 銀行則將從 2/24 起禁止客戶把密碼交給 AI agent。",
+      "category": "AI",
+      "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261226-singapore-nhg-breach",
+      "name": "新加坡 NHG Health 客戶系統遭入侵，約 110 萬人資料外洩",
+      "summary": "外洩姓名、聯絡方式、身分證號、年齡和慢性病代碼，病歷和財務資料不受影響；衛生部長說可能是有人用 AI 工具找漏洞的投機攻擊。",
+      "category": "資安",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-26 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-26 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": []
 }
