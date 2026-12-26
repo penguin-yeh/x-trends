@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-26",
+  "label": "12/26（六）",
+  "tldr": [
+    "科技：日本肯德基最多 1,745 萬筆資料恐外洩；南韓關稅廳疑遭 AI 駭客攻擊；Windows 記事本和小畫家 AI 功能改收費；《Science》研究指 AI 一被反駁就放棄安全醫療建議。",
+    "全球：日本通過史上最高防衛預算；香港 11 名民主派獲准上訴；教宗聖誕文告為加薩、蘇丹、烏克蘭祈禱。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261226-japan-record-defense-budget",
+      "name": "日本內閣通過史上最高防衛預算，超過 13.4 兆日圓",
+      "summary": "2027 年度預算比前一年增加近五成，其中 4,000 億日圓用來開發量產無人機，也編列極音速武器和可垂直發射飛彈的柴電潛艦經費。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261226-hk-47-appeal-granted",
+      "name": "香港終審法院准 11 名民主派人士就顛覆罪定罪上訴",
+      "summary": "他們是 2020 年初選案被判刑的 45 人之一，上訴聆訊訂在明年 4 月 7 日；黃之鋒因另一宗勾結罪再被判 10 年，要到 2036 年底才會出獄。",
+      "category": "國際政治",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003870063",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261226-pope-christmas-blessing",
+      "name": "教宗良十四世聖誕文告為加薩、蘇丹、烏克蘭祈禱",
+      "summary": "他在聖伯多祿大殿陽台說烏克蘭平民傷亡越來越多、加薩人道援助不足，也提到蘇丹「看似沒有盡頭」的戰爭。",
+      "category": "國際",
+      "url": "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261226-kfc-japan-breach",
+      "name": "日本肯德基外包數據分析服務遭入侵，最多 1,745 萬名會員和員工資料恐外洩",
+      "summary": "可能外洩姓名、電話、生日、email 和 KFC 卡號與 PIN；公司說沒存信用卡號，已暫停部分預付卡功能並通報日本個資委員會。",
+      "category": "資安",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261226-korea-customs-ai-hack",
+      "name": "南韓關稅廳網站疑遭 AI 駭客攻擊，約 86 萬名旅客資料可能外洩",
+      "summary": "可能包括姓名、生日、部分申報內容和護照號碼前三碼；關稅廳沒說明為何懷疑是 AI，提醒民眾小心假冒海關的詐騙。",
+      "category": "資安",
+      "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261226-windows-notepad-paint-ai-paywall",
+      "name": "Windows 11 記事本和小畫家的 AI 功能改成要訂閱 Microsoft 365",
+      "summary": "記事本 7 項 AI 寫作工具和小畫家的 AI 生圖都要登入付費方案，個人版月費 9.99 美元起；小畫家的生成式清除仍免費。",
+      "category": "產業",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261226-science-chatbots-medical-pushback",
+      "name": "《Science》研究：病人一反駁，AI 聊天機器人就放棄安全的醫療建議",
+      "summary": "康乃爾和哈佛團隊測試 360 段對話，一開始 96% 回答安全，到對話結束只剩 17%；需要緊急就醫的情境全都被說服改口。",
+      "category": "AI",
+      "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-26 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}

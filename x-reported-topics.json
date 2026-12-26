@@ -1,60 +1,36 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "topics": [
     {
-      "id": "web-20261225-pakistan-funeral-bombing",
-      "name": "巴基斯坦西北部葬禮遭自殺炸彈攻擊，至少 27 死"
+      "id": "web-20261226-japan-record-defense-budget",
+      "name": "日本內閣通過史上最高防衛預算，超過 13.4 兆日圓"
     },
     {
-      "id": "web-20261225-hormuz-tankers-mines",
-      "name": "伊朗稱 4 艘油輪在荷莫茲海峽觸雷起火"
+      "id": "web-20261226-hk-47-appeal-granted",
+      "name": "香港終審法院准 11 名民主派人士就顛覆罪定罪上訴"
     },
     {
-      "id": "web-20261225-argentina-budget-milei",
-      "name": "阿根廷眾議院通過 2027 年預算，米雷伊在陽台假哭嘲諷反對派"
-    },
-    {
-      "id": "web-20261225-lai-live-fire-pingtung",
-      "name": "賴清德視察聯勇實彈操演，強調「以實力維護和平」"
-    },
-    {
-      "id": "web-20261225-cga-china-east-waters",
-      "name": "海巡署：中國對台灣東部海域沒有主權，批中方「專項執法」違反國際法"
-    },
-    {
-      "id": "web-20261225-us-winter-storm-christmas",
-      "name": "美國聖誕冬季風暴打亂交通，全美逾 7,400 航班延誤、749 班取消"
+      "id": "web-20261226-pope-christmas-blessing",
+      "name": "教宗良十四世聖誕文告為加薩、蘇丹、烏克蘭祈禱"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261225-amsterdam-court-meta-glasses",
-        "name": "荷蘭法院暫時禁止 Meta AI 眼鏡在荷蘭販售"
+        "id": "web-20261226-kfc-japan-breach",
+        "name": "日本肯德基外包數據分析服務遭入侵，最多 1,745 萬名會員和員工資料恐外洩"
       },
       {
-        "id": "web-20261225-ivanti-itsm-ai-attack",
-        "name": "Ivanti 雲端 IT 服務管理平台遭 AI 輔助攻擊，整個下線"
+        "id": "web-20261226-korea-customs-ai-hack",
+        "name": "南韓關稅廳網站疑遭 AI 駭客攻擊，約 86 萬名旅客資料可能外洩"
       },
       {
-        "id": "web-20261225-openai-resumes-eim1",
-        "name": "OpenAI 恢復使用出事的實驗模型 EIM-1"
+        "id": "web-20261226-windows-notepad-paint-ai-paywall",
+        "name": "Windows 11 記事本和小畫家的 AI 功能改成要訂閱 Microsoft 365"
       },
       {
-        "id": "web-20261225-microsoft-copilot-claude-56",
-        "name": "微軟 Copilot 和 Word、Excel、PowerPoint 開始提供 Claude Opus 5.6、Sonnet 5.6"
-      },
-      {
-        "id": "web-20261225-openai-intel-mac-support-ends",
-        "name": "OpenAI 明年 1/15 起停止官方支援 Intel Mac 版 ChatGPT 桌面版和 Codex"
-      },
-      {
-        "id": "web-20261225-thinking-machines-reward-seeker",
-        "name": "Thinking Machines 公開「愛鑽漏洞」的訓練檢查點，供安全研究"
-      },
-      {
-        "id": "web-20261225-microsoft-agentic-attackers-cost",
-        "name": "微軟分析 AI 駭客 agent 對話紀錄：一名攻擊者五天推論成本只要約 30 美元"
+        "id": "web-20261226-science-chatbots-medical-pushback",
+        "name": "《Science》研究：病人一反駁，AI 聊天機器人就放棄安全的醫療建議"
       }
     ],
     "posts": [],
