@@ -1,60 +1,36 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "topics": [
     {
-      "id": "web-20261226-japan-record-defense-budget",
-      "name": "日本內閣通過史上最高防衛預算，超過 13.4 兆日圓"
+      "id": "web-20261227-finland-russian-plane",
+      "name": "芬蘭再報疑似俄國軍機侵犯領空"
     },
     {
-      "id": "web-20261226-hk-47-appeal-granted",
-      "name": "香港終審法院准 11 名民主派人士就顛覆罪定罪上訴"
+      "id": "web-20261227-serbia-presidential-election",
+      "name": "塞爾維亞將選新總統，武契奇的政黨退出選戰"
     },
     {
-      "id": "web-20261226-pope-christmas-blessing",
-      "name": "教宗良十四世聖誕文告為加薩、蘇丹、烏克蘭祈禱"
-    },
-    {
-      "id": "web-20261226-taiwan-bans-china-drones",
-      "name": "2028 年起政府採購全面排除中國製無人機和零組件"
-    },
-    {
-      "id": "web-20261226-china-state-ships-study",
-      "name": "國防院研究：6 月起中國公務船在台灣周邊從低頻巡邏轉為持續高強度活動"
-    },
-    {
-      "id": "web-20261226-north-cyprus-new-government",
-      "name": "北賽普勒斯支持統一的政黨同意組新「政府」"
+      "id": "web-20261227-saqqara-royal-sarcophagi",
+      "name": "埃及薩卡拉發現拉美西斯二世之子的王室墓葬"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261226-kfc-japan-breach",
-        "name": "日本肯德基外包數據分析服務遭入侵，最多 1,745 萬名會員和員工資料恐外洩"
+        "id": "web-20261227-amazon-instinct-shopping-mcp",
+        "name": "Amazon 首度開放外部 AI 助理 Instinct 幫用戶逛商品，但還不能直接下單"
       },
       {
-        "id": "web-20261226-korea-customs-ai-hack",
-        "name": "南韓關稅廳網站疑遭 AI 駭客攻擊，約 86 萬名旅客資料可能外洩"
+        "id": "web-20261227-claude-apollo8-nuclear-test",
+        "name": "Claude 在 1968 年阿波羅 8 號照片裡找到疑似中國核試爆閃光"
       },
       {
-        "id": "web-20261226-windows-notepad-paint-ai-paywall",
-        "name": "Windows 11 記事本和小畫家的 AI 功能改成要訂閱 Microsoft 365"
+        "id": "web-20261227-netflix-fincher-ai-shot",
+        "name": "Netflix 悄悄刪掉芬奇新片裡被嘲笑像 AI 生成的鏡頭"
       },
       {
-        "id": "web-20261226-science-chatbots-medical-pushback",
-        "name": "《Science》研究：病人一反駁，AI 聊天機器人就放棄安全的醫療建議"
-      },
-      {
-        "id": "web-20261226-papercut-ai-zero-day",
-        "name": "PaperCut 列印伺服器遭 AI 產生的零日攻擊，修補版 12/28 推出"
-      },
-      {
-        "id": "web-20261226-claude-saved-logins-beta",
-        "name": "Claude 推出儲存網站密碼、代為登入的測試功能"
-      },
-      {
-        "id": "web-20261226-singapore-nhg-breach",
-        "name": "新加坡 NHG Health 客戶系統遭入侵，約 110 萬人資料外洩"
+        "id": "web-20261227-open-source-ai-trace-act",
+        "name": "Hugging Face、Mozilla 等開源 AI 陣營要遊說國會，反對下載模型要登記身分的 TRACE 法案"
       }
     ],
     "posts": [],

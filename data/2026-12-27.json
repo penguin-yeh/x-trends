@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-27",
+  "label": "12/27（日）",
+  "tldr": [
+    "科技：Amazon 開放外部 AI 助理逛商品；Claude 在阿波羅 8 號照片找到疑似核試閃光；Netflix 刪掉芬奇新片像 AI 的鏡頭；開源 AI 陣營反對 TRACE 法案。",
+    "全球：芬蘭再報疑似俄機侵犯領空；塞爾維亞總統選舉武契奇陣營退選；埃及薩卡拉發現拉美西斯二世之子的墓葬。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261227-finland-russian-plane",
+      "name": "芬蘭再報疑似俄國軍機侵犯領空",
+      "summary": "芬蘭國防部說在南部波爾沃附近的芬蘭灣上空監控到一架飛機；12/23 芬蘭戰機才擊落一架疑似無人機，Euronews 沒有說明兩者是否有關。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261227-serbia-presidential-election",
+      "name": "塞爾維亞將選新總統，武契奇的政黨退出選戰",
+      "summary": "武契奇陣營以「革命恐怖」為由不參選，黨員正面臨一波逮捕和貪腐調查；武契奇 10 月國會選舉已認輸。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261227-saqqara-royal-sarcophagi",
+      "name": "埃及薩卡拉發現拉美西斯二世之子的王室墓葬",
+      "summary": "墓室裡有和王子 Khaemwaset、王后 Isetnofret 相關的石棺，已近乎原封不動超過 3,200 年。",
+      "category": "其他",
+      "url": "https://www.euronews.com/video/2026/12/26/new-discovery-at-saqqara-one-of-egypts-most-important-burial-grounds-reveals-royal-sarcoph",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261227-amazon-instinct-shopping-mcp",
+      "name": "Amazon 首度開放外部 AI 助理 Instinct 幫用戶逛商品，但還不能直接下單",
+      "summary": "美國用戶可在 Instinct 聊天裡拿到 Amazon 商品推薦，透過 Amazon 的購物 MCP 串接；結帳仍要回 Amazon 網站或 app。FT 報導 Amazon 也在和 Meta、OpenAI 談類似合作。",
+      "category": "產業",
+      "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261227-claude-apollo8-nuclear-test",
+      "name": "Claude 在 1968 年阿波羅 8 號照片裡找到疑似中國核試爆閃光",
+      "summary": "Anthropic 研究員請 Claude Opus 5.6 找太空拍到的核試照片，它指出照片中中國西部上空的亮點，和當天羅布泊氫彈試爆時間吻合；幾位專家初步認同，但仍有不確定處。",
+      "category": "AI",
+      "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261227-netflix-fincher-ai-shot",
+      "name": "Netflix 悄悄刪掉芬奇新片裡被嘲笑像 AI 生成的鏡頭",
+      "summary": "《The Further Mis-Adventures of Cliff Booth》串流版把一段倒坐在馬車上的兩個人拿掉，Netflix 和芬奇都沒說明鏡頭怎麼做的或為何修改。",
+      "category": "娛樂",
+      "url": "https://www.digitaltrends.com/computing/netflix-removed-ai-glitches-in-david-fincher-movie/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261227-open-source-ai-trace-act",
+      "name": "Hugging Face、Mozilla 等開源 AI 陣營要遊說國會，反對下載模型要登記身分的 TRACE 法案",
+      "summary": "法案要求 Hugging Face、GitHub 等平台登記上傳或下載特定 AI 工具的人；吳恩達、LeCun 等人連署反對，主張規範有害行為而非限制取得模型。",
+      "category": "政策",
+      "url": "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-27 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}
