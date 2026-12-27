@@ -12,6 +12,18 @@
     {
       "id": "web-20261227-saqqara-royal-sarcophagi",
       "name": "埃及薩卡拉發現拉美西斯二世之子的王室墓葬"
+    },
+    {
+      "id": "web-20261227-taipingshan-graupel-cold",
+      "name": "寒流持續，太平山 12/26 降下冰霰"
+    },
+    {
+      "id": "web-20261227-russia-kyiv-after-truce",
+      "name": "聖誕停火一結束，俄軍就以彈道飛彈攻擊基輔"
+    },
+    {
+      "id": "web-20261227-taiwan-arms-deliveries-2027",
+      "name": "國軍軍購交運預計 2027 年達高峰"
     }
   ],
   "tech": {
@@ -31,6 +43,18 @@
       {
         "id": "web-20261227-open-source-ai-trace-act",
         "name": "Hugging Face、Mozilla 等開源 AI 陣營要遊說國會，反對下載模型要登記身分的 TRACE 法案"
+      },
+      {
+        "id": "web-20261227-china-payment-firms-ai-attacks",
+        "name": "財新：逾 50 家中國第三方支付業者遭 AI 輔助駭客攻擊，有業者損失數百萬人民幣"
+      },
+      {
+        "id": "web-20261227-yougov-ai-trust-poll",
+        "name": "YouGov 六國民調：62% 到 80% 的人不相信 AI 公司會負責任地發展 AI"
+      },
+      {
+        "id": "web-20261227-deepseek-image-search-api",
+        "name": "DeepSeek 搜尋 API 加入圖片搜尋，價格和文字搜尋一樣"
       }
     ],
     "posts": [],
