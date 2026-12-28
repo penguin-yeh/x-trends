@@ -12,6 +12,22 @@
     {
       "id": "web-20261228-hezbollah-commander-killed",
       "name": "以色列空襲貝魯特南郊，真主黨高階指揮官 Abu Issa 身亡"
+    },
+    {
+      "id": "web-20261228-trump-cuba-strike",
+      "name": "川普稱美軍戰機對古巴投下 32 枚炸彈"
+    },
+    {
+      "id": "web-20261228-serbia-saicic-wins",
+      "name": "學運支持的化學教授 Saičić 以近 85% 得票當選塞爾維亞總統"
+    },
+    {
+      "id": "web-20261228-us-opposes-china-east-waters",
+      "name": "美國國務院：反對中國在台灣東部海域的「執法行動」"
+    },
+    {
+      "id": "web-20261228-nsb-removes-geodnet-antennas",
+      "name": "國安局拆除 GEODNET 在台 47 座衛星定位天線，擔心幫助北斗系統"
     }
   ],
   "tech": {
@@ -31,6 +47,14 @@
       {
         "id": "web-20261228-korea-humanoids-ces-2027",
         "name": "三星、LG 將在 CES 2027 發表人形機器人"
+      },
+      {
+        "id": "web-20261228-singapore-names-ai-attack-tools",
+        "name": "新加坡警方和網安局點名 ARTEX 等三套 AI 攻擊框架，是近期多起資料外洩的幕後工具"
+      },
+      {
+        "id": "web-20261228-china-humanoid-output-100k",
+        "name": "中國工信部智庫預估今年人形機器人產量破 10 萬台，占全球出貨九成以上"
       }
     ],
     "posts": [],

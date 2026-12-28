@@ -2,9 +2,9 @@
   "date": "2026-12-28",
   "label": "12/28（一）",
   "tldr": [
-    "科技：Hinton 警告 AI 管不好將有黯淡未來；Claude Code 和 Cowork 當機恐有檔案損毀；VodafoneThree 遭網攻；三星、LG 將在 CES 發表人形機器人。",
-    "全球：喀麥隆體育場推擠至少 21 死；剛果伊波拉逾 7,000 人死亡；以色列空襲擊斃真主黨指揮官。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：Hinton 警告、Claude Code 當機恐損毀檔案；晚間新增新加坡點名三套 AI 攻擊框架、中國人形機器人今年預估產量破 10 萬台。",
+    "全球：喀麥隆推擠、剛果伊波拉逾 7,000 死；晚間新增川普稱美軍轟炸古巴、塞爾維亞學運候選人當選總統、美國反對中國在台灣東部執法、國安局拆除 GEODNET 天線。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -33,6 +33,42 @@
       "url": "https://www.euronews.com/video/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261228-trump-cuba-strike",
+      "name": "川普稱美軍戰機對古巴投下 32 枚炸彈",
+      "summary": "Euronews 報導美國發動「精準打擊」，照片顯示哈瓦那一處海軍造船廠遇襲後的情景；目標和古巴的回應頁面沒有說明，數週來外界一直傳川普可能出兵推翻古巴政府。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261228-serbia-saicic-wins",
+      "name": "學運支持的化學教授 Saičić 以近 85% 得票當選塞爾維亞總統",
+      "summary": "官方初步結果出爐，他承諾當「全民的總統」；武契奇的政黨這次退出選戰。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261228-us-opposes-china-east-waters",
+      "name": "美國國務院：反對中國在台灣東部海域的「執法行動」",
+      "summary": "美方稱這是蓄意脅迫、破壞穩定的作法；中國交通部說為期四天的專項執法已結束，海警曾登檢過往船隻。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870225",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261228-nsb-removes-geodnet-antennas",
+      "name": "國安局拆除 GEODNET 在台 47 座衛星定位天線，擔心幫助北斗系統",
+      "summary": "該公司在社群招募民眾在屋頂架站、一年給 500 美元；官員說資料可能提升飛彈和無人機打擊精度，之後會限制相關設備進口。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870195",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -72,9 +108,27 @@
       "url": "https://www.koreaherald.com/article/10980937",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261228-singapore-names-ai-attack-tools",
+      "name": "新加坡警方和網安局點名 ARTEX 等三套 AI 攻擊框架，是近期多起資料外洩的幕後工具",
+      "summary": "海外駭客用 ARTEX、CyberStrikeAI、Cairn 把 AI 模型串上資安工具，同時攻擊多家機構，NHG Health 110 萬人資料外洩也在其中；當局提醒歹徒可能拿外洩資料做旅遊訂房、假冒公務員詐騙。",
+      "category": "資安",
+      "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261228-china-humanoid-output-100k",
+      "name": "中國工信部智庫預估今年人形機器人產量破 10 萬台，占全球出貨九成以上",
+      "summary": "賽迪研究院（CCID）預期明年量產會壓低成本，加快在製造、倉儲和物流的應用；以上都是預估數字。",
+      "category": "產業",
+      "url": "https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-28 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-28 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": []
 }
