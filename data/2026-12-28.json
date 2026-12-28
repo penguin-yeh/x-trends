@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-28",
+  "label": "12/28（一）",
+  "tldr": [
+    "科技：Hinton 警告 AI 管不好將有黯淡未來；Claude Code 和 Cowork 當機恐有檔案損毀；VodafoneThree 遭網攻；三星、LG 將在 CES 發表人形機器人。",
+    "全球：喀麥隆體育場推擠至少 21 死；剛果伊波拉逾 7,000 人死亡；以色列空襲擊斃真主黨指揮官。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261228-cameroon-stadium-crush",
+      "name": "喀麥隆雅溫得體育場演唱會前發生推擠踩踏，初步至少 21 死",
+      "summary": "數千人想擠進原定由法國饒舌歌手 Tiakola 演出的場地；Euronews 頁面另有 9 死的說法，數字尚未統一。",
+      "category": "社會",
+      "url": "https://www.euronews.com/video/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261228-drc-ebola-7000-deaths",
+      "name": "剛果民主共和國伊波拉疫情已奪走逾 7,000 人",
+      "summary": "5 月以來確診近 1.4 萬例，死亡率超過一半，是該國史上最嚴重；Bundibugyo 病毒株沒有核准疫苗，WHO 說八個省中有四個已連續 42 天無新病例。",
+      "category": "健康",
+      "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261228-hezbollah-commander-killed",
+      "name": "以色列空襲貝魯特南郊，真主黨高階指揮官 Abu Issa 身亡",
+      "summary": "真主黨證實他在 Dohet al-Hoss 遇襲身亡，以軍說目標是真主黨軍事部門高層。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261228-hinton-abc-bleak-future",
+      "name": "Hinton 上 ABC：AI 若管不好，人類恐面臨「非常黯淡的未來」",
+      "summary": "他點名網攻、AI 設計的病毒、大規模失業等風險，主張像 FDA 管藥一樣，要求 AI 公司證明利大於弊才能上市。",
+      "category": "政策",
+      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261228-claude-code-cowork-outage",
+      "name": "Claude Code 網頁版和 Cowork 12/27 當機，部分檔案可能遺失或損毀",
+      "summary": "Anthropic 說是上游雲端供應商出問題，建議檢查 UTC 10:40 到 11:30（台北 18:40 到 19:30）用過的工作階段，有問題就開新的，舊的先不要刪。",
+      "category": "開發工具",
+      "url": "https://dailyaibrief.com/news/anthropic-claude-code-cowork-outage-files-missing-damaged-nc0exjbu",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261228-vodafonethree-cyberattack",
+      "name": "英國電信商 VodafoneThree 遭網攻，部分客戶資料被存取",
+      "summary": "公司 12/22 發現有人未經授權進入部分數位系統，通訊服務不受影響；英國國家網路安全中心警告 2028 年前很可能出現 AI 驅動的關鍵基礎設施攻擊。",
+      "category": "資安",
+      "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261228-korea-humanoids-ces-2027",
+      "name": "三星、LG 將在 CES 2027 發表人形機器人",
+      "summary": "三星 1/4 預計亮相製造用和研究用兩款人形機器人，LG 1/5 發表雙足 CLOiD；Counterpoint 說今年第三季智元和宇樹合占全球人形機器人出貨 55%。",
+      "category": "產業",
+      "url": "https://www.koreaherald.com/article/10980937",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-28 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}

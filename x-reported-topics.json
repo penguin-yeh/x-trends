@@ -1,60 +1,36 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "topics": [
     {
-      "id": "web-20261227-finland-russian-plane",
-      "name": "芬蘭再報疑似俄國軍機侵犯領空"
+      "id": "web-20261228-cameroon-stadium-crush",
+      "name": "喀麥隆雅溫得體育場演唱會前發生推擠踩踏，初步至少 21 死"
     },
     {
-      "id": "web-20261227-serbia-presidential-election",
-      "name": "塞爾維亞將選新總統，武契奇的政黨退出選戰"
+      "id": "web-20261228-drc-ebola-7000-deaths",
+      "name": "剛果民主共和國伊波拉疫情已奪走逾 7,000 人"
     },
     {
-      "id": "web-20261227-saqqara-royal-sarcophagi",
-      "name": "埃及薩卡拉發現拉美西斯二世之子的王室墓葬"
-    },
-    {
-      "id": "web-20261227-taipingshan-graupel-cold",
-      "name": "寒流持續，太平山 12/26 降下冰霰"
-    },
-    {
-      "id": "web-20261227-russia-kyiv-after-truce",
-      "name": "聖誕停火一結束，俄軍就以彈道飛彈攻擊基輔"
-    },
-    {
-      "id": "web-20261227-taiwan-arms-deliveries-2027",
-      "name": "國軍軍購交運預計 2027 年達高峰"
+      "id": "web-20261228-hezbollah-commander-killed",
+      "name": "以色列空襲貝魯特南郊，真主黨高階指揮官 Abu Issa 身亡"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261227-amazon-instinct-shopping-mcp",
-        "name": "Amazon 首度開放外部 AI 助理 Instinct 幫用戶逛商品，但還不能直接下單"
+        "id": "web-20261228-hinton-abc-bleak-future",
+        "name": "Hinton 上 ABC：AI 若管不好，人類恐面臨「非常黯淡的未來」"
       },
       {
-        "id": "web-20261227-claude-apollo8-nuclear-test",
-        "name": "Claude 在 1968 年阿波羅 8 號照片裡找到疑似中國核試爆閃光"
+        "id": "web-20261228-claude-code-cowork-outage",
+        "name": "Claude Code 網頁版和 Cowork 12/27 當機，部分檔案可能遺失或損毀"
       },
       {
-        "id": "web-20261227-netflix-fincher-ai-shot",
-        "name": "Netflix 悄悄刪掉芬奇新片裡被嘲笑像 AI 生成的鏡頭"
+        "id": "web-20261228-vodafonethree-cyberattack",
+        "name": "英國電信商 VodafoneThree 遭網攻，部分客戶資料被存取"
       },
       {
-        "id": "web-20261227-open-source-ai-trace-act",
-        "name": "Hugging Face、Mozilla 等開源 AI 陣營要遊說國會，反對下載模型要登記身分的 TRACE 法案"
-      },
-      {
-        "id": "web-20261227-china-payment-firms-ai-attacks",
-        "name": "財新：逾 50 家中國第三方支付業者遭 AI 輔助駭客攻擊，有業者損失數百萬人民幣"
-      },
-      {
-        "id": "web-20261227-yougov-ai-trust-poll",
-        "name": "YouGov 六國民調：62% 到 80% 的人不相信 AI 公司會負責任地發展 AI"
-      },
-      {
-        "id": "web-20261227-deepseek-image-search-api",
-        "name": "DeepSeek 搜尋 API 加入圖片搜尋，價格和文字搜尋一樣"
+        "id": "web-20261228-korea-humanoids-ces-2027",
+        "name": "三星、LG 將在 CES 2027 發表人形機器人"
       }
     ],
     "posts": [],
