@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-29",
+  "label": "12/29（二）",
+  "tldr": [
+    "科技：懷俄明州因網攻宣布緊急狀態；Ansible Galaxy 遭零日入侵下線；Codex Cloud 可在 iPhone 預覽 app。",
+    "全球：歐盟呼籲美國空襲古巴後克制；澎湖發現疑似中國水下無人載具；俄軍空襲烏克蘭基輔停電。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261229-cuba-strike-eu-restraint",
+      "name": "美軍空襲哈瓦那後，歐盟呼籲川普「最大限度克制」",
+      "summary": "美方說目標是哈瓦那一處軍事設施和海軍造船廠的無人機計畫；古巴外長指控美國想把古巴拖進「另一場戰爭」，歐盟 27 國事發八小時後仍未有共同立場。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261229-penghu-chinese-sea-drone",
+      "name": "澎湖海灘發現疑似中國水下無人載具，零件有天和防務標記",
+      "summary": "長約 5 公尺、重約 1 噸，已送台北檢驗；國防院學者推測是螺旋槳纏到漁網失去動力後漂上岸。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870207",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261229-russia-strikes-kyiv-blackout",
+      "name": "俄軍再度空襲烏克蘭至少 4 死，基輔停電",
+      "summary": "烏克蘭也反擊俄國國防工業設施，包括生產飛彈的斯摩稜斯克飛機廠。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261229-wyoming-cyber-emergency",
+      "name": "美國懷俄明州因一連串網攻宣布緊急狀態，動員國民兵協助",
+      "summary": "12 月以來州府伺服器和系統至少遭遇四起事件，多個州政府網站已先下線；報導說其他幾個州也曾因失業給付等網站遭攻擊宣布類似緊急狀態。",
+      "category": "資安",
+      "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261229-ansible-galaxy-breach",
+      "name": "Red Hat 旗下 Ansible Galaxy 遭零日漏洞入侵，網站下線調查",
+      "summary": "資安公司 Lava 說攻擊發生在 12/7，還不確定有沒有套件被竄改；12/7 之後下載過 collection 的組織應檢查完整性。",
+      "category": "資安",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261229-codex-cloud-iphone-previews",
+      "name": "OpenAI Codex Cloud 加入 iPhone、iPad app 即時預覽，不用 Mac 也能邊改邊試",
+      "summary": "在 iPhone 版 ChatGPT 描述 app 就能在瀏覽器預覽，但只支援部分 SwiftUI；要真的建置安裝到手機仍需要 Mac 和 Xcode。開放給 Plus、Pro、Business 用戶。",
+      "category": "開發工具",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-29 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}

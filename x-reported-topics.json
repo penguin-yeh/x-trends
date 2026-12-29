@@ -1,60 +1,32 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "topics": [
     {
-      "id": "web-20261228-cameroon-stadium-crush",
-      "name": "喀麥隆雅溫得體育場演唱會前發生推擠踩踏，初步至少 21 死"
+      "id": "web-20261229-cuba-strike-eu-restraint",
+      "name": "美軍空襲哈瓦那後，歐盟呼籲川普「最大限度克制」"
     },
     {
-      "id": "web-20261228-drc-ebola-7000-deaths",
-      "name": "剛果民主共和國伊波拉疫情已奪走逾 7,000 人"
+      "id": "web-20261229-penghu-chinese-sea-drone",
+      "name": "澎湖海灘發現疑似中國水下無人載具，零件有天和防務標記"
     },
     {
-      "id": "web-20261228-hezbollah-commander-killed",
-      "name": "以色列空襲貝魯特南郊，真主黨高階指揮官 Abu Issa 身亡"
-    },
-    {
-      "id": "web-20261228-trump-cuba-strike",
-      "name": "川普稱美軍戰機對古巴投下 32 枚炸彈"
-    },
-    {
-      "id": "web-20261228-serbia-saicic-wins",
-      "name": "學運支持的化學教授 Saičić 以近 85% 得票當選塞爾維亞總統"
-    },
-    {
-      "id": "web-20261228-us-opposes-china-east-waters",
-      "name": "美國國務院：反對中國在台灣東部海域的「執法行動」"
-    },
-    {
-      "id": "web-20261228-nsb-removes-geodnet-antennas",
-      "name": "國安局拆除 GEODNET 在台 47 座衛星定位天線，擔心幫助北斗系統"
+      "id": "web-20261229-russia-strikes-kyiv-blackout",
+      "name": "俄軍再度空襲烏克蘭至少 4 死，基輔停電"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261228-hinton-abc-bleak-future",
-        "name": "Hinton 上 ABC：AI 若管不好，人類恐面臨「非常黯淡的未來」"
+        "id": "web-20261229-wyoming-cyber-emergency",
+        "name": "美國懷俄明州因一連串網攻宣布緊急狀態，動員國民兵協助"
       },
       {
-        "id": "web-20261228-claude-code-cowork-outage",
-        "name": "Claude Code 網頁版和 Cowork 12/27 當機，部分檔案可能遺失或損毀"
+        "id": "web-20261229-ansible-galaxy-breach",
+        "name": "Red Hat 旗下 Ansible Galaxy 遭零日漏洞入侵，網站下線調查"
       },
       {
-        "id": "web-20261228-vodafonethree-cyberattack",
-        "name": "英國電信商 VodafoneThree 遭網攻，部分客戶資料被存取"
-      },
-      {
-        "id": "web-20261228-korea-humanoids-ces-2027",
-        "name": "三星、LG 將在 CES 2027 發表人形機器人"
-      },
-      {
-        "id": "web-20261228-singapore-names-ai-attack-tools",
-        "name": "新加坡警方和網安局點名 ARTEX 等三套 AI 攻擊框架，是近期多起資料外洩的幕後工具"
-      },
-      {
-        "id": "web-20261228-china-humanoid-output-100k",
-        "name": "中國工信部智庫預估今年人形機器人產量破 10 萬台，占全球出貨九成以上"
+        "id": "web-20261229-codex-cloud-iphone-previews",
+        "name": "OpenAI Codex Cloud 加入 iPhone、iPad app 即時預覽，不用 Mac 也能邊改邊試"
       }
     ],
     "posts": [],
