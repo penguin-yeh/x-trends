@@ -12,6 +12,18 @@
     {
       "id": "web-20261229-russia-strikes-kyiv-blackout",
       "name": "俄軍再度空襲烏克蘭至少 4 死，基輔停電"
+    },
+    {
+      "id": "web-20261229-taiwan-cancer-incidence-drop",
+      "name": "國健署：2024 年癌症標準化發生率下降 1.2%，三年來首降"
+    },
+    {
+      "id": "web-20261229-japan-education-minister-resigns",
+      "name": "日本文部科學大臣關芳弘因募款餐會爭議辭職"
+    },
+    {
+      "id": "web-20261229-slovakia-blocks-eu-cuba-statement",
+      "name": "斯洛伐克擋下歐盟呼籲美國對古巴克制的共同聲明"
     }
   ],
   "tech": {
@@ -27,6 +39,18 @@
       {
         "id": "web-20261229-codex-cloud-iphone-previews",
         "name": "OpenAI Codex Cloud 加入 iPhone、iPad app 即時預覽，不用 Mac 也能邊改邊試"
+      },
+      {
+        "id": "web-20261229-waymo-philadelphia-driverless",
+        "name": "Waymo 拿到賓州首張全無人駕駛許可，可在費城上路"
+      },
+      {
+        "id": "web-20261229-korea-pipc-agentic-ai-guide",
+        "name": "南韓個資委發布 AI agent 個資處理指引：agent 代辦，責任仍在企業"
+      },
+      {
+        "id": "web-20261229-vuln-disclosures-surge",
+        "name": "Epoch AI：12 月已揭露近 1.9 萬個資安漏洞，是一年前的 3.5 倍"
       }
     ],
     "posts": [],

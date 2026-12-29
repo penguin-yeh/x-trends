@@ -2,9 +2,9 @@
   "date": "2026-12-29",
   "label": "12/29（二）",
   "tldr": [
-    "科技：懷俄明州因網攻宣布緊急狀態；Ansible Galaxy 遭零日入侵下線；Codex Cloud 可在 iPhone 預覽 app。",
-    "全球：歐盟呼籲美國空襲古巴後克制；澎湖發現疑似中國水下無人載具；俄軍空襲烏克蘭基輔停電。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：懷俄明州網攻緊急狀態、Ansible Galaxy 遭入侵；晚間新增 Waymo 拿到費城無人駕駛許可、南韓發布 AI agent 個資指引、12 月漏洞揭露暴增。",
+    "全球：歐盟呼籲美國空襲古巴後克制、澎湖發現疑似中國水下無人載具；晚間新增台灣癌症發生率三年來首降、日本文科大臣辭職、斯洛伐克擋下歐盟古巴聲明。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -33,6 +33,33 @@
       "url": "https://www.euronews.com/video/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261229-taiwan-cancer-incidence-drop",
+      "name": "國健署：2024 年癌症標準化發生率下降 1.2%，三年來首降",
+      "summary": "新診斷 13.9 萬人，平均每 3 分 47 秒一人罹癌；肺癌連四年居首，攝護腺癌首度破萬例超越肝癌，有篩檢的肺癌患者 83.6% 在早期發現。",
+      "category": "健康",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870286",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261229-japan-education-minister-resigns",
+      "name": "日本文部科學大臣關芳弘因募款餐會爭議辭職",
+      "summary": "高市早苗說任命他要負責，改由前護理師、自民黨議員高階惠美子接任；高市支持度在 NHK 民調降到 51%。",
+      "category": "國際政治",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870253",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261229-slovakia-blocks-eu-cuba-statement",
+      "name": "斯洛伐克擋下歐盟呼籲美國對古巴克制的共同聲明",
+      "summary": "其餘 26 國改以各自名義呼籲克制；美國多個城市和邁阿密也出現支持與反對空襲的集會。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -63,9 +90,36 @@
       "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261229-waymo-philadelphia-driverless",
+      "name": "Waymo 拿到賓州首張全無人駕駛許可，可在費城上路",
+      "summary": "首批 75 輛車，不能上高速公路；要真的載客還得拿費城停車局的叫車業者執照，停車局說審查沒有時間表。",
+      "category": "產業",
+      "url": "https://www.inquirer.com/transportation/waymo-robotaxis-philadelphia-penndot-approval-20261228.html",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261229-korea-pipc-agentic-ai-guide",
+      "name": "南韓個資委發布 AI agent 個資處理指引：agent 代辦，責任仍在企業",
+      "summary": "依現行個資法，agent 只是技術手段、不是獨立法律主體；建議權限只給任務需要的、短期和長期記憶分開管理，影響大或難以撤回的動作要先經人工審核。",
+      "category": "政策",
+      "url": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261229-vuln-disclosures-surge",
+      "name": "Epoch AI：12 月已揭露近 1.9 萬個資安漏洞，是一年前的 3.5 倍",
+      "summary": "TechCrunch 報導，美國國家漏洞資料庫今年 1 到 11 月公布超過 10.7 萬個漏洞，比 2025 全年多一倍以上，資安團隊陷入「恐慌式修補」。",
+      "category": "資安",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-29 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-29 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": []
 }
