@@ -2,9 +2,9 @@
   "date": "2026-12-30",
   "label": "12/30（三）",
   "tldr": [
-    "科技：Google 說 Gemini 4 兩款模型程式碼遭竊；MiniMax 用 AI 攻擊自家系統演練；希臘明年起禁止 15 歲以下用社群。",
-    "全球：聯合國秘書長說美國空襲古巴違反國際法；澤倫斯基警告俄軍跨年前大規模攻擊；西班牙國王請費荷組閣。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：Google 說 Gemini 4 程式碼遭竊、MiniMax 用 AI 攻擊自家演練；晚間新增 MyData 約 45.9 萬戶戶籍資料恐外洩、Singapore Pools 49.4 萬人資料外洩、Spotify AI 歌手聽眾大減。",
+    "全球：聯合國說美國空襲古巴違法、澤倫斯基警告跨年前大規模攻擊；晚間新增美國防部報告中國未放棄武統、烏克蘭礦工因停電受困、南韓首度零海外收養。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -33,6 +33,33 @@
       "url": "https://www.euronews.com/video/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261230-pentagon-china-military-report",
+      "name": "美國國防部中共軍力報告：中國沒有放棄武統台灣的準備",
+      "summary": "報告提到台灣 88 次，說中國目標是明年具備即使美國介入也能打贏的能力；去年約 3,800 架次共機進入台灣防空識別區，比前一年多約 22%。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870349",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261230-kryvyi-rih-miners-trapped",
+      "name": "俄軍空襲致停電，烏克蘭克里維里赫數百名礦工受困地下",
+      "summary": "停電時有 223 人受困，當局說仍有 146 人在地下、撤離進行中；哈爾科夫也全城停電。跨年 48 小時停火預計台北時間 12/31 清晨 5:01 生效。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/2026/12/30/ukrainian-miners-trapped-underground-by-blackout-in-kryvyi-rih-rescue-ongoing",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261230-south-korea-zero-foreign-adoption",
+      "name": "南韓今年可望首度沒有兒童被送往海外收養，是七十年來頭一遭",
+      "summary": "政府去年接手收養業務後，就沒再核准非親屬的跨國收養，計畫 2029 年前完全停止；韓戰以來約 20 萬名兒童被送到海外家庭。",
+      "category": "國際",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870315",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -63,9 +90,36 @@
       "url": "https://www.euronews.com/video/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261230-moda-mydata-breach",
+      "name": "數位部：駭客用 AI 工具繞過 MyData 身分驗證，約 45.9 萬戶戶籍資料恐外洩",
+      "summary": "駭客透過串接內政部戶籍資料的 API 取得戶籍與身分證資料，約占全國 4.6% 戶數，不含金融和聯絡資訊；民眾可到 MyData 網站首頁公告查詢，數位部強調不會主動用簡訊、email 或通訊軟體通知。",
+      "category": "資安",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870348",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261230-singapore-pools-breach",
+      "name": "新加坡彩券公司 Singapore Pools 開戶驗證系統遭入侵，約 49.4 萬名客戶資料外洩",
+      "summary": "外洩姓名、身分證號、地址、生日和國籍，投注帳戶、密碼和餘額不受影響；用 Singpass 驗證的客戶沒有受害。",
+      "category": "資安",
+      "url": "https://www.asiaone.com/singapore/singapore-pools-data-breach",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261230-spotify-ai-artists-decline",
+      "name": "Spotify 熱門 AI 歌手半年內聽眾大減，18 組合計少了約三分之二",
+      "summary": "月聽眾從 6 月的 1,430 萬降到 12 月的 490 萬；報告認為和 Spotify 秋天清掉 5,000 多萬首垃圾曲目、Deezer 推出 AI 音樂過濾有關。",
+      "category": "音樂",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-30 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2026-12-30 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": []
 }

@@ -12,6 +12,18 @@
     {
       "id": "web-20261230-spain-king-asks-feijoo",
       "name": "西班牙國王請人民黨黨魁費荷組閣"
+    },
+    {
+      "id": "web-20261230-pentagon-china-military-report",
+      "name": "美國國防部中共軍力報告：中國沒有放棄武統台灣的準備"
+    },
+    {
+      "id": "web-20261230-kryvyi-rih-miners-trapped",
+      "name": "俄軍空襲致停電，烏克蘭克里維里赫數百名礦工受困地下"
+    },
+    {
+      "id": "web-20261230-south-korea-zero-foreign-adoption",
+      "name": "南韓今年可望首度沒有兒童被送往海外收養，是七十年來頭一遭"
     }
   ],
   "tech": {
@@ -27,6 +39,18 @@
       {
         "id": "web-20261230-greece-under15-social-ban",
         "name": "希臘明年 1 月起禁止 15 歲以下使用社群媒體"
+      },
+      {
+        "id": "web-20261230-moda-mydata-breach",
+        "name": "數位部：駭客用 AI 工具繞過 MyData 身分驗證，約 45.9 萬戶戶籍資料恐外洩"
+      },
+      {
+        "id": "web-20261230-singapore-pools-breach",
+        "name": "新加坡彩券公司 Singapore Pools 開戶驗證系統遭入侵，約 49.4 萬名客戶資料外洩"
+      },
+      {
+        "id": "web-20261230-spotify-ai-artists-decline",
+        "name": "Spotify 熱門 AI 歌手半年內聽眾大減，18 組合計少了約三分之二"
       }
     ],
     "posts": [],
