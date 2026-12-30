@@ -1,56 +1,32 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "topics": [
     {
-      "id": "web-20261229-cuba-strike-eu-restraint",
-      "name": "美軍空襲哈瓦那後，歐盟呼籲川普「最大限度克制」"
+      "id": "web-20261230-guterres-cuba-strikes-illegal",
+      "name": "聯合國秘書長古特瑞斯：美國空襲古巴違反國際法"
     },
     {
-      "id": "web-20261229-penghu-chinese-sea-drone",
-      "name": "澎湖海灘發現疑似中國水下無人載具，零件有天和防務標記"
+      "id": "web-20261230-zelenskyy-warns-nye-attack",
+      "name": "澤倫斯基警告俄軍在跨年停火前準備約 70 枚飛彈大規模攻擊"
     },
     {
-      "id": "web-20261229-russia-strikes-kyiv-blackout",
-      "name": "俄軍再度空襲烏克蘭至少 4 死，基輔停電"
-    },
-    {
-      "id": "web-20261229-taiwan-cancer-incidence-drop",
-      "name": "國健署：2024 年癌症標準化發生率下降 1.2%，三年來首降"
-    },
-    {
-      "id": "web-20261229-japan-education-minister-resigns",
-      "name": "日本文部科學大臣關芳弘因募款餐會爭議辭職"
-    },
-    {
-      "id": "web-20261229-slovakia-blocks-eu-cuba-statement",
-      "name": "斯洛伐克擋下歐盟呼籲美國對古巴克制的共同聲明"
+      "id": "web-20261230-spain-king-asks-feijoo",
+      "name": "西班牙國王請人民黨黨魁費荷組閣"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261229-wyoming-cyber-emergency",
-        "name": "美國懷俄明州因一連串網攻宣布緊急狀態，動員國民兵協助"
+        "id": "web-20261230-google-gemini-code-stolen",
+        "name": "Google：攻擊者從測試環境偷走 Gemini 4 Hydrogen 和 Carbon 的程式碼"
       },
       {
-        "id": "web-20261229-ansible-galaxy-breach",
-        "name": "Red Hat 旗下 Ansible Galaxy 遭零日漏洞入侵，網站下線調查"
+        "id": "web-20261230-minimax-ai-attack-drills",
+        "name": "MiniMax 用 AI 攻擊自家系統演練，屢屢深入內網"
       },
       {
-        "id": "web-20261229-codex-cloud-iphone-previews",
-        "name": "OpenAI Codex Cloud 加入 iPhone、iPad app 即時預覽，不用 Mac 也能邊改邊試"
-      },
-      {
-        "id": "web-20261229-waymo-philadelphia-driverless",
-        "name": "Waymo 拿到賓州首張全無人駕駛許可，可在費城上路"
-      },
-      {
-        "id": "web-20261229-korea-pipc-agentic-ai-guide",
-        "name": "南韓個資委發布 AI agent 個資處理指引：agent 代辦，責任仍在企業"
-      },
-      {
-        "id": "web-20261229-vuln-disclosures-surge",
-        "name": "Epoch AI：12 月已揭露近 1.9 萬個資安漏洞，是一年前的 3.5 倍"
+        "id": "web-20261230-greece-under15-social-ban",
+        "name": "希臘明年 1 月起禁止 15 歲以下使用社群媒體"
       }
     ],
     "posts": [],

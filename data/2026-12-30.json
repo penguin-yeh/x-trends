@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-30",
+  "label": "12/30（三）",
+  "tldr": [
+    "科技：Google 說 Gemini 4 兩款模型程式碼遭竊；MiniMax 用 AI 攻擊自家系統演練；希臘明年起禁止 15 歲以下用社群。",
+    "全球：聯合國秘書長說美國空襲古巴違反國際法；澤倫斯基警告俄軍跨年前大規模攻擊；西班牙國王請費荷組閣。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261230-guterres-cuba-strikes-illegal",
+      "name": "聯合國秘書長古特瑞斯：美國空襲古巴違反國際法",
+      "summary": "古巴在中俄支持下召開安理會緊急會議；美方說 F-35 打擊的是哈瓦那造船廠的秘密無人機與飛彈計畫，古巴稱指控「完全是誹謗」。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261230-zelenskyy-warns-nye-attack",
+      "name": "澤倫斯基警告俄軍在跨年停火前準備約 70 枚飛彈大規模攻擊",
+      "summary": "跨年 48 小時停火從台北時間 12/31 清晨 5:01 開始到 1/2 同時間，是美國斡旋的三輪停火中的第二輪。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261230-spain-king-asks-feijoo",
+      "name": "西班牙國王請人民黨黨魁費荷組閣",
+      "summary": "人民黨上月選舉拿下 132 席，離過半的 176 席還差一截，需要極右 Vox 支持。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261230-google-gemini-code-stolen",
+      "name": "Google：攻擊者從測試環境偷走 Gemini 4 Hydrogen 和 Carbon 的程式碼",
+      "summary": "入侵發生在 12/24 到 12/25，利用和員工憑證有關的漏洞；Google 說沒有模型被竄改、客戶與訓練資料未受影響，已和執法單位合作追查。",
+      "category": "資安",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261230-minimax-ai-attack-drills",
+      "name": "MiniMax 用 AI 攻擊自家系統演練，屢屢深入內網",
+      "summary": "這是模擬攻擊而非真的被駭；公司花兩週多重新設計系統架構、改 24 小時監控，還建議用俄羅斯方塊之類的蜜罐拖住 AI 攻擊者，並準備對外賣資安服務。",
+      "category": "資安",
+      "url": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261230-greece-under15-social-ban",
+      "name": "希臘明年 1 月起禁止 15 歲以下使用社群媒體",
+      "summary": "計畫名為 GEN FREE，由社群平台而非家長負責找出並停用明顯屬於 15 歲以下孩子的帳號。",
+      "category": "政策",
+      "url": "https://www.euronews.com/video/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-30 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}
