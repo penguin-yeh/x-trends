@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-31",
+  "label": "12/31（四）",
+  "tldr": [
+    "科技：美國點名 P-256、Ed25519 等加密演算法要淘汰；紐時爆 SpaceX 偷用 Anthropic 模型訓練 Grok；中國推機器人數位身分；南韓砸 4.6 兆韓元成立 AI 公司。",
+    "全球：俄烏跨年停火前各換俘 350 人；土耳其說 S-400 已全部撤出。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20261231-russia-ukraine-pow-swap-350",
+      "name": "俄烏在跨年停火前各交換 350 名戰俘",
+      "summary": "這是繼 12 月中旬交換 2,004 人後的又一次換俘，報導說之後還會有更多交換。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261231-turkey-s400-removed",
+      "name": "土耳其國防部：俄製 S-400 防空系統已全部撤出",
+      "summary": "這被視為土耳其重返 F-35 戰機計畫的關鍵障礙排除，川普曾多次表示只要放棄 S-400 就願意讓土耳其回來。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20261231-us-crypto-at-risk-list",
+      "name": "美國官員點名因 AI 實驗室新發現而變得脆弱的加密演算法",
+      "summary": "優先處理 DSA、部分舊式 Diffie-Hellman 和配對密碼學，並盡快淘汰 P-256、Ed25519；P-384、P-521 仍可信任。官員說這種攻擊資源需求不高，不一定要量子電腦。",
+      "category": "資安",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261231-spacex-anthropic-grok",
+      "name": "紐時：SpaceX 工程師一年多來偷用 Anthropic 模型協助訓練 Grok",
+      "summary": "被切斷後還找方法繞過，結果連 Tesla 員工也一度用不了 Claude；現在相關工程師被永久封鎖，Anthropic 取得稽核 SpaceX 使用情況的權利。",
+      "category": "AI",
+      "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261231-china-robot-digital-id",
+      "name": "中國推機器人數位身分國家標準，明年 2/1 生效",
+      "summary": "每台工業、服務和特種機器人有一組 20 碼專屬代碼，涵蓋製造商、類型和序號，用於追溯缺陷和釐清責任；初期自願，工信部提議國產機器人強制登記。",
+      "category": "政策",
+      "url": "https://www.euronews.com/2026/12/30/china-wants-every-robot-to-have-its-own-digital-id-as-automation-accelerates",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20261231-korea-frontier-ai-company",
+      "name": "南韓明年砸 4.645 兆韓元成立公私合營 Frontier AI 公司",
+      "summary": "目標 2027 年 7 月成立，公股不到三成、民股超過七成，短期做頂級開放模型、長期追世界一流模型；理由是不想受制於外國 AI 的費用和使用限制。",
+      "category": "AI",
+      "url": "https://en.sedaily.com/business/2026/12/30/korea-to-invest-46-trillion-won-in-public-private-ai-venture",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2026-12-31 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}
