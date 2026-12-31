@@ -8,6 +8,18 @@
     {
       "id": "web-20261231-turkey-s400-removed",
       "name": "土耳其國防部：俄製 S-400 防空系統已全部撤出"
+    },
+    {
+      "id": "web-20261231-us-copper-tariff-15",
+      "name": "美國明年起對精煉銅課 15% 關稅，全球銅價飆漲"
+    },
+    {
+      "id": "web-20261231-leverkusen-building-collapse",
+      "name": "德國勒沃庫森公寓爆炸後倒塌，8 人罹難"
+    },
+    {
+      "id": "web-20261231-cupp-forum-investigation",
+      "name": "統促黨辦「一國兩制」論壇，民進黨、國民黨都要求調查"
     }
   ],
   "tech": {
@@ -27,6 +39,10 @@
       {
         "id": "web-20261231-korea-frontier-ai-company",
         "name": "南韓明年砸 4.645 兆韓元成立公私合營 Frontier AI 公司"
+      },
+      {
+        "id": "web-20261231-amodei-security-top-priority",
+        "name": "Dario Amodei：Anthropic 明年把資安列為第一優先，就算拖慢模型開發也一樣"
       }
     ],
     "posts": [],

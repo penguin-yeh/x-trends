@@ -2,9 +2,9 @@
   "date": "2026-12-31",
   "label": "12/31（四）",
   "tldr": [
-    "科技：美國點名 P-256、Ed25519 等加密演算法要淘汰；紐時爆 SpaceX 偷用 Anthropic 模型訓練 Grok；中國推機器人數位身分；南韓砸 4.6 兆韓元成立 AI 公司。",
-    "全球：俄烏跨年停火前各換俘 350 人；土耳其說 S-400 已全部撤出。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：美國點名 P-256 等加密演算法要淘汰、紐時爆 SpaceX 偷用 Anthropic 模型；晚間新增 Amodei 宣布 Anthropic 明年以資安為第一優先。",
+    "全球：俄烏換俘、土耳其撤走 S-400；晚間新增美國對精煉銅課 15% 關稅、德國勒沃庫森公寓倒塌 8 死、統促黨論壇遭兩黨要求調查。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -24,6 +24,33 @@
       "url": "https://www.euronews.com/video/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261231-us-copper-tariff-15",
+      "name": "美國明年起對精煉銅課 15% 關稅，全球銅價飆漲",
+      "summary": "2027/1/1 生效、一年後提高到 30%；消息一出倫敦銅期貨一度漲 9%、紐約漲逾 18%，上海期貨漲停。美國精煉銅進口有 46% 來自智利。",
+      "category": "財經",
+      "url": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261231-leverkusen-building-collapse",
+      "name": "德國勒沃庫森公寓爆炸後倒塌，8 人罹難",
+      "summary": "科隆檢方正在調查一名涉嫌引發爆炸的 56 歲男子，他重傷住院、尚未接受偵訊；八具遺體都已尋獲，沒有其他人失蹤。",
+      "category": "社會",
+      "url": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20261231-cupp-forum-investigation",
+      "name": "統促黨辦「一國兩制」論壇，民進黨、國民黨都要求調查",
+      "summary": "警方在會場盤查 580 人，查到 32 人有幫派背景；陸委會說將查是否違法，內政部聲請解散統促黨的案子因憲法法庭人數不足仍卡住。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870377",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -63,9 +90,31 @@
       "url": "https://en.sedaily.com/business/2026/12/30/korea-to-invest-46-trillion-won-in-public-private-ai-venture",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20261231-amodei-security-top-priority",
+      "name": "Dario Amodei：Anthropic 明年把資安列為第一優先，就算拖慢模型開發也一樣",
+      "summary": "他說已把部分頂尖研發人員調去做資安，1 月還會加碼；技術領先若模型會被偷就沒意義，呼籲各家實驗室在資安上「向上競賽」，並支持把研發算力和可驗證的資安標準掛鉤。",
+      "category": "資安",
+      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2026-12-31 09:00 台北時間（網路新聞搜尋）",
-  "ai_picks": []
+  "tech_fetched_at": "2026-12-31 21:00 台北時間（網路新聞搜尋）",
+  "ai_picks": [
+    {
+      "batch": "21:00",
+      "kind": "hourly",
+      "items": [
+        {
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+          "username": "DarioAmodei",
+          "author_name": "Dario Amodei",
+          "reason": "Anthropic 執行長宣布明年把資安當第一優先，已把頂尖研發人員調去做資安。"
+        }
+      ]
+    }
+  ]
 }
