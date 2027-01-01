@@ -2,9 +2,9 @@
   "date": "2027-01-01",
   "label": "1/1（五）",
   "tldr": [
-    "科技：Datadog 夥伴帳號遭入侵、AI 稽核揪出約 750 篇疑似造假論文，加州 AI 內容標記法今天上路。",
-    "全球：喀什米爾雪崩至少 65 死、土耳其遊覽車翻覆 23 死，雪梨以史上最大煙火迎接 2027。",
-    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+    "科技：Datadog 夥伴帳號遭入侵、AI 稽核揪出約 750 篇疑似造假論文、加州 AI 標記法上路；晚間新增 River-1-Base 開放權重模型、亞伯達省 35 萬人個資外洩。",
+    "全球：喀什米爾雪崩、土耳其遊覽車翻覆、雪梨跨年煙火；晚間新增川普簽署豪豬法案、賴清德元旦談話、德國煙火釀 2 死。",
+    "這份更新用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
   ],
   "topics": [
     {
@@ -33,6 +33,33 @@
       "url": "https://www.euronews.com/2026/12/31/sydney-rings-in-2027-with-record-breaking-harbour-bridge-fireworks-show",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20270101-porcupine-act-signed",
+      "name": "川普簽署「豪豬法案」，加快對台軍售",
+      "summary": "符合條件的對台軍售國會通知期從 30 天縮短為 15 天，盟友轉移美製裝備給台灣也不再需要總統同意；國防部說 140 億美元軍購案會照計畫進行。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870425",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20270101-lai-new-year-address-2027",
+      "name": "賴清德元旦談話：拚經濟、擴社福、守和平",
+      "summary": "他提出新年六大施政重點，包括強化經濟、擴大社會福利、維護和平、推動區域均衡與文化多元，也提到淨零排放目標。",
+      "category": "政治",
+      "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870460",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20270101-germany-nye-fireworks-deaths",
+      "name": "德國跨年煙火釀 2 死，全面禁放爭議再起",
+      "summary": "北部和東北部各有一名男子被煙火炸死，柏林一間疑似囤放爆竹的公寓爆炸、9 人獲救；要求全國禁放的連署已超過 150 萬人，業者則反對。",
+      "category": "社會",
+      "url": "https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "trends": [],
@@ -63,9 +90,27 @@
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "first_seen": "09:00",
       "is_new_hourly": false
+    },
+    {
+      "id": "web-20270101-river-1-base-open-weights",
+      "name": "River AI 釋出 2.66 兆參數開放權重模型 River-1-Base",
+      "summary": "四人團隊約 60 天訓練完成，每個 token 啟用 528 億參數、原生 100 萬 token 上下文；授權允許商用、微調和再散布，但衍生版本名稱要帶「River」。",
+      "category": "開源",
+      "url": "https://river.ai/river-1-base",
+      "first_seen": "21:00",
+      "is_new_hourly": true
+    },
+    {
+      "id": "web-20270101-alberta-cyberattack-ai",
+      "name": "加拿大亞伯達省遭駭 35 萬人個資外洩，官員說 AI 讓駭客更快更難追",
+      "summary": "12/12 的攻擊外洩姓名和社會保險號碼，入口是省府的野火系統；約 100 個網站下線修補，受影響民眾 1 月會收到通知信。",
+      "category": "資安",
+      "url": "https://globalnews.ca/news/12211591/alberta-cyberattack-nate-glubish/",
+      "first_seen": "21:00",
+      "is_new_hourly": true
     }
   ],
   "tech_posts": [],
-  "tech_fetched_at": "2027-01-01 09:00 台北時間（網路新聞搜尋）",
+  "tech_fetched_at": "2027-01-01 21:00 台北時間（網路新聞搜尋）",
   "ai_picks": []
 }

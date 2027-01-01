@@ -12,6 +12,18 @@
     {
       "id": "web-20270101-sydney-nye-fireworks-2027",
       "name": "雪梨港灣大橋跨年煙火迎 2027，號稱澳洲史上最大"
+    },
+    {
+      "id": "web-20270101-porcupine-act-signed",
+      "name": "川普簽署「豪豬法案」，加快對台軍售"
+    },
+    {
+      "id": "web-20270101-lai-new-year-address-2027",
+      "name": "賴清德元旦談話：拚經濟、擴社福、守和平"
+    },
+    {
+      "id": "web-20270101-germany-nye-fireworks-deaths",
+      "name": "德國跨年煙火釀 2 死，全面禁放爭議再起"
     }
   ],
   "tech": {
@@ -27,6 +39,14 @@
       {
         "id": "web-20270101-california-ai-provenance-law",
         "name": "加州 AI 內容標記法 1/1 上路：模型輸出要嵌隱藏標記"
+      },
+      {
+        "id": "web-20270101-river-1-base-open-weights",
+        "name": "River AI 釋出 2.66 兆參數開放權重模型 River-1-Base"
+      },
+      {
+        "id": "web-20270101-alberta-cyberattack-ai",
+        "name": "加拿大亞伯達省遭駭 35 萬人個資外洩，官員說 AI 讓駭客更快更難追"
       }
     ],
     "posts": [],
