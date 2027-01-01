@@ -1,48 +1,32 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "topics": [
     {
-      "id": "web-20261231-russia-ukraine-pow-swap-350",
-      "name": "俄烏在跨年停火前各交換 350 名戰俘"
+      "id": "web-20270101-kashmir-avalanche",
+      "name": "印度控制的喀什米爾發生雪崩，至少 65 人罹難"
     },
     {
-      "id": "web-20261231-turkey-s400-removed",
-      "name": "土耳其國防部：俄製 S-400 防空系統已全部撤出"
+      "id": "web-20270101-turkey-tour-bus-crash",
+      "name": "土耳其東部遊覽車在結冰路面打滑翻落，至少 23 死"
     },
     {
-      "id": "web-20261231-us-copper-tariff-15",
-      "name": "美國明年起對精煉銅課 15% 關稅，全球銅價飆漲"
-    },
-    {
-      "id": "web-20261231-leverkusen-building-collapse",
-      "name": "德國勒沃庫森公寓爆炸後倒塌，8 人罹難"
-    },
-    {
-      "id": "web-20261231-cupp-forum-investigation",
-      "name": "統促黨辦「一國兩制」論壇，民進黨、國民黨都要求調查"
+      "id": "web-20270101-sydney-nye-fireworks-2027",
+      "name": "雪梨港灣大橋跨年煙火迎 2027，號稱澳洲史上最大"
     }
   ],
   "tech": {
     "topics": [
       {
-        "id": "web-20261231-us-crypto-at-risk-list",
-        "name": "美國官員點名因 AI 實驗室新發現而變得脆弱的加密演算法"
+        "id": "web-20270101-datadog-partner-breach",
+        "name": "Datadog 夥伴帳號遭入侵，外洩夥伴 API 金鑰與聯絡資料"
       },
       {
-        "id": "web-20261231-spacex-anthropic-grok",
-        "name": "紐時：SpaceX 工程師一年多來偷用 Anthropic 模型協助訓練 Grok"
+        "id": "web-20270101-hhs-nih-ai-paper-audits",
+        "name": "AI 稽核揪出約 750 篇疑似用亂數冒充數據的論文，美國衛生部宣布調查"
       },
       {
-        "id": "web-20261231-china-robot-digital-id",
-        "name": "中國推機器人數位身分國家標準，明年 2/1 生效"
-      },
-      {
-        "id": "web-20261231-korea-frontier-ai-company",
-        "name": "南韓明年砸 4.645 兆韓元成立公私合營 Frontier AI 公司"
-      },
-      {
-        "id": "web-20261231-amodei-security-top-priority",
-        "name": "Dario Amodei：Anthropic 明年把資安列為第一優先，就算拖慢模型開發也一樣"
+        "id": "web-20270101-california-ai-provenance-law",
+        "name": "加州 AI 內容標記法 1/1 上路：模型輸出要嵌隱藏標記"
       }
     ],
     "posts": [],

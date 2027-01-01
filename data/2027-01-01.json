@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-01",
+  "label": "1/1（五）",
+  "tldr": [
+    "科技：Datadog 夥伴帳號遭入侵、AI 稽核揪出約 750 篇疑似造假論文，加州 AI 內容標記法今天上路。",
+    "全球：喀什米爾雪崩至少 65 死、土耳其遊覽車翻覆 23 死，雪梨以史上最大煙火迎接 2027。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20270101-kashmir-avalanche",
+      "name": "印度控制的喀什米爾發生雪崩，至少 65 人罹難",
+      "summary": "大雪和降雨癱瘓當地，數萬名遊客和居民受困，電力中斷、主要公路封閉；Euronews 頁面上死亡人數有 60 和 65 兩種寫法。",
+      "category": "國際",
+      "url": "https://www.euronews.com/video/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270101-turkey-tour-bus-crash",
+      "name": "土耳其東部遊覽車在結冰路面打滑翻落，至少 23 死",
+      "summary": "車子開往喬治亞首都提比里斯，在 Erzurum–Tortum 公路翻進雪溝；20 人當場死亡、3 人送醫後不治，約 250 名救難人員出動。",
+      "category": "社會",
+      "url": "https://www.euronews.com/video/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270101-sydney-nye-fireworks-2027",
+      "name": "雪梨港灣大橋跨年煙火迎 2027，號稱澳洲史上最大",
+      "summary": "共施放 9 公噸煙火、270 個發射點，觀賞區門票早早賣光；奧克蘭天空塔也放煙火跨年。",
+      "category": "國際",
+      "url": "https://www.euronews.com/2026/12/31/sydney-rings-in-2027-with-record-breaking-harbour-bridge-fireworks-show",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20270101-datadog-partner-breach",
+      "name": "Datadog 夥伴帳號遭入侵，外洩夥伴 API 金鑰與聯絡資料",
+      "summary": "起因是一名員工的帳密外流；據 The Information 報導，入侵者用一把存著的應用程式金鑰拿到夥伴的 API 金鑰、組織設定和聯絡資訊。Datadog 說問題已修好、只通知少數夥伴。",
+      "category": "資安",
+      "url": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270101-hhs-nih-ai-paper-audits",
+      "name": "AI 稽核揪出約 750 篇疑似用亂數冒充數據的論文，美國衛生部宣布調查",
+      "summary": "Blacklight 和 Metascience Observatory 用 Claude 篩了 900 萬篇論文，部分出自諾貝爾化學獎得主 David Baker 團隊；HHS 說會查 NIH 資助研究並追討經費，也有學者提醒 AI 可能誤判。",
+      "category": "AI",
+      "url": "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270101-california-ai-provenance-law",
+      "name": "加州 AI 內容標記法 1/1 上路：模型輸出要嵌隱藏標記",
+      "summary": "AB 853 禁止模型下載平台上架不會加標記的生成式 AI，SB 1000 要求模型開發者嵌入提供者、時間等隱藏資訊，違者每次罰 5,000 美元；2028 年起新手機和相機也要預設加標記。",
+      "category": "政策",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2027-01-01 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}
