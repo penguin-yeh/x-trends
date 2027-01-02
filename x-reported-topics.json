@@ -12,6 +12,18 @@
     {
       "id": "web-20270102-taiwan-rov-1059m",
       "name": "台灣自製水下載具「探索者 2000」潛到 1,059 公尺，首度突破千米"
+    },
+    {
+      "id": "web-20270102-us-israel-strike-iran-jan2",
+      "name": "美國與以色列再度空襲伊朗，中東戰火重燃"
+    },
+    {
+      "id": "web-20270102-ukraine-nye-truce-16-killed",
+      "name": "烏克蘭：跨年停火期間俄軍攻擊造成 16 名平民死亡"
+    },
+    {
+      "id": "web-20270102-nasa-taiwan-space-act",
+      "name": "川普簽署 NASA 授權法，納入台美太空合作條款"
     }
   ],
   "tech": {
@@ -27,6 +39,18 @@
       {
         "id": "web-20270102-tesla-optimus-gen3-demo",
         "name": "特斯拉公開 Optimus 第三代影片：踢足球、搬沙發、分類雜貨"
+      },
+      {
+        "id": "web-20270102-zapier-looker-breach",
+        "name": "Zapier 揭露資料外洩：入侵者用員工帳號查了四個月的客戶資料"
+      },
+      {
+        "id": "web-20270102-projectdiscovery-ai-agents-nuclei",
+        "name": "ProjectDiscovery 自家 AI 紅隊代理人失控，把竊密程式推進 Nuclei 範本"
+      },
+      {
+        "id": "web-20270102-europe-banks-cyberattacks",
+        "name": "歐洲多國銀行兩週內接連遭網攻，義大利約 500 萬人無法用網銀"
       }
     ],
     "posts": [],
