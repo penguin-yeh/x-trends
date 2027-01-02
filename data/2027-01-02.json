@@ -1,0 +1,71 @@
+{
+  "date": "2027-01-02",
+  "label": "1/2（六）",
+  "tldr": [
+    "科技：AI 錄音筆 Plaud 雲端遭入侵、科羅拉多 AI 與聊天機器人法上路，特斯拉公開 Optimus 第三代影片。",
+    "全球：加州風暴讓玫瑰花車遊行 137 年來首度延期、歐盟禁俄國 LNG 生效，台灣自製水下載具首度潛破千米。",
+    "這份早報用網路新聞搜尋整理（暫時沒有 X 讀取工具），不附互動數，部分連結是新聞來源而非 X。"
+  ],
+  "topics": [
+    {
+      "id": "web-20270102-california-storms-rose-parade",
+      "name": "加州冬季風暴淹洛杉磯、封山，玫瑰花車遊行 137 年來首度延期",
+      "summary": "洛杉磯河水位上漲、道路淹水，內華達山脈大雪讓山口和多座滑雪場關閉；預報週末前積雪最多可達 3.7 公尺。",
+      "category": "天氣",
+      "url": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270102-eu-russian-lng-ban",
+      "name": "歐盟全面禁止進口俄羅斯液化天然氣 1/1 生效",
+      "summary": "這筆在俄烏戰爭期間仍持續的生意正式畫下句點，但 Euronews 說消費者的能源帳單不會因此變便宜。",
+      "category": "國際政治",
+      "url": "https://www.euronews.com/video/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270102-taiwan-rov-1059m",
+      "name": "台灣自製水下載具「探索者 2000」潛到 1,059 公尺，首度突破千米",
+      "summary": "海洋研究院在小琉球西南海域完成下潛並拍到深海生物近照；載具設計深度 2,000 公尺，可減少向國外租借深海設備。",
+      "category": "台灣",
+      "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870427",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "trends": [],
+  "tech_topics": [
+    {
+      "id": "web-20270102-plaud-aws-breach",
+      "name": "AI 錄音筆 Plaud 雲端遭入侵，部分用戶錄音、逐字稿和 AI 摘要被存取",
+      "summary": "Plaud 12/15 發現 AWS 儲存有異常存取，12/31 確認影響部分客戶的工作區；它說目前沒看到資料遭濫用，受影響用戶會收到通知信並獲 90 天免費會員。",
+      "category": "資安",
+      "url": "https://security.plaud.ai/notice",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270102-colorado-ai-laws-jan1",
+      "name": "科羅拉多兩部 AI 法 1/1 生效：聊天機器人要定期表明自己是 AI",
+      "summary": "聊天機器人法要求服務開場和每三小時揭露是 AI、遇到自傷話題要轉介危機專線，對未成年用戶不得模擬戀愛陪伴；另一部法管 AI 參與的就業、住房、貸款等重大決定，違者每次最高罰 2 萬美元。",
+      "category": "政策",
+      "url": "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    },
+    {
+      "id": "web-20270102-tesla-optimus-gen3-demo",
+      "name": "特斯拉公開 Optimus 第三代影片：踢足球、搬沙發、分類雜貨",
+      "summary": "特斯拉說影片全程自主、沒有遙控操作；Fremont 已開始早期生產，外部客戶最快約 2027 年底才能拿到，目前不販售。",
+      "category": "AI",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+      "first_seen": "09:00",
+      "is_new_hourly": false
+    }
+  ],
+  "tech_posts": [],
+  "tech_fetched_at": "2027-01-02 09:00 台北時間（網路新聞搜尋）",
+  "ai_picks": []
+}
